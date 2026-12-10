@@ -29,6 +29,23 @@ export const google = {
   review: "https://g.page/r/CZql3Y2XlOKiEBM/review",
 };
 
+/** Where clients can meet us: the address shown on the Google Business Profile
+ *  (not the publisher's registered address in src/data/legal.ts). Name,
+ *  address and hours here must match the profile, which Google compares. */
+export const address = {
+  streetAddress: "44 Rue du Bel Air",
+  addressLocality: "Fréjus",
+  postalCode: "83600",
+  addressRegion: "Provence-Alpes-Côte d'Azur",
+  addressCountry: "FR",
+};
+
+/** Opening hours, as on the Google Business Profile (set 10 December 2026). */
+export const openingHours = { days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "09:00", closes: "17:00" };
+
+/** Towns from the profile's service area, for structured data. */
+export const serviceTowns = ["Fréjus", "Saint-Raphaël", "Roquebrune-sur-Argens", "Puget-sur-Argens", "Draguignan", "Toulon", "Cannes", "Nice"];
+
 /** The Vitrine's own public profiles: Google, Instagram, Facebook, and later
  *  LinkedIn, Malt… Used as `sameAs` in structured data. */
 export const profiles: string[] = [google.profile, instagram.url, facebook.url];
