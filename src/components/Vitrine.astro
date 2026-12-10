@@ -10,7 +10,7 @@ import { strings, homePath, legalPath, blogPath, postPath, casePath, auditPath, 
 import { feedPath } from "../rss";
 import { postsFor, isPublished } from "../blog";
 import { spans } from "../wide";
-import { priceFrom, timescale, profiles, whatsapp, missingBusinessFields } from "../data/business";
+import { priceFrom, timescale, profiles, whatsapp, missingBusinessFields, address, openingHours, serviceTowns, google } from "../data/business";
 import { faq, missingFaqAnswers } from "../data/faq";
 import { offers, offerPath } from "../data/offers";
 import { caseSlug } from "../data/cases";
@@ -97,6 +97,7 @@ const services = [
 // and the portfolio, linked by @id so search engines see one connected entity.
 const id = { org: abs("/#organization"), site: abs(`${homePath[lang]}#website`), antony: abs("/#antony"), julien: abs("/#julien") };
 const areaServed = [
+  ...serviceTowns.map((name) => ({ "@type": "City", name })),
   { "@type": "AdministrativeArea", name: "Var" },
   { "@type": "AdministrativeArea", name: "Alpes-Maritimes" },
   { "@type": "Country", name: "United Kingdom" },
@@ -106,10 +107,16 @@ const ld = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      // ProfessionalService is a LocalBusiness: it carries the address and hours
+      // Google matches against the Business Profile (src/data/business.ts).
+      // No telephone: the numbers stay out of the page on purpose.
+      "@type": "ProfessionalService",
       "@id": id.org,
       name: "The Vitrine",
       url: abs(homePath.fr),
+      address: { "@type": "PostalAddress", ...address },
+      openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: openingHours.days, opens: openingHours.opens, closes: openingHours.closes }],
+      hasMap: google.profile,
       logo: { "@type": "ImageObject", url: abs("/icon-512.png"), width: 512, height: 512 },
       image: ogImage.href,
       description,
