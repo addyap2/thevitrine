@@ -8,11 +8,11 @@ key: local-google
 date: 2026-10-23
 status: published
 cover: wall-street
-cases: [wall-street, autoecole, tandoor-global]
+cases: [wall-street, E-Mconcept, tandoor-global]
 next: [local-restaurants, trades-east-var]
 ---
 
-« Restaurant Fréjus », « auto-école Saint-Raphaël », « sophrologue près de moi » : chaque jour, des gens cherchent exactement ce que vous proposez, à quelques kilomètres de chez vous. Ce qu'ils voient en premier, ce n'est pas une liste de sites, c'est une carte avec trois établissements. Voici comment y apparaître, et comment transformer cette visite en appel.
+« Restaurant Fréjus », « plombier Saint-Raphaël », « sophrologue près de moi » : chaque jour, des gens cherchent exactement ce que vous proposez, à quelques kilomètres de chez vous. Ce qu'ils voient en premier, ce n'est pas une liste de sites, c'est une carte avec trois établissements. Voici comment y apparaître, et comment transformer cette visite en appel.
 
 ## Deux outils qui travaillent ensemble
 
@@ -34,7 +34,7 @@ C'est gratuit, et c'est souvent ce qui fait la plus grande différence :
 
 ## 2. Des avis, et des réponses
 
-Les avis comptent pour Google comme pour vos futurs clients. Demandez-les simplement, au bon moment : après un repas réussi, un permis obtenu, une séance qui a fait du bien. Un lien direct vers votre fiche, sur un petit carton ou par message, suffit.
+Les avis comptent pour Google comme pour vos futurs clients. Demandez-les simplement, au bon moment : après un repas réussi, un chantier terminé, une séance qui a fait du bien. Un lien direct vers votre fiche, sur un petit carton ou par message, suffit.
 
 Répondez à chaque avis, y compris aux moins bons, calmement et brièvement. Les gens lisent les réponses autant que les avis.
 
@@ -42,8 +42,8 @@ Répondez à chaque avis, y compris aux moins bons, calmement et brièvement. Le
 
 Google ne devine pas : il lit. Votre site doit dire en toutes lettres :
 
-- **Votre métier et votre ville** dans le titre et la première phrase : « Auto-école à Fréjus » plutôt que « Bienvenue ».
-- **Une page par service important**, avec ses informations pratiques. Sur le site de l'[auto-école La Tour de Mare](/realisations/auto-ecole-la-tour-de-mare/), chaque formation (permis B, moto, conduite accompagnée) a sa page, ce qui permet d'être trouvé sur chacune.
+- **Votre métier et votre ville** dans le titre et la première phrase : « Plombier à Fréjus » plutôt que « Bienvenue ».
+- **Une page par service important**, avec ses informations pratiques. Sur le site d'[EM Concept](/realisations/em-concept/), chacun des cinq domaines d'intervention est présenté avec ses services, ce qui permet d'être trouvé sur chacun.
 - **Les mêmes nom, adresse et téléphone** que sur votre fiche Google, écrits exactement de la même façon.
 - **Les villes que vous servez**, si vous vous déplacez : Fréjus, Saint-Raphaël, Puget-sur-Argens, Roquebrune-sur-Argens, Sainte-Maxime… sans en faire une liste artificielle, mais là où c'est vrai et utile.
 

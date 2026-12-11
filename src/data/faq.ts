@@ -60,9 +60,9 @@ export const faq: Faq[] = [
     id: "ai",
     q: { fr: "Un site créé avec l'IA, c'est un site générique ?", en: "If you use AI, is my site generic?", it: "Un sito creato con l'IA è un sito generico?" },
     a: {
-      fr: "Non. L'IA nous aide à concevoir et à construire plus vite, mais chaque site est pensé pour son activité : comparez la pizzeria, l'auto-école et le club de football de cette vitrine. Nous vérifions et peaufinons chaque détail à la main.",
-      en: "No. AI helps us design and build faster, but every site is made for its business: compare the pizzeria, the driving school and the football club in this window. We check and polish every detail by hand.",
-      it: "No. L'IA ci aiuta a progettare e costruire più velocemente, ma ogni sito è pensato per la sua attività: confronta la pizzeria, la scuola guida e il club di calcio di questa vetrina. Controlliamo e rifiniamo ogni dettaglio a mano.",
+      fr: "Non. L'IA nous aide à concevoir et à construire plus vite, mais chaque site est pensé pour son activité : comparez la pizzeria, l'électricien et le club de football de cette vitrine. Nous vérifions et peaufinons chaque détail à la main.",
+      en: "No. AI helps us design and build faster, but every site is made for its business: compare the pizzeria, the electrician and the football club in this window. We check and polish every detail by hand.",
+      it: "No. L'IA ci aiuta a progettare e costruire più velocemente, ma ogni sito è pensato per la sua attività: confronta la pizzeria, l'elettricista e il club di calcio di questa vetrina. Controlliamo e rifiniamo ogni dettaglio a mano.",
     },
   },
   {

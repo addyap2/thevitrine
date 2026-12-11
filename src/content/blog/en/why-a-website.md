@@ -9,7 +9,7 @@ key: why-a-website
 date: 2026-10-22
 status: published
 cover: tandoor-global
-cases: [autoecole, tandoor-global]
+cases: [E-Mconcept, tandoor-global]
 next: [local-google, website-cost]
 ---
 
@@ -34,7 +34,7 @@ Before they walk in or get in touch, visitors want to know a few simple things:
 - Where are you, and how do they get there?
 - How do they book, order or contact you?
 
-A good website answers all of that in seconds, on a phone. On the [Auto-école La Tour de Mare](/en/work/auto-ecole-la-tour-de-mare/) site, every course has its own page with a starting price; on [Mr. Tandoors](/en/work/mr-tandoors/), a live sign shows whether the restaurant is open. Small details, but they're what turn a visit into a phone call.
+A good website answers all of that in seconds, on a phone. On the [EM Concept](/en/work/em-concept/) site, every area of work is set out with its services; on [Mr. Tandoors](/en/work/mr-tandoors/), a live sign shows whether the restaurant is open. Small details, but they're what turn a visit into a phone call.
 
 ## The place everything else points to
 

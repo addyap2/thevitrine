@@ -8,8 +8,8 @@ key: our-process
 date: 2026-10-23
 updated: 2026-10-23
 status: published
-cover: autoecole
-cases: [autoecole, planb-global-connect, tandoor-global]
+cover: E-Mconcept
+cases: [E-Mconcept, planb-global-connect, tandoor-global]
 next: [website-cost, domain-hosting]
 ---
 
@@ -65,6 +65,6 @@ Un site vit : un nouveau menu, des horaires d'été, un nouveau service. Avant l
 
 ## À quoi cela ressemble, une fois terminé
 
-Le site de l'[auto-école La Tour de Mare](/realisations/auto-ecole-la-tour-de-mare/) présente chaque formation avec son tarif ; celui de [Plan B Concept](/realisations/plan-b-concept/) parle anglais et français à des propriétaires étrangers ; celui de [Mr. Tandoors](/realisations/mr-tandoors/) donne faim dès la première ligne. Trois métiers, trois sites différents, la même méthode.
+Le site d'[EM Concept](/realisations/em-concept/) détaille ses cinq domaines d'intervention ; celui de [Plan B Concept](/realisations/plan-b-concept/) parle anglais et français à des propriétaires étrangers ; celui de [Mr. Tandoors](/realisations/mr-tandoors/) donne faim dès la première ligne. Trois métiers, trois sites différents, la même méthode.
 
 Envie de commencer ? [Lancez votre projet](/devis/) en quelques minutes, ou [posez-nous une question](/contact/).

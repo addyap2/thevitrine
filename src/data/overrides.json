@@ -278,23 +278,12 @@
     },
     "addy-sap-connect": {
       "hidden": true
+    },
+    "autoecole": {
+      "hidden": true
     }
   },
   "extra": [
-    {
-      "slug": "autoecole",
-      "title": "Auto-école La Tour de Mare",
-      "url": "https://autoecole-smoky.vercel.app",
-      "repo": "https://github.com/bourgoisju/autoecole",
-      "maker": "Julien",
-      "description": {
-        "fr": "Un site clair qui organise les formations, les conditions d'accès et les tarifs de l'auto-école. Les futurs élèves et leurs parents peuvent comparer les parcours et retrouver les informations utiles avant de prendre contact.",
-        "en": "A clear site that organises the driving school's courses, entry requirements and prices. Prospective learners and their parents can compare options and find the information they need before getting in touch.",
-        "it": "Un sito chiaro che organizza i corsi, i requisiti di accesso e le tariffe della scuola guida. I futuri allievi e i loro genitori possono confrontare i percorsi e trovare le informazioni utili prima di prendere contatto."
-      },
-      "category": "services",
-      "order": 2
-    },
     {
       "slug": "taquet",
       "title": "Annick Taquet-Assoignons",

@@ -7,8 +7,8 @@ slug: web-designer-var
 key: choosing-var
 date: 2026-11-06
 status: published
-cover: autoecole
-cases: [autoecole, E-Mconcept, wall-street]
+cover: E-Mconcept
+cases: [manusecurite, E-Mconcept, wall-street]
 next: [website-cost, our-process]
 ---
 
@@ -24,7 +24,7 @@ There's no universal right answer: it depends on your time, your budget and what
 
 ## Why a local designer can make the difference
 
-A designer working in the Var knows your customers: year-round regulars, summer visitors, overseas owners, the towns you serve. They know a restaurant in Fréjus needs an English version, a tradesperson must show the area they cover, and a driving school is compared by parents as much as by learners. The [Auto-école La Tour de Mare](/en/work/auto-ecole-la-tour-de-mare/) site, for example, sets out its courses, prices and approval clearly for both audiences.
+A designer working in the Var knows your customers: year-round regulars, summer visitors, overseas owners, the towns you serve. They know a restaurant in Fréjus needs an English version and a tradesperson must show the area they cover. The [EM Concept](/en/work/em-concept/) site, for example, shows its area clearly, from the Var to the Alpes-Maritimes.
 
 ## What drives the price
 

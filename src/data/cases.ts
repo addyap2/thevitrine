@@ -176,35 +176,6 @@ export const cases: Record<string, CaseStudy> = {
     },
   },
 
-  autoecole: {
-    status: "published",
-    place: { fr: "Fréjus, Var", en: "Fréjus, Var" },
-    client: {
-      fr: "L'auto-école La Tour de Mare forme les conducteurs de Fréjus, Saint-Raphaël et de l'Est varois : permis voiture en boîte manuelle ou automatique, conduite accompagnée, moto, cyclomoteur, voiturette et remorque. Forte de près de 30 ans d'expérience, elle figure au palmarès des Meilleures Auto-Écoles de France 2026 d'Auto Plus et VroomVroom.",
-      en: "Auto-école La Tour de Mare is a driving school serving Fréjus, Saint-Raphaël and the east of the Var: car licences in manual or automatic, supervised driving, motorbike, moped, microcar and trailer. With nearly 30 years of experience behind it, it is listed among France's Best Driving Schools 2026 by Auto Plus and VroomVroom.",
-    },
-    built: {
-      fr: [
-        "Un site de plusieurs pages : formations, tarifs, avantages de l'école, FAQ et contact.",
-        "Une fiche par formation, avec ce qui est inclus et le tarif « à partir de ».",
-        "Une grille de tarifs dédiée et les solutions de financement (permis à 1 €/jour, CPF).",
-        "Des pictogrammes pour repérer chaque catégorie de permis en un coup d'œil.",
-        "La distinction 2026 et l'agrément mis en avant dès l'accueil.",
-      ],
-      en: [
-        "A multi-page site: courses, prices, what makes the school different, FAQ and contact.",
-        "A page for each course, with what's included and the starting price.",
-        "A dedicated price list and the funding options (the €1-a-day licence, CPF).",
-        "Pictograms so each licence category can be spotted at a glance.",
-        "The 2026 award and the school's approval number shown from the home page.",
-      ],
-    },
-    design: {
-      fr: "Un site clair et structuré, aux couleurs de l'école : une information dense (catégories, âges, prix, financement) présentée de façon lisible, pour que les élèves comme les parents trouvent rapidement la formation qui leur correspond.",
-      en: "A clear, structured site in the school's colours. A lot of information (categories, ages, prices, funding) is laid out so that learners and parents alike quickly find the right course.",
-    },
-  },
-
   "E-Mconcept": {
     status: "published",
     place: { fr: "Var et Alpes-Maritimes", en: "Var and Alpes-Maritimes" },
@@ -606,7 +577,6 @@ const publishedSlugs: Record<string, string> = {
   "tandoor-global": "mr-tandoors",
   "planb-global-connect": "plan-b-concept",
   "manusecurite": "cabinet-thorelle",
-  "autoecole": "auto-ecole-la-tour-de-mare",
   "E-Mconcept": "em-concept",
   "taquet": "annick-taquet-assoignons",
   "filton-athletic-fc": "filton-athletic-fc",

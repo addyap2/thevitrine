@@ -8,11 +8,11 @@ key: local-google
 date: 2026-10-23
 status: published
 cover: wall-street
-cases: [wall-street, autoecole, tandoor-global]
+cases: [wall-street, E-Mconcept, tandoor-global]
 next: [local-restaurants, trades-east-var]
 ---
 
-"Restaurant near me", "driving school Fréjus", "football club Bristol": every day, people search for exactly what you offer, a few miles from where you are. The first thing they see isn't a list of websites, it's a map with three businesses on it. Here's how to get onto that map, and how to turn the visit into a call.
+"Restaurant near me", "plumber Fréjus", "football club Bristol": every day, people search for exactly what you offer, a few miles from where you are. The first thing they see isn't a list of websites, it's a map with three businesses on it. Here's how to get onto that map, and how to turn the visit into a call.
 
 ## Two tools that work together
 
@@ -34,7 +34,7 @@ It's free, and it's often what makes the biggest difference:
 
 ## 2. Reviews, and replies
 
-Reviews matter to Google and to your future customers. Ask for them simply, at the right moment: after a good meal, a driving test passed, a session that helped. A direct link to your listing, on a small card or in a message, is enough.
+Reviews matter to Google and to your future customers. Ask for them simply, at the right moment: after a good meal, a finished job, a session that helped. A direct link to your listing, on a small card or in a message, is enough.
 
 Reply to every review, the less glowing ones included, calmly and briefly. People read the replies as much as the reviews.
 
@@ -42,8 +42,8 @@ Reply to every review, the less glowing ones included, calmly and briefly. Peopl
 
 Google doesn't guess, it reads. Your website needs to spell out:
 
-- **Your trade and your town** in the title and the first sentence: "Driving school in Fréjus" rather than "Welcome".
-- **One page for each important service**, with its practical details. On the [Auto-école La Tour de Mare](/en/work/auto-ecole-la-tour-de-mare/) site, every course (car, motorbike, accompanied driving) has its own page, so each one can be found on its own.
+- **Your trade and your town** in the title and the first sentence: "Plumber in Fréjus" rather than "Welcome".
+- **One page for each important service**, with its practical details. On the [EM Concept](/en/work/em-concept/) site, each of its five areas of work is set out with its services, so each one can be found on its own.
 - **The same name, address and phone number** as on your Google listing, written exactly the same way.
 - **The towns you serve**, if you travel to customers: not an artificial list, but the places where it's true and useful.
 

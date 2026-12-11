@@ -232,6 +232,36 @@
       "source": "/it/progetti/sr-bien-etre/",
       "destination": "/it/",
       "permanent": true
+    },
+    {
+      "source": "/realisations/auto-ecole-la-tour-de-mare",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/realisations/auto-ecole-la-tour-de-mare/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/work/auto-ecole-la-tour-de-mare",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/en/work/auto-ecole-la-tour-de-mare/",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/it/progetti/auto-ecole-la-tour-de-mare",
+      "destination": "/it/",
+      "permanent": true
+    },
+    {
+      "source": "/it/progetti/auto-ecole-la-tour-de-mare/",
+      "destination": "/it/",
+      "permanent": true
     }
   ],
   "headers": [

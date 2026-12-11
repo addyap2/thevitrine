@@ -73,18 +73,6 @@ export const casesIt: Record<string, CaseIt> = {
     design: "I siti sulla sicurezza spesso vendono paura: lucchetti, scudi, schermi blu. Questo fa la scelta opposta, quella dell'attenzione calma. Uno sfondo blu notte, il fascio di un faro che spazza il mare e un'unica luce dorata, ripresa dal biglietto da visita, per i filetti e le parole importanti. Le sezioni sono numerate in cifre romane, come le ore di un giornale di bordo, e il tono resta discreto, come vuole il mestiere.",
     seoDescription: "Il sito del Cabinet Thorelle, consulenza in sicurezza: una notte di guardia dalle 21:47 all'alba, due percorsi (aziende, privati) e un colloquio riservato.",
   },
-  autoecole: {
-    place: "Fréjus, Var",
-    client: "L'Auto-école La Tour de Mare è una scuola guida che serve Fréjus, Saint-Raphaël e l'est del Var: patente auto con cambio manuale o automatico, guida accompagnata, moto, ciclomotore, microcar e rimorchio. Con quasi 30 anni di esperienza alle spalle, figura tra le Migliori Scuole Guida di Francia 2026 secondo Auto Plus e VroomVroom.",
-    built: [
-      "Un sito di più pagine: corsi, prezzi, punti di forza della scuola, domande frequenti e contatti.",
-      "Una pagina per ogni corso, con cosa comprende e il prezzo di partenza.",
-      "Un listino dedicato e le possibilità di finanziamento (la patente a 1 € al giorno, il CPF).",
-      "Pittogrammi per riconoscere a colpo d'occhio ogni categoria di patente.",
-      "Il riconoscimento 2026 e il numero di autorizzazione della scuola visibili dalla home page.",
-    ],
-    design: "Un sito chiaro e ordinato, nei colori della scuola. Molte informazioni (categorie, età, prezzi, finanziamenti) sono organizzate in modo che allievi e genitori trovino in fretta il corso giusto.",
-  },
   "E-Mconcept": {
     place: "Var e Alpi Marittime",
     client: "EM Concept è da quindici anni elettricista e integratore audio-video nel Var e nelle Alpi Marittime: impianti elettrici e illuminazione, TV e video, home cinema, impianti audio, reti Wi-Fi, telecamere e allarmi. Un unico referente per tutto l'impianto, dal progetto all'accensione.",

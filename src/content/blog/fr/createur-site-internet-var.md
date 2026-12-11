@@ -7,8 +7,8 @@ slug: createur-site-internet-var
 key: choosing-var
 date: 2026-11-06
 status: published
-cover: autoecole
-cases: [autoecole, E-Mconcept, wall-street]
+cover: E-Mconcept
+cases: [manusecurite, E-Mconcept, wall-street]
 next: [website-cost, our-process]
 ---
 
@@ -24,7 +24,7 @@ Il n'y a pas de bon choix universel : tout dépend de votre temps, de votre budg
 
 ## Pourquoi un créateur local peut faire la différence
 
-Un créateur qui travaille dans le Var connaît votre clientèle : les habitués de l'année, les visiteurs de l'été, les propriétaires étrangers, les communes que vous desservez. Il sait qu'à Fréjus, un restaurant a besoin d'une version anglaise, qu'un artisan doit afficher sa zone d'intervention, qu'une auto-école est comparée par des parents autant que par des élèves. Le site de l'[auto-école La Tour de Mare](/realisations/auto-ecole-la-tour-de-mare/), par exemple, présente clairement ses formations, ses tarifs et son agrément pour ces deux publics.
+Un créateur qui travaille dans le Var connaît votre clientèle : les habitués de l'année, les visiteurs de l'été, les propriétaires étrangers, les communes que vous desservez. Il sait qu'à Fréjus, un restaurant a besoin d'une version anglaise et qu'un artisan doit afficher sa zone d'intervention. Le site d'[EM Concept](/realisations/em-concept/), par exemple, affiche clairement sa zone d'intervention, du Var aux Alpes-Maritimes.
 
 ## Ce qui fait le prix
 

@@ -8,7 +8,7 @@ key: trades-east-var
 date: 2026-11-06
 status: published
 cover: E-Mconcept
-cases: [E-Mconcept, planb-global-connect, autoecole]
+cases: [E-Mconcept, planb-global-connect, manusecurite]
 next: [tradespeople-website, local-google]
 ---
 

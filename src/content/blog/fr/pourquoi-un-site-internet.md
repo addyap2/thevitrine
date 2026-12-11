@@ -9,7 +9,7 @@ key: why-a-website
 date: 2026-10-22
 status: published
 cover: tandoor-global
-cases: [autoecole, tandoor-global]
+cases: [E-Mconcept, tandoor-global]
 next: [local-google, website-cost]
 ---
 
@@ -34,7 +34,7 @@ Avant de pousser votre porte ou de vous écrire, un visiteur veut savoir quelque
 - Où êtes-vous, et comment venir ?
 - Comment réserver, commander ou vous contacter ?
 
-Un bon site répond à ces questions en quelques secondes, sur un téléphone. Sur le site de l'[auto-école La Tour de Mare](/realisations/auto-ecole-la-tour-de-mare/), chaque formation a sa page avec son tarif « à partir de » ; sur celui de [Mr. Tandoors](/realisations/mr-tandoors/), un indicateur montre en direct si le restaurant est ouvert. Ce sont des détails, mais ce sont eux qui transforment une visite en appel.
+Un bon site répond à ces questions en quelques secondes, sur un téléphone. Sur le site d'[EM Concept](/realisations/em-concept/), chaque domaine d'intervention est détaillé avec ses services ; sur celui de [Mr. Tandoors](/realisations/mr-tandoors/), un indicateur montre en direct si le restaurant est ouvert. Ce sont des détails, mais ce sont eux qui transforment une visite en appel.
 
 ## Le point de départ de tout le reste
 
