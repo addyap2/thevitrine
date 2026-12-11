@@ -7,8 +7,8 @@ slug: site-internet-praticien-bien-etre
 key: wellbeing-website
 date: 2026-10-28
 status: published
-cover: stephanie
-cases: [stephanie, taquet]
+cover: taquet
+cases: [taquet]
 next: [local-google, our-process]
 ---
 
@@ -16,7 +16,7 @@ Prendre un premier rendez-vous avec un praticien, c'est un pas. On ne sait pas t
 
 ## 1. Une ambiance qui vous ressemble
 
-Avant les mots, il y a l'impression. Couleurs, photos, rythme de la page : le visiteur doit ressentir quelque chose de votre cabinet. Sur le site de [SR Bien-être](/realisations/sr-bien-etre/), à Saint-Raphaël, un écran d'accueil invite d'abord à respirer avant d'entrer : on comprend tout de suite l'esprit du lieu.
+Avant les mots, il y a l'impression. Couleurs, photos, rythme de la page : le visiteur doit ressentir quelque chose de votre cabinet. Un écran d'accueil qui invite d'abord à respirer, par exemple, fait comprendre tout de suite l'esprit du lieu.
 
 ## 2. Une page par soin, avec son prix
 
@@ -35,7 +35,7 @@ Dans ces métiers, on choisit une personne autant qu'une méthode. Présentez vo
 
 ## 4. Les questions qu'on n'ose pas poser
 
-Une FAQ bien pensée fait le travail du premier échange : « Comment se passe une première séance ? », « Faut-il venir avec une tenue particulière ? », « Combien de séances faut-il prévoir ? », « Vous déplacez-vous à domicile ? ». SR Bien-être y répond avant le premier rendez-vous.
+Une FAQ bien pensée fait le travail du premier échange : « Comment se passe une première séance ? », « Faut-il venir avec une tenue particulière ? », « Combien de séances faut-il prévoir ? », « Vous déplacez-vous à domicile ? ». Répondez-y avant le premier rendez-vous.
 
 ## 5. Réserver sans attendre
 

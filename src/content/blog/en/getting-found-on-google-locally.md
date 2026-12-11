@@ -8,7 +8,7 @@ key: local-google
 date: 2026-10-23
 status: published
 cover: wall-street
-cases: [wall-street, autoecole, stephanie]
+cases: [wall-street, autoecole, tandoor-global]
 next: [local-restaurants, trades-east-var]
 ---
 
@@ -51,7 +51,7 @@ Google doesn't guess, it reads. Your website needs to spell out:
 
 Most local searches happen on a phone, often outdoors. If the page is slow to appear, the visitor goes back to the map and calls the next one. A light website, with your hours and a call button visible straight away, keeps those visitors.
 
-On the [Wall Street](/en/work/wall-street-frejus/) site in Fréjus, the week's menu and booking are right there on arrival; on [SR Bien-être](/en/work/sr-bien-etre/) in Saint-Raphaël, each treatment is described simply, with a clear way to book.
+On the [Wall Street](/en/work/wall-street-frejus/) site in Fréjus, the week's menu and booking are right there on arrival; on [Mr. Tandoors](/en/work/mr-tandoors/), a live sign shows whether the restaurant is open.
 
 ## 5. What we add "under the bonnet"
 

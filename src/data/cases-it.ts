@@ -35,18 +35,6 @@ export const casesIt: Record<string, CaseIt> = {
     ],
     design: "Un'identità da pub senza complessi: grandi titoli in maiuscolo, colori decisi e banner che scorrono come lo schermo di un bar. Il sito segue il ritmo del locale: ciò che cambia ogni settimana, il piatto del giorno e il programma, è la prima cosa che si vede.",
   },
-  "so-good-diner": {
-    place: "Fréjus, Var",
-    client: "Il So Good Diner è uno snack bar gourmet nel centro di Fréjus: hamburger, kumpir, box da condividere e panini. Il pane arriva ogni giorno dal fornaio, la carne fresca dal macellaio, le salse sono fatte sul posto e le bistecche vengono cotte davanti a te.",
-    built: [
-      "Il menu completo per categoria, con il prezzo del piatto da solo e in menu.",
-      "Una sezione su come nasce ogni piatto: pane artigianale, carne del macellaio, salse fatte in casa.",
-      "Le recensioni dei clienti e una galleria fotografica.",
-      "Le domande frequenti, l'indirizzo e le indicazioni in un tocco.",
-      "Versioni in francese e in inglese.",
-    ],
-    design: "Uno stile da diner americano su fondo scuro, con titoli possenti e tocchi di giallo senape. La promessa della casa, «preparato davanti a te», è affidata al titolo d'apertura e ai quattro impegni elencati subito sotto.",
-  },
   "tandoor-global": {
     place: "Fréjus, Var",
     client: "Mr. Tandoors è un ristorante indiano nel cuore di Fréjus. Tutta la carne è certificata halal e i piatti sono cotti in un vero forno tandoor: biryani, naan, curry, tikka masala. Si mangia in sala, in un ambiente decorato con cocktail bar, oppure da asporto.",
@@ -108,18 +96,6 @@ export const casesIt: Record<string, CaseIt> = {
       "Chiamata e WhatsApp disponibili da ogni pagina.",
     ],
     design: "Il sito mette in scena il mestiere: la luce che si accende e si spegne nella sala mostra con un solo gesto cosa installa l'azienda. Fondo scuro, caratteri eleganti e animazioni su misura danno un'immagine di alta gamma, all'altezza degli impianti stessi.",
-  },
-  stephanie: {
-    place: "Saint-Raphaël, Var",
-    client: "SR Bien-être è lo studio di una sofrologa e operatrice di trattamenti energetici a Saint-Raphaël. Lavora con adulti, adolescenti e bambini: sofrologia, trattamenti energetici e Reiki, linfodrenaggio, massaggio modellante e yoga per bambini, in studio o a domicilio nei dintorni di Saint-Raphaël.",
-    built: [
-      "Una schermata di benvenuto che invita a respirare prima di entrare nel sito.",
-      "Una pagina per ogni trattamento, con i suoi benefici e il prezzo.",
-      "La presentazione della professionista e dello studio.",
-      "Le domande frequenti, per rispondere ai dubbi prima del primo appuntamento.",
-      "La prenotazione online, disponibile da ogni pagina.",
-    ],
-    design: "Tutto invita alla calma: colori tenui, tanto spazio e parole scelte con cura (ascolto, dolcezza, gentilezza). La schermata «Respira» dà il tono fin dal primo secondo, e la prenotazione è sempre a portata di mano.",
   },
   taquet: {
     place: "Psicologia ed editoria",

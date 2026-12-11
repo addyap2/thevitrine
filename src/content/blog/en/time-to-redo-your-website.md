@@ -7,7 +7,7 @@ slug: time-to-redo-your-website
 key: redesign-signs
 date: 2026-10-28
 status: published
-cover: so-good-diner
+cover: planb-global-connect
 next: [website-cost, local-google]
 ---
 

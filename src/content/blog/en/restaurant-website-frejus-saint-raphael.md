@@ -7,8 +7,8 @@ slug: restaurant-website-frejus-saint-raphael
 key: local-restaurants
 date: 2026-11-06
 status: published
-cover: so-good-diner
-cases: [wall-street, so-good-diner, tandoor-global]
+cover: tandoor-global
+cases: [wall-street, tandoor-global, ristorante-lola]
 next: [restaurant-website, tourist-season]
 ---
 
@@ -29,11 +29,11 @@ In season, searches look like this: "restaurant Fréjus", "burger Saint-Raphaël
 - **where you are**, and how to get there;
 - **how to book**, or order takeaway.
 
-On [Mr. Tandoors](/en/work/mr-tandoors/), a live sign shows whether the restaurant is open, and the "Order takeaway" button is visible as soon as you arrive. [So Good Diner](/en/work/so-good-diner/), in the centre of Fréjus, shows its full menu, reviews and one-tap directions.
+On [Mr. Tandoors](/en/work/mr-tandoors/), a live sign shows whether the restaurant is open, and the "Order takeaway" button is visible as soon as you arrive.
 
 ## Speak to visitors in their language
 
-Some summer customers don't read French. An English version of your menu and practical details is often enough to win them over from the restaurant next door. Wall Street and So Good Diner both have English versions; we go into more detail in our article on [the tourist season](/en/blog/tourist-season-website-french-riviera/).
+Some summer customers don't read French. An English version of your menu and practical details is often enough to win them over from the restaurant next door. Wall Street and Mr. Tandoors both have English versions; we go into more detail in our article on [the tourist season](/en/blog/tourist-season-website-french-riviera/).
 
 ## Your Google listing and your site, together
 

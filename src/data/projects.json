@@ -38,25 +38,6 @@
     "image": "/shots/wall-street.jpg"
   },
   {
-    "slug": "so-good-diner",
-    "title": "So Good Diner",
-    "description": {
-      "fr": "Un univers visuel inspiré des diners américains pour présenter la carte et le travail fait maison. Les spécialités, les avis et les photos accompagnent la découverte du lieu, avec les prix et l'itinéraire à portée de main.",
-      "en": "An American diner-inspired design that introduces the menu and the care behind the homemade food. Specialities, reviews and photos give visitors a feel for the place, with prices and directions close at hand.",
-      "it": "Un'identità visiva ispirata ai diner americani per presentare il menu e la preparazione fatta in casa. Specialità, recensioni e fotografie fanno scoprire il locale, con prezzi e indicazioni sempre a portata di mano."
-    },
-    "url": "https://so-good-diner.vercel.app",
-    "repo": "https://github.com/addyap2/so-good-diner",
-    "maker": "Antony",
-    "category": "food",
-    "tags": [],
-    "featured": false,
-    "inProgress": false,
-    "order": 3,
-    "updated": "2026-11-06T13:01:02Z",
-    "image": "/shots/so-good-diner.jpg"
-  },
-  {
     "repo": null,
     "category": "food",
     "tags": [],
@@ -150,25 +131,6 @@
     "order": 5,
     "updated": "2026-11-15T09:20:32Z",
     "image": "/shots/manusecurite.jpg"
-  },
-  {
-    "slug": "stephanie",
-    "title": "SR Bien-être",
-    "description": {
-      "fr": "Un site à l'atmosphère apaisante qui présente la praticienne et ses différents accompagnements. Chaque prestation dispose de ses explications et de son tarif, pour aider les visiteurs à préparer un premier rendez-vous et à réserver en ligne.",
-      "en": "A calm, welcoming site that introduces the practitioner and the support she offers. Each service has its own explanation and price, helping visitors prepare for a first appointment and book online.",
-      "it": "Un sito dall'atmosfera rilassante che presenta la professionista e i percorsi proposti. Ogni servizio ha una spiegazione e un prezzo, per aiutare i visitatori a preparare il primo appuntamento e a prenotare online."
-    },
-    "url": "https://www.srbienetre.fr",
-    "repo": "https://github.com/addyap2/stephanie",
-    "maker": "Antony",
-    "category": "wellbeing",
-    "tags": [],
-    "featured": false,
-    "inProgress": false,
-    "order": 1,
-    "updated": "2026-11-06T13:01:06Z",
-    "image": "/shots/stephanie.jpg"
   },
   {
     "repo": "https://github.com/bourgoisju/taquet",

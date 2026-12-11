@@ -8,7 +8,7 @@ key: choosing-var
 date: 2026-11-06
 status: published
 cover: autoecole
-cases: [autoecole, E-Mconcept, stephanie]
+cases: [autoecole, E-Mconcept, wall-street]
 next: [website-cost, our-process]
 ---
 

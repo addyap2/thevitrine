@@ -7,8 +7,8 @@ slug: websites-for-wellbeing-practitioners
 key: wellbeing-website
 date: 2026-10-28
 status: published
-cover: stephanie
-cases: [stephanie, taquet]
+cover: taquet
+cases: [taquet]
 next: [local-google, our-process]
 ---
 
@@ -16,7 +16,7 @@ Booking a first appointment with a practitioner is a step. People don't always k
 
 ## 1. A feel that matches yours
 
-Before the words comes the impression. Colours, photos, the pace of the page: visitors should sense something of your practice. On [SR Bien-être](/en/work/sr-bien-etre/) in Saint-Raphaël, a welcome screen first invites you to breathe before entering: you understand the spirit of the place straight away.
+Before the words comes the impression. Colours, photos, the pace of the page: visitors should sense something of your practice. A welcome screen that first invites visitors to breathe, for example, conveys the spirit of the place straight away.
 
 ## 2. One page per treatment, with its price
 
@@ -35,7 +35,7 @@ In these fields, people choose a person as much as a method. Share your backgrou
 
 ## 4. The questions people don't like to ask
 
-A well-thought-out FAQ does the work of a first conversation: "What happens in a first session?", "Do I need to wear anything special?", "How many sessions should I plan for?", "Do you do home visits?". SR Bien-être answers them before the first appointment.
+A well-thought-out FAQ does the work of a first conversation: "What happens in a first session?", "Do I need to wear anything special?", "How many sessions should I plan for?", "Do you do home visits?". Answer them before the first appointment.
 
 ## 5. Book without waiting
 

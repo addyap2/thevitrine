@@ -9,7 +9,7 @@ key: restaurant-website
 date: 2026-10-22
 status: published
 cover: ristorante-lola
-cases: [ristorante-lola, wall-street, so-good-diner]
+cases: [ristorante-lola, wall-street, tandoor-global]
 next: [local-restaurants, local-google]
 ---
 
@@ -37,7 +37,7 @@ Depending on how you work: a button to call, a booking link, WhatsApp, or takeaw
 
 ## 5. Make people hungry
 
-Photos of your food and your dining room, a few words about your cooking and your story. On the [So Good Diner](/en/work/so-good-diner/) site, four simple commitments (baker's bread, butcher's meat, homemade sauces, cooked in front of you) say in one line what makes it different.
+Photos of your food and your dining room, a few words about your cooking and your story. A few simple commitments (baker's bread, homemade sauces, cooked in front of you) say in one line what makes you different.
 
 ## 6. Directions and languages
 

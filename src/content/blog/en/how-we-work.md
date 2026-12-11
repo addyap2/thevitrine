@@ -9,7 +9,7 @@ date: 2026-10-23
 updated: 2026-10-23
 status: published
 cover: autoecole
-cases: [autoecole, planb-global-connect, so-good-diner]
+cases: [autoecole, planb-global-connect, tandoor-global]
 next: [website-cost, domain-hosting]
 ---
 
@@ -65,6 +65,6 @@ A website keeps changing: a new menu, summer hours, a new service. Before launch
 
 ## What it looks like when it's done
 
-The [Auto-école La Tour de Mare](/en/work/auto-ecole-la-tour-de-mare/) site shows every course with its price; [Plan B Concept](/en/work/plan-b-concept/) speaks English and French to overseas owners; [So Good Diner](/en/work/so-good-diner/) makes you hungry from the first line. Three trades, three different websites, the same method.
+The [Auto-école La Tour de Mare](/en/work/auto-ecole-la-tour-de-mare/) site shows every course with its price; [Plan B Concept](/en/work/plan-b-concept/) speaks English and French to overseas owners; [Mr. Tandoors](/en/work/mr-tandoors/) makes you hungry from the first line. Three trades, three different websites, the same method.
 
 Ready to start? [Start your project](/en/quote/) in a few minutes, or [ask us a question](/en/contact/).

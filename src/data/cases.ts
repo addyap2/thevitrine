@@ -86,35 +86,6 @@ export const cases: Record<string, CaseStudy> = {
     },
   },
 
-  "so-good-diner": {
-    status: "published",
-    place: { fr: "Fréjus, Var", en: "Fréjus, Var" },
-    client: {
-      fr: "So Good Diner est un snack gourmand du centre de Fréjus : burgers, kumpir, box à partager et sandwichs. Le pain vient chaque jour du boulanger, la viande fraîche du boucher, les sauces sont faites sur place, et les steaks sont saisis devant les clients.",
-      en: "So Good Diner is a gourmet snack bar in the centre of Fréjus: burgers, kumpir, sharing boxes and sandwiches. The bread comes from the baker every day, the fresh meat from the butcher, the sauces are made on site and the steaks are seared in front of you.",
-    },
-    built: {
-      fr: [
-        "La carte complète, classée par catégorie, avec le prix seul et le prix en menu.",
-        "Une section qui présente la maison : pain artisanal, viande du boucher, sauces maison.",
-        "Les avis des clients et une galerie de photos.",
-        "Une FAQ, l'adresse et l'itinéraire en un geste.",
-        "Une version française et une version anglaise.",
-      ],
-      en: [
-        "The full menu by category, with the price on its own and as a meal.",
-        "A section on how the food is made: artisan bread, butcher's meat, homemade sauces.",
-        "Customer reviews and a photo gallery.",
-        "An FAQ, the address and one-tap directions.",
-        "French and English versions.",
-      ],
-    },
-    design: {
-      fr: "Un univers de diner américain sur fond sombre, avec des titres massifs et des touches de jaune moutarde. Le message de la maison, « préparé sous vos yeux », est porté par le titre d'accueil et par les quatre engagements affichés juste en dessous.",
-      en: "An American-diner look on a dark background, with heavy headlines and touches of mustard yellow. The house promise, \"prepared before your eyes\", is carried by the opening headline and the four commitments set out just below it.",
-    },
-  },
-
   "tandoor-global": {
     status: "published",
     place: { fr: "Fréjus, Var", en: "Fréjus, Var" },
@@ -260,35 +231,6 @@ export const cases: Record<string, CaseStudy> = {
     design: {
       fr: "Le site met en scène le savoir-faire : la lumière qui s'allume et s'éteint dans la pièce montre en un geste ce que l'entreprise installe. Fond sombre, typographie élégante et animations sur mesure donnent une image haut de gamme, à la hauteur des installations réalisées.",
       en: "The site stages the craft: the light going on and off in the room shows in one gesture what the company installs. A dark background, elegant type and custom animations give a high-end image that matches the installations themselves.",
-    },
-  },
-
-  stephanie: {
-    status: "published",
-    place: { fr: "Saint-Raphaël, Var", en: "Saint-Raphaël, Var" },
-    client: {
-      fr: "SR Bien-être est le cabinet d'une sophrologue et énergéticienne à Saint-Raphaël. Elle accompagne adultes, adolescents et enfants : sophrologie, soins énergétiques et Reiki, drainage lymphatique, massage modelant et yoga pour enfants, au cabinet ou à domicile autour de Saint-Raphaël.",
-      en: "SR Bien-être is the practice of a sophrologist and energy therapist in Saint-Raphaël. She works with adults, teenagers and children: sophrology, energy healing and Reiki, lymphatic drainage, sculpting massage and yoga for children, at the practice or at home around Saint-Raphaël.",
-    },
-    built: {
-      fr: [
-        "Un écran d'accueil qui invite à respirer avant d'entrer sur le site.",
-        "Une fiche par accompagnement, avec ses bienfaits et son tarif.",
-        "La présentation de la praticienne et du cabinet.",
-        "Une FAQ pour répondre aux questions avant un premier rendez-vous.",
-        "La réservation en ligne, accessible depuis chaque page.",
-      ],
-      en: [
-        "A welcome screen that invites you to breathe before entering the site.",
-        "A page for each treatment, with its benefits and price.",
-        "An introduction to the practitioner and the practice.",
-        "An FAQ that answers questions before a first appointment.",
-        "Online booking, available from every page.",
-      ],
-    },
-    design: {
-      fr: "Tout invite au calme : couleurs douces, beaucoup d'espace, mots choisis (écoute, douceur, bienveillance). L'écran d'accueil « Respirez » donne le ton dès la première seconde, et la prise de rendez-vous reste toujours à portée de main.",
-      en: "Everything invites calm: soft colours, plenty of space and carefully chosen words (listening, gentleness, kindness). The \"Breathe\" welcome screen sets the tone from the first second, and booking is always within reach.",
     },
   },
 
@@ -661,13 +603,11 @@ if (missingIt.length) console.warn(`[cases] No Italian text yet in src/data/case
 const publishedSlugs: Record<string, string> = {
   "ristorante-lola": "ristorante-da-lola",
   "wall-street": "wall-street-frejus",
-  "so-good-diner": "so-good-diner",
   "tandoor-global": "mr-tandoors",
   "planb-global-connect": "plan-b-concept",
   "manusecurite": "cabinet-thorelle",
   "autoecole": "auto-ecole-la-tour-de-mare",
   "E-Mconcept": "em-concept",
-  "stephanie": "sr-bien-etre",
   "taquet": "annick-taquet-assoignons",
   "filton-athletic-fc": "filton-athletic-fc",
   "filton-social-club": "filton-district-social-club",

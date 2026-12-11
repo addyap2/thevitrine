@@ -172,6 +172,66 @@
       "source": "/it/progetti/sap-mm-training/",
       "destination": "/it/",
       "permanent": true
+    },
+    {
+      "source": "/realisations/so-good-diner",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/realisations/so-good-diner/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/work/so-good-diner",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/en/work/so-good-diner/",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/it/progetti/so-good-diner",
+      "destination": "/it/",
+      "permanent": true
+    },
+    {
+      "source": "/it/progetti/so-good-diner/",
+      "destination": "/it/",
+      "permanent": true
+    },
+    {
+      "source": "/realisations/sr-bien-etre",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/realisations/sr-bien-etre/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/work/sr-bien-etre",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/en/work/sr-bien-etre/",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/it/progetti/sr-bien-etre",
+      "destination": "/it/",
+      "permanent": true
+    },
+    {
+      "source": "/it/progetti/sr-bien-etre/",
+      "destination": "/it/",
+      "permanent": true
     }
   ],
   "headers": [

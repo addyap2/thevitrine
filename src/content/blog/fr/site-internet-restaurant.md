@@ -9,7 +9,7 @@ key: restaurant-website
 date: 2026-10-22
 status: published
 cover: ristorante-lola
-cases: [ristorante-lola, wall-street, so-good-diner]
+cases: [ristorante-lola, wall-street, tandoor-global]
 next: [local-restaurants, local-google]
 ---
 
@@ -37,7 +37,7 @@ Selon votre façon de travailler : un bouton pour appeler, un lien vers la rése
 
 ## 5. Donner envie
 
-Des photos de vos plats et de votre salle, quelques mots sur votre cuisine et votre histoire. Sur le site de [So Good Diner](/realisations/so-good-diner/), quatre engagements simples (pain du boulanger, viande du boucher, sauces maison, cuisson devant vous) disent en une ligne ce qui fait la différence.
+Des photos de vos plats et de votre salle, quelques mots sur votre cuisine et votre histoire. Quelques engagements simples (pain du boulanger, sauces maison, cuisson devant vous) disent en une ligne ce qui fait la différence.
 
 ## 6. L'itinéraire et les langues
 

@@ -8,7 +8,7 @@ key: local-google
 date: 2026-10-23
 status: published
 cover: wall-street
-cases: [wall-street, autoecole, stephanie]
+cases: [wall-street, autoecole, tandoor-global]
 next: [local-restaurants, trades-east-var]
 ---
 
@@ -51,7 +51,7 @@ Google ne devine pas : il lit. Votre site doit dire en toutes lettres :
 
 La plupart des recherches locales se font sur un téléphone, souvent dehors. Si la page met du temps à s'afficher, le visiteur revient à la carte et appelle le suivant. Un site léger, avec les horaires et le bouton d'appel visibles tout de suite, garde ces visiteurs.
 
-Sur le site du [Wall Street](/realisations/wall-street-frejus/), à Fréjus, le menu de la semaine et la réservation sont accessibles dès l'arrivée ; sur celui de [SR Bien-être](/realisations/sr-bien-etre/), à Saint-Raphaël, chaque soin est décrit simplement, avec un moyen clair de prendre rendez-vous.
+Sur le site du [Wall Street](/realisations/wall-street-frejus/), à Fréjus, le menu de la semaine et la réservation sont accessibles dès l'arrivée ; sur celui de [Mr. Tandoors](/realisations/mr-tandoors/), un indicateur montre en direct si le restaurant est ouvert.
 
 ## 5. Ce que nous ajoutons « sous le capot »
 

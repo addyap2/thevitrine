@@ -23,7 +23,7 @@ const t = strings[lang];
 const other: Lang = lang === "en" ? "fr" : "en";
 
 // One striking site per kind of client.
-const pick = ["ristorante-lola", "autoecole", "speakup-ai-english-trainer", "E-Mconcept", "stephanie", "wall-street"];
+const pick = ["ristorante-lola", "autoecole", "speakup-ai-english-trainer", "E-Mconcept", "taquet", "wall-street"];
 const panes = pick
   .map((s) => projects.find((p) => p.slug === s))
   .filter((p): p is Project => !!p && !!p.image && !!p.url);
