@@ -6,9 +6,10 @@ lang: fr
 slug: artisan-est-varois-site-internet
 key: trades-east-var
 date: 2026-11-06
+updated: 2026-12-12
 status: published
-cover: E-Mconcept
-cases: [E-Mconcept, planb-global-connect, manusecurite]
+cover: planb-global-connect
+cases: [planb-global-connect, manusecurite]
 next: [tradespeople-website, local-google]
 ---
 
@@ -24,7 +25,7 @@ Attention à l'excès inverse : créer une page quasi identique pour chaque comm
 
 Vos photos de chantier sont votre meilleure publicité. Légendez-les avec le type de travaux et la commune : « Tableau électrique refait à Fréjus », « Terrasse en bois à Saint-Raphaël ». Les visiteurs se projettent, et Google comprend où vous travaillez.
 
-Le site d'[EM Concept](/realisations/em-concept/), électricien et intégrateur audiovisuel dans le Var et les Alpes-Maritimes, présente ses réalisations dans une galerie filtrable par type d'intervention.
+Classez-les par type de travaux : le visiteur va droit à ce qui le concerne.
 
 ## Votre fiche Google, avec des avis
 
@@ -36,7 +37,7 @@ Entre Fréjus et Sainte-Maxime, une partie des maisons appartient à des propri�
 
 ## Être joignable tout de suite
 
-Un client avec une panne n'attend pas. Le bouton d'appel, le lien WhatsApp et la demande de devis doivent être visibles sur chaque page de votre site, et fonctionner d'un geste sur téléphone. EM Concept propose la demande de visite ou de devis gratuit en une seule étape.
+Un client avec une panne n'attend pas. Le bouton d'appel, le lien WhatsApp et la demande de devis doivent être visibles sur chaque page de votre site, et fonctionner d'un geste sur téléphone. Plus la demande est courte, plus elle a de chances d'être envoyée.
 
 ## En résumé
 

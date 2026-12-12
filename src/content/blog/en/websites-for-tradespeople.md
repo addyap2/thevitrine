@@ -6,9 +6,10 @@ lang: en
 slug: websites-for-tradespeople
 key: tradespeople-website
 date: 2026-10-28
+updated: 2026-12-12
 status: published
-cover: E-Mconcept
-cases: [E-Mconcept, planb-global-connect, manusecurite]
+cover: planb-global-connect
+cases: [planb-global-connect, manusecurite]
 next: [trades-east-var, local-google]
 ---
 
@@ -18,11 +19,11 @@ Electrician, plumber, builder, joiner, landscaper: customers often find you by w
 
 On arrival, visitors should understand your trade and the area you cover within three seconds: "Electrician in Fréjus, Saint-Raphaël and the eastern Var". That's also what helps Google show you to the right people.
 
-If you do several things, give each its own page. [EM Concept](/en/work/em-concept/), an electrician and audio-visual integrator, presents its five areas (electrical work, video, home cinema, sound, networks and security), each with its services in detail.
+If you do several things, give each its own page. An electrician who also fits alarms should present the two separately, each with its services in detail: visitors find what they're after straight away, and so does Google.
 
 ## 2. Your work, in photos
 
-For a tradesperson, nothing beats photos of finished jobs. A clear gallery, sorted by type of work if possible, says more than a long speech. EM Concept's gallery can be filtered by type of job, so visitors go straight to what concerns them.
+For a tradesperson, nothing beats photos of finished jobs. A clear gallery, sorted by type of work if possible, says more than a long speech. That way, visitors go straight to what concerns them.
 
 Get into the habit of photographing your jobs, before and after. It's the raw material of your website.
 
@@ -37,7 +38,7 @@ Before letting someone into their home, people want reassurance. Highlight:
 
 ## 4. A quote in one tap
 
-Once visitors are convinced, don't lose them. A call button visible on every page, a WhatsApp link, and a short form to ask for a quote or a visit. On EM Concept's site, asking for a free visit or quote takes a single step, and calling or WhatsApp are available from every page.
+Once visitors are convinced, don't lose them. A call button visible on every page, a WhatsApp link, and a short form to ask for a quote or a visit. On the [Plan B Concept](/en/work/plan-b-concept/) site, a project questionnaire prepares the first conversation, and clients can get in touch directly on WhatsApp.
 
 ## 5. Built for phones
 

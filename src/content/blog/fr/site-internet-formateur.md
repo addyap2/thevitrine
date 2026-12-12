@@ -6,10 +6,10 @@ lang: fr
 slug: site-internet-formateur
 key: training-website
 date: 2026-10-28
-updated: 2026-11-08
+updated: 2026-12-12
 status: published
 cover: toeic-success-hub
-cases: [toeic-success-hub, student-mark-tracker, cloe-prep-path]
+cases: [toeic-success-hub, speakup-ai-english-trainer, cloe-prep-path]
 next: [ai-built-websites, website-cost]
 ---
 
@@ -46,7 +46,7 @@ Demande de devis, premier appel gratuit, WhatsApp : proposez plusieurs portes d'
 
 ## 6. Des outils au service de vos stagiaires
 
-Un site de formation peut aussi devenir un outil de travail : exercices en ligne, simulateurs d'examen, ou un espace privé de suivi. [Student Mark Tracker](/realisations/student-mark-tracker/), créé pour les formations d'Antony, réunit derrière une connexion les documents, les notes et la progression de chaque apprenant.
+Un site de formation peut aussi devenir un outil de travail : exercices en ligne, simulateurs d'examen, ou un espace privé de suivi. [SpeakUp AI](/realisations/speakup-ai/), par exemple, permet de s'entraîner à converser en anglais avec une IA.
 
 ## 7. Dans les langues de vos publics
 

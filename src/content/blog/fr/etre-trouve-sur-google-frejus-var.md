@@ -6,9 +6,10 @@ lang: fr
 slug: etre-trouve-sur-google-frejus-var
 key: local-google
 date: 2026-10-23
+updated: 2026-12-12
 status: published
 cover: wall-street
-cases: [wall-street, E-Mconcept, tandoor-global]
+cases: [wall-street, planb-global-connect, manusecurite]
 next: [local-restaurants, trades-east-var]
 ---
 
@@ -43,7 +44,7 @@ Répondez à chaque avis, y compris aux moins bons, calmement et brièvement. Le
 Google ne devine pas : il lit. Votre site doit dire en toutes lettres :
 
 - **Votre métier et votre ville** dans le titre et la première phrase : « Plombier à Fréjus » plutôt que « Bienvenue ».
-- **Une page par service important**, avec ses informations pratiques. Sur le site d'[EM Concept](/realisations/em-concept/), chacun des cinq domaines d'intervention est présenté avec ses services, ce qui permet d'être trouvé sur chacun.
+- **Une page par service important**, avec ses informations pratiques. Sur le site du [Cabinet Thorelle](/realisations/cabinet-thorelle/), les entreprises et les particuliers ont chacun leur parcours, avec leurs prestations.
 - **Les mêmes nom, adresse et téléphone** que sur votre fiche Google, écrits exactement de la même façon.
 - **Les villes que vous servez**, si vous vous déplacez : Fréjus, Saint-Raphaël, Puget-sur-Argens, Roquebrune-sur-Argens, Sainte-Maxime… sans en faire une liste artificielle, mais là où c'est vrai et utile.
 
@@ -51,7 +52,7 @@ Google ne devine pas : il lit. Votre site doit dire en toutes lettres :
 
 La plupart des recherches locales se font sur un téléphone, souvent dehors. Si la page met du temps à s'afficher, le visiteur revient à la carte et appelle le suivant. Un site léger, avec les horaires et le bouton d'appel visibles tout de suite, garde ces visiteurs.
 
-Sur le site du [Wall Street](/realisations/wall-street-frejus/), à Fréjus, le menu de la semaine et la réservation sont accessibles dès l'arrivée ; sur celui de [Mr. Tandoors](/realisations/mr-tandoors/), un indicateur montre en direct si le restaurant est ouvert.
+Sur le site du [Wall Street](/realisations/wall-street-frejus/), à Fréjus, le menu de la semaine et la réservation sont accessibles dès l'arrivée, et un indicateur montre si l'établissement est ouvert.
 
 ## 5. Ce que nous ajoutons « sous le capot »
 

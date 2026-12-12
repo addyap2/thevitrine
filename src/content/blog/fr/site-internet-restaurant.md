@@ -1,7 +1,7 @@
 ---
 title: "Site internet de restaurant : ce qu'il doit faire, avant tout"
 seoTitle: "Site de restaurant : les indispensables"
-updated: 2026-10-22
+updated: 2026-12-12
 description: "Horaires, carte, réservation, itinéraire : ce que vos clients cherchent sur le site de votre restaurant, et comment le leur donner en quelques secondes."
 lang: fr
 slug: site-internet-restaurant
@@ -9,7 +9,7 @@ key: restaurant-website
 date: 2026-10-22
 status: published
 cover: ristorante-lola
-cases: [ristorante-lola, wall-street, tandoor-global]
+cases: [ristorante-lola, wall-street]
 next: [local-restaurants, local-google]
 ---
 
@@ -19,7 +19,7 @@ Quand quelqu'un cherche un restaurant, il a souvent faim, il est souvent sur son
 
 La première question est presque toujours : « Est-ce ouvert ? » Affichez vos horaires et votre jour de fermeture dès l'accueil, et rendez le numéro cliquable.
 
-Sur le site du [Ristorante da Lola](/realisations/ristorante-da-lola/), un bandeau rappelle en permanence les horaires, le jour de fermeture et le numéro pour réserver. Sur celui de [Mr. Tandoors](/realisations/mr-tandoors/), un indicateur montre en direct si le restaurant est ouvert.
+Sur le site du [Ristorante da Lola](/realisations/ristorante-da-lola/), un bandeau rappelle en permanence les horaires, le jour de fermeture et le numéro pour réserver. Sur celui du [Wall Street](/realisations/wall-street-frejus/), un indicateur montre si l'établissement est ouvert.
 
 ## 2. La carte, en texte, pas en PDF
 

@@ -1,15 +1,15 @@
 ---
 title: "Créer un site avec l'IA : ce qui change, et ce qui ne change pas"
 seoTitle: "Créer un site avec l'IA : notre méthode"
-updated: 2026-10-22
+updated: 2026-12-12
 description: "Nous utilisons l'IA pour créer vos sites. Ce qu'elle fait vraiment, ce qu'elle ne fait pas, et pourquoi votre site ne sera pas générique."
 lang: fr
 slug: creer-un-site-avec-l-ia
 key: ai-built-websites
 date: 2026-10-22
 status: published
-cover: E-Mconcept
-cases: [E-Mconcept, filton-athletic-fc, wall-street]
+cover: filton-athletic-fc
+cases: [manusecurite, filton-athletic-fc, wall-street]
 next: [our-process, why-a-website]
 ---
 
@@ -40,7 +40,7 @@ Le résultat, c'est du temps gagné sur ce qui est répétitif. Et ce temps, nou
 
 Un site « fait par l'IA » sans regard humain finit souvent par ressembler à tous les autres. Le nôtre part de votre activité.
 
-Comparez quelques sites de cette vitrine : la pizzeria [Ristorante da Lola](/realisations/ristorante-da-lola/) et ses tons de braise, le pub [Wall Street](/realisations/wall-street-frejus/) et son agenda de la semaine, le club [Filton Athletic FC](/realisations/filton-athletic-fc/) et son histoire liée au Concorde, ou l'électricien [EM Concept](/realisations/em-concept/) où l'on éteint la lumière d'une salle de cinéma. Mêmes outils, résultats très différents, parce que chaque site part d'une histoire différente.
+Comparez quelques sites de cette vitrine : la pizzeria [Ristorante da Lola](/realisations/ristorante-da-lola/) et ses tons de braise, le pub [Wall Street](/realisations/wall-street-frejus/) et son agenda de la semaine, le club [Filton Athletic FC](/realisations/filton-athletic-fc/) et son histoire liée au Concorde, ou le [Cabinet Thorelle](/realisations/cabinet-thorelle/), dont la page d'accueil traverse une nuit de veille. Mêmes outils, résultats très différents, parce que chaque site part d'une histoire différente.
 
 ## Ce que cela vous apporte
 

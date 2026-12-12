@@ -1,7 +1,7 @@
 ---
 title: "Restaurant websites: what they have to do first"
 seoTitle: "Restaurant website essentials"
-updated: 2026-10-22
+updated: 2026-12-12
 description: "Opening hours, menu, booking, directions: what diners look for on your restaurant's website, and how to give it to them in seconds."
 lang: en
 slug: restaurant-website
@@ -9,7 +9,7 @@ key: restaurant-website
 date: 2026-10-22
 status: published
 cover: ristorante-lola
-cases: [ristorante-lola, wall-street, tandoor-global]
+cases: [ristorante-lola, wall-street]
 next: [local-restaurants, local-google]
 ---
 
@@ -19,7 +19,7 @@ When someone's looking for a restaurant, they're often hungry, often on their ph
 
 The first question is nearly always: "Is it open?" Show your hours and closing day on the home page, and make your number tappable.
 
-On the [Ristorante da Lola](/en/work/ristorante-da-lola/) site, a bar always shows the hours, the closing day and the number to book. On [Mr. Tandoors](/en/work/mr-tandoors/), a live sign shows whether the restaurant is open right now.
+On the [Ristorante da Lola](/en/work/ristorante-da-lola/) site, a bar always shows the hours, the closing day and the number to book. On [Wall Street](/en/work/wall-street-frejus/), a sign shows whether the place is open right now.
 
 ## 2. The menu as text, not a PDF
 

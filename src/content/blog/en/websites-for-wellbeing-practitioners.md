@@ -6,9 +6,10 @@ lang: en
 slug: websites-for-wellbeing-practitioners
 key: wellbeing-website
 date: 2026-10-28
+updated: 2026-12-12
 status: published
-cover: taquet
-cases: [taquet]
+cover: manusecurite
+cases: [manusecurite, jan-stenborg]
 next: [local-google, our-process]
 ---
 
@@ -47,6 +48,6 @@ Be clear about what you offer, without promising a cure. Depending on your pract
 
 ## Beyond sessions
 
-Some practitioners write, run workshops or give talks. The site of [Annick Taquet-Assoignons](/en/work/annick-taquet-assoignons/), a clinical psychologist and author of eleven books, presents her children's picture books sorted by theme and age, her books for professional and family carers, and her upcoming book signings. The website becomes the shop window for everything you do.
+Some practitioners write, run workshops or give talks. Show them alongside your sessions, with the next dates. In another field, the site of novelist [Jan Stenborg](/en/work/jan-stenborg/) presents his books one by one, along with the next signing. The website becomes the shop window for everything you do.
 
 [Tell us about your practice](/en/quote/): we'll build a site that feels like you and reassures your future clients.

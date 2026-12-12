@@ -6,10 +6,10 @@ lang: en
 slug: websites-for-trainers
 key: training-website
 date: 2026-10-28
-updated: 2026-11-08
+updated: 2026-12-12
 status: published
 cover: toeic-success-hub
-cases: [toeic-success-hub, student-mark-tracker, cloe-prep-path]
+cases: [toeic-success-hub, speakup-ai-english-trainer, cloe-prep-path]
 next: [ai-built-websites, website-cost]
 ---
 
@@ -46,7 +46,7 @@ Quote request, free first call, WhatsApp: offer several ways in, and say when yo
 
 ## 6. Tools for your learners
 
-A training website can also become a working tool: online exercises, exam simulators, or a private progress area. [Student Mark Tracker](/en/work/student-mark-tracker/), built for Antony's courses, keeps each learner's documents, marks and progress together behind sign-in.
+A training website can also become a working tool: online exercises, exam simulators, or a private progress area. [SpeakUp AI](/en/work/speakup-ai/), for example, lets learners practise English conversation with an AI.
 
 ## 7. In your audiences' languages
 

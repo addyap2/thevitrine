@@ -6,10 +6,10 @@ lang: en
 slug: how-we-work
 key: our-process
 date: 2026-10-23
-updated: 2026-10-23
+updated: 2026-12-12
 status: published
-cover: E-Mconcept
-cases: [E-Mconcept, planb-global-connect, tandoor-global]
+cover: planb-global-connect
+cases: [manusecurite, planb-global-connect, wall-street]
 next: [website-cost, domain-hosting]
 ---
 
@@ -65,6 +65,6 @@ A website keeps changing: a new menu, summer hours, a new service. Before launch
 
 ## What it looks like when it's done
 
-The [EM Concept](/en/work/em-concept/) site sets out its five areas of work; [Plan B Concept](/en/work/plan-b-concept/) speaks English and French to overseas owners; [Mr. Tandoors](/en/work/mr-tandoors/) makes you hungry from the first line. Three trades, three different websites, the same method.
+The [Cabinet Thorelle](/en/work/cabinet-thorelle/) site reads like one night of watch, from 21:47 to dawn; [Plan B Concept](/en/work/plan-b-concept/) speaks English and French to overseas owners; [Wall Street](/en/work/wall-street-frejus/) keeps pace with the week's events. Three trades, three different websites, the same method.
 
 Ready to start? [Start your project](/en/quote/) in a few minutes, or [ask us a question](/en/contact/).

@@ -1,15 +1,15 @@
 ---
 title: "Building websites with AI: what changes, and what doesn't"
 seoTitle: "Building websites with AI: our approach"
-updated: 2026-10-22
+updated: 2026-12-12
 description: "We use AI to design and build your website. Here's what it really does, what it doesn't, and why your site won't end up looking like everyone else's."
 lang: en
 slug: building-websites-with-ai
 key: ai-built-websites
 date: 2026-10-22
 status: published
-cover: E-Mconcept
-cases: [E-Mconcept, filton-athletic-fc, wall-street]
+cover: filton-athletic-fc
+cases: [manusecurite, filton-athletic-fc, wall-street]
 next: [our-process, why-a-website]
 ---
 
@@ -40,7 +40,7 @@ The result is time saved on the repetitive parts, and we put that time back wher
 
 A site "made by AI" with no human eye on it tends to look like every other one. Ours start from your business.
 
-Compare a few sites in this window: the [Ristorante da Lola](/en/work/ristorante-da-lola/) pizzeria with its ember tones, the [Wall Street](/en/work/wall-street-frejus/) pub and its weekly agenda, [Filton Athletic FC](/en/work/filton-athletic-fc/) and its Concorde story, or [EM Concept](/en/work/em-concept/), where you can switch off the lights in a home cinema. Same tools, very different results, because each site starts from a different story.
+Compare a few sites in this window: the [Ristorante da Lola](/en/work/ristorante-da-lola/) pizzeria with its ember tones, the [Wall Street](/en/work/wall-street-frejus/) pub and its weekly agenda, [Filton Athletic FC](/en/work/filton-athletic-fc/) and its Concorde story, or [Cabinet Thorelle](/en/work/cabinet-thorelle/), whose home page moves through one night of watch. Same tools, very different results, because each site starts from a different story.
 
 ## What it means for you
 

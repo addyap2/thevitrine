@@ -6,9 +6,10 @@ lang: en
 slug: getting-found-on-google-locally
 key: local-google
 date: 2026-10-23
+updated: 2026-12-12
 status: published
 cover: wall-street
-cases: [wall-street, E-Mconcept, tandoor-global]
+cases: [wall-street, planb-global-connect, manusecurite]
 next: [local-restaurants, trades-east-var]
 ---
 
@@ -43,7 +44,7 @@ Reply to every review, the less glowing ones included, calmly and briefly. Peopl
 Google doesn't guess, it reads. Your website needs to spell out:
 
 - **Your trade and your town** in the title and the first sentence: "Plumber in Fréjus" rather than "Welcome".
-- **One page for each important service**, with its practical details. On the [EM Concept](/en/work/em-concept/) site, each of its five areas of work is set out with its services, so each one can be found on its own.
+- **One page for each important service**, with its practical details. On the [Cabinet Thorelle](/en/work/cabinet-thorelle/) site, businesses and private clients each have their own path, with their own services.
 - **The same name, address and phone number** as on your Google listing, written exactly the same way.
 - **The towns you serve**, if you travel to customers: not an artificial list, but the places where it's true and useful.
 
@@ -51,7 +52,7 @@ Google doesn't guess, it reads. Your website needs to spell out:
 
 Most local searches happen on a phone, often outdoors. If the page is slow to appear, the visitor goes back to the map and calls the next one. A light website, with your hours and a call button visible straight away, keeps those visitors.
 
-On the [Wall Street](/en/work/wall-street-frejus/) site in Fréjus, the week's menu and booking are right there on arrival; on [Mr. Tandoors](/en/work/mr-tandoors/), a live sign shows whether the restaurant is open.
+On the [Wall Street](/en/work/wall-street-frejus/) site in Fréjus, the week's menu and booking are right there on arrival, and a sign shows whether the place is open.
 
 ## 5. What we add "under the bonnet"
 

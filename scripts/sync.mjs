@@ -97,13 +97,27 @@ async function screenshot(projects) {
   await browser.close();
 }
 
+// Only sites on their own domain are shown: a hosting address (vercel.app and
+// the like) keeps a project off the site until its url changes. Its case text
+// stays in src/data/cases.ts. When one comes back, also remove its redirects
+// from vercel.json.
+const hostingDomains = [".vercel.app", ".netlify.app", ".pages.dev", ".github.io", ".lovable.app", ".web.app"];
+const hasOwnDomain = (p) => {
+  if (!p.url) return false;
+  const { hostname } = new URL(p.url);
+  return !hostingDomains.some((d) => hostname.endsWith(d));
+};
+
 const repos = await searchRepos();
 const tagged = repos.map(fromRepo).filter(Boolean);
 // An extra steps aside once its repo is tagged, so nothing shows twice.
-const projects = [
+const candidates = [
   ...tagged,
   ...overrides.extra.filter((e) => !tagged.some((p) => p.slug === e.slug)).map(fromExtra),
 ];
+const projects = candidates.filter(hasOwnDomain);
+const held = candidates.filter((p) => !hasOwnDomain(p));
+if (held.length) console.log(`Not shown, no domain of their own: ${held.map((p) => p.slug).join(", ")}`);
 
 await screenshot(projects);
 for (const p of projects) {

@@ -38,25 +38,6 @@
     "image": "/shots/wall-street.jpg"
   },
   {
-    "repo": null,
-    "category": "food",
-    "tags": [],
-    "featured": false,
-    "inProgress": true,
-    "order": 4,
-    "updated": null,
-    "slug": "tandoor-global",
-    "title": "Mr. Tandoors",
-    "url": "https://tandoor-global.vercel.app",
-    "description": {
-      "fr": "Un site aux couleurs chaleureuses qui fait découvrir la cuisine du restaurant et guide vers la commande à emporter. Les plats, les prix et les niveaux d'épices sont présentés clairement pour faciliter le choix.",
-      "en": "A warmly coloured site that introduces the restaurant's cooking and guides visitors towards ordering takeaway. Dishes, prices and spice levels are clearly presented to make choosing a meal straightforward.",
-      "it": "Un sito dai colori caldi che fa scoprire la cucina del ristorante e accompagna verso l'ordine da asporto. Piatti, prezzi e livelli di piccantezza sono presentati con chiarezza per facilitare la scelta."
-    },
-    "maker": "Antony",
-    "image": "/shots/tandoor-global.jpg"
-  },
-  {
     "slug": "planb-global-connect",
     "title": "Plan B Concept",
     "description": {
@@ -76,25 +57,6 @@
     "image": "/shots/planb-global-connect.jpg"
   },
   {
-    "repo": "https://github.com/bourgoisju/E-Mconcept",
-    "category": "services",
-    "tags": [],
-    "featured": false,
-    "inProgress": false,
-    "order": 3,
-    "updated": null,
-    "slug": "E-Mconcept",
-    "title": "EM Concept",
-    "url": "https://emconcept.vercel.app",
-    "maker": "Julien",
-    "description": {
-      "fr": "Un site immersif qui met en scène le savoir-faire en électricité et en audiovisuel. Les prestations et la galerie de réalisations permettent d'explorer les possibilités, avec un accès direct à l'appel ou à WhatsApp pour échanger sur son projet.",
-      "en": "An immersive site that showcases expertise in electrical and audiovisual installations. Services and a project gallery let visitors explore the possibilities, with direct access to phone and WhatsApp to discuss their own project.",
-      "it": "Un sito immersivo che valorizza le competenze negli impianti elettrici e audiovisivi. I servizi e la galleria dei lavori permettono di esplorare le possibilità, con accesso diretto al telefono e a WhatsApp per parlare del proprio progetto."
-    },
-    "image": "/shots/E-Mconcept.jpg"
-  },
-  {
     "slug": "manusecurite",
     "title": "Cabinet Thorelle",
     "description": {
@@ -112,25 +74,6 @@
     "order": 5,
     "updated": "2026-11-15T09:20:32Z",
     "image": "/shots/manusecurite.jpg"
-  },
-  {
-    "repo": "https://github.com/bourgoisju/taquet",
-    "category": "wellbeing",
-    "tags": [],
-    "featured": false,
-    "inProgress": false,
-    "order": 2,
-    "updated": null,
-    "slug": "taquet",
-    "title": "Annick Taquet-Assoignons",
-    "url": "https://annick-taquet-assoignons.vercel.app",
-    "maker": "Julien",
-    "description": {
-      "fr": "Un espace qui donne toute leur place aux livres et au parcours de l'autrice. Le catalogue et les actualités permettent de découvrir ses publications pour les enfants, les soignants et les proches aidants, puis de retrouver ses prochaines rencontres.",
-      "en": "A space that puts the author's books and background at the centre. The catalogue and news introduce her writing for children, care professionals and family carers, with upcoming events for readers who would like to meet her.",
-      "it": "Uno spazio che mette al centro i libri e il percorso dell'autrice. Il catalogo e le novità presentano le pubblicazioni per bambini, professionisti della cura e familiari che assistono una persona cara, insieme ai prossimi incontri."
-    },
-    "image": "/shots/taquet.jpg"
   },
   {
     "slug": "filton-athletic-fc",
@@ -302,25 +245,6 @@
     },
     "maker": "Antony",
     "image": "/shots/anglais-a-distance-learn.jpg"
-  },
-  {
-    "slug": "student-mark-tracker",
-    "title": "Student Mark Tracker",
-    "description": {
-      "fr": "Un espace de travail conçu pour suivre les apprenants au quotidien. Les documents, les notes et la progression individuelle sont regroupés derrière une connexion, afin de retrouver les informations de chaque parcours dans un même outil.",
-      "en": "A workspace designed for the day-to-day support of learners. Documents, marks and individual progress are brought together behind sign-in, keeping the information for each learning journey in one tool.",
-      "it": "Uno spazio di lavoro pensato per seguire gli studenti ogni giorno. Documenti, voti e progressi individuali sono raccolti in un'area con accesso riservato, per ritrovare le informazioni di ogni percorso in un unico strumento."
-    },
-    "url": "https://student-mark-tracker.vercel.app",
-    "repo": "https://github.com/addyap/student-mark-tracker",
-    "maker": "Antony",
-    "category": "training",
-    "tags": [],
-    "featured": false,
-    "inProgress": true,
-    "order": 4,
-    "updated": "2026-11-06T13:46:29Z",
-    "image": "/shots/student-mark-tracker.jpg"
   },
   {
     "repo": null,

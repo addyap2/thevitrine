@@ -6,9 +6,10 @@ lang: fr
 slug: combien-coute-un-site-internet
 key: website-cost
 date: 2026-10-28
+updated: 2026-12-12
 status: published
 cover: planb-global-connect
-cases: [ristorante-lola, E-Mconcept, manusecurite]
+cases: [ristorante-lola, planb-global-connect, manusecurite]
 next: [choosing-var, domain-hosting]
 ---
 
@@ -16,7 +17,7 @@ C'est souvent la première question, et la réponse honnête est : cela dépend.
 
 ## 1. Le nombre de pages
 
-Chaque page se conçoit, s'écrit, se met en forme et se vérifie sur téléphone. Un site d'une seule page bien construite suffit à beaucoup d'activités ; d'autres ont besoin d'une page par service, comme le site d'[EM Concept](/realisations/em-concept/), qui détaille ses cinq domaines d'expertise. Plus il y a de pages, plus il y a de travail, mais aussi plus de portes d'entrée depuis Google.
+Chaque page se conçoit, s'écrit, se met en forme et se vérifie sur téléphone. Un site d'une seule page bien construite suffit à beaucoup d'activités ; d'autres ont besoin d'une page par service, ou d'un parcours par type de client, comme le site du [Cabinet Thorelle](/realisations/cabinet-thorelle/). Plus il y a de pages, plus il y a de travail, mais aussi plus de portes d'entrée depuis Google.
 
 ## 2. Les langues
 

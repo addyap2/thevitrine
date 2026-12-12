@@ -8,8 +8,8 @@ key: choosing-var
 date: 2026-11-06
 updated: 2026-12-12
 status: published
-cover: E-Mconcept
-cases: [manusecurite, E-Mconcept, wall-street]
+cover: manusecurite
+cases: [manusecurite, planb-global-connect, wall-street]
 next: [website-cost, our-process]
 ---
 
@@ -25,7 +25,7 @@ There's no universal right answer: it depends on your time, your budget and what
 
 ## Why a local designer can make the difference
 
-A designer working in the Var knows your customers: year-round regulars, summer visitors, overseas owners, the towns you serve. They know a restaurant in Fréjus needs an English version and a tradesperson must show the area they cover. The [EM Concept](/en/work/em-concept/) site, for example, shows its area clearly, from the Var to the Alpes-Maritimes.
+A designer working in the Var knows your customers: year-round regulars, summer visitors, overseas owners, the towns you serve. They know a restaurant in Fréjus needs an English version and a tradesperson must show the area they cover. The [Plan B Concept](/en/work/plan-b-concept/) site, for example, shows its area clearly, from Saint-Tropez to Monaco.
 
 ## What drives the price
 
@@ -50,4 +50,4 @@ The price depends mostly on the number of pages, the languages, the features (bo
 
 ## How we work
 
-The Vitrine is based in Fréjus. Antony and Julien have built sites for restaurants, tradespeople, practitioners and clubs across the Var, the Alpes-Maritimes and beyond: [they're all live](/en/#work). See our page on [web design across the Var and Alpes-Maritimes](/en/web-design-var-alpes-maritimes/). The first conversation is free and you get a clear quote before committing to anything. To see where your current site stands, try our [quick website check](/en/website-check/), or [describe your project](/en/quote/).
+The Vitrine is based in Fréjus. Antony and Julien have built sites for restaurants, tradespeople, practitioners and clubs across the Var, the Alpes-Maritimes and beyond: [here's a selection](/en/#work). See our page on [web design across the Var and Alpes-Maritimes](/en/web-design-var-alpes-maritimes/). The first conversation is free and you get a clear quote before committing to anything. To see where your current site stands, try our [quick website check](/en/website-check/), or [describe your project](/en/quote/).

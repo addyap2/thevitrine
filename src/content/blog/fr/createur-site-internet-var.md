@@ -8,8 +8,8 @@ key: choosing-var
 date: 2026-11-06
 updated: 2026-12-12
 status: published
-cover: E-Mconcept
-cases: [manusecurite, E-Mconcept, wall-street]
+cover: manusecurite
+cases: [manusecurite, planb-global-connect, wall-street]
 next: [website-cost, our-process]
 ---
 
@@ -25,7 +25,7 @@ Il n'y a pas de bon choix universel : tout dépend de votre temps, de votre budg
 
 ## Pourquoi un créateur local peut faire la différence
 
-Un créateur qui travaille dans le Var connaît votre clientèle : les habitués de l'année, les visiteurs de l'été, les propriétaires étrangers, les communes que vous desservez. Il sait qu'à Fréjus, un restaurant a besoin d'une version anglaise et qu'un artisan doit afficher sa zone d'intervention. Le site d'[EM Concept](/realisations/em-concept/), par exemple, affiche clairement sa zone d'intervention, du Var aux Alpes-Maritimes.
+Un créateur qui travaille dans le Var connaît votre clientèle : les habitués de l'année, les visiteurs de l'été, les propriétaires étrangers, les communes que vous desservez. Il sait qu'à Fréjus, un restaurant a besoin d'une version anglaise et qu'un artisan doit afficher sa zone d'intervention. Le site de [Plan B Concept](/realisations/plan-b-concept/), par exemple, affiche clairement sa zone d'intervention, de Saint-Tropez à Monaco.
 
 ## Ce qui fait le prix
 
@@ -50,4 +50,4 @@ Le prix dépend surtout du nombre de pages, des langues, des fonctions (réserva
 
 ## Chez nous
 
-The Vitrine est basée à Fréjus. Antony et Julien ont créé des sites pour des restaurants, des artisans, des praticiens et des clubs, dans le Var, les Alpes-Maritimes et au-delà : [ils sont tous en ligne](/#work). Voyez notre page [création de site internet dans le Var et les Alpes-Maritimes](/creation-site-internet-var-alpes-maritimes/). Le premier échange est gratuit et vous recevez un devis clair avant tout engagement. Pour voir où en est votre site actuel, essayez notre [audit express](/audit-express/), ou [décrivez votre projet](/devis/).
+The Vitrine est basée à Fréjus. Antony et Julien ont créé des sites pour des restaurants, des artisans, des praticiens et des clubs, dans le Var, les Alpes-Maritimes et au-delà : [voyez-en une sélection](/#work). Voyez notre page [création de site internet dans le Var et les Alpes-Maritimes](/creation-site-internet-var-alpes-maritimes/). Le premier échange est gratuit et vous recevez un devis clair avant tout engagement. Pour voir où en est votre site actuel, essayez notre [audit express](/audit-express/), ou [décrivez votre projet](/devis/).

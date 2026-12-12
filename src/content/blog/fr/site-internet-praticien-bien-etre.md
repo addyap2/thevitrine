@@ -6,9 +6,10 @@ lang: fr
 slug: site-internet-praticien-bien-etre
 key: wellbeing-website
 date: 2026-10-28
+updated: 2026-12-12
 status: published
-cover: taquet
-cases: [taquet]
+cover: manusecurite
+cases: [manusecurite, jan-stenborg]
 next: [local-google, our-process]
 ---
 
@@ -47,6 +48,6 @@ Soyez clair sur ce que vous proposez, sans promettre de guérison. Selon votre p
 
 ## Au-delà des séances
 
-Certains praticiens écrivent, animent des ateliers ou des conférences. Le site d'[Annick Taquet-Assoignons](/realisations/annick-taquet-assoignons/), psychologue clinicienne et auteure de onze livres, présente ses albums jeunesse classés par thème et par âge, ses ouvrages pour les soignants et les aidants, et ses prochaines dédicaces. Le site devient la vitrine de tout ce que vous faites.
+Certains praticiens écrivent, animent des ateliers ou des conférences. Présentez-les au même endroit que vos séances, avec les prochaines dates. Dans un autre domaine, le site du romancier [Jan Stenborg](/realisations/jan-stenborg/) présente ses livres un par un et sa prochaine séance de dédicaces. Le site devient la vitrine de tout ce que vous faites.
 
 [Parlez-nous de votre pratique](/devis/) : nous créons un site qui vous ressemble et rassure vos futurs clients.

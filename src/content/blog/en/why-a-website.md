@@ -1,15 +1,15 @@
 ---
 title: "Why have a website when you're already on Facebook and Google Maps?"
 seoTitle: "Why have your own website?"
-updated: 2026-10-22
+updated: 2026-12-12
 description: "Social media and Google Maps are useful, but they don't belong to you. What a website adds, and what it has to do to be worth having."
 lang: en
 slug: why-have-a-website
 key: why-a-website
 date: 2026-10-22
 status: published
-cover: tandoor-global
-cases: [E-Mconcept, tandoor-global]
+cover: wall-street
+cases: [manusecurite, wall-street]
 next: [local-google, website-cost]
 ---
 
@@ -34,7 +34,7 @@ Before they walk in or get in touch, visitors want to know a few simple things:
 - Where are you, and how do they get there?
 - How do they book, order or contact you?
 
-A good website answers all of that in seconds, on a phone. On the [EM Concept](/en/work/em-concept/) site, every area of work is set out with its services; on [Mr. Tandoors](/en/work/mr-tandoors/), a live sign shows whether the restaurant is open. Small details, but they're what turn a visit into a phone call.
+A good website answers all of that in seconds, on a phone. On the [Cabinet Thorelle](/en/work/cabinet-thorelle/) site, businesses and private clients each have their own path, with their own services; on the [Wall Street](/en/work/wall-street-frejus/) pub's site, a sign shows whether it's open now. Small details, but they're what turn a visit into a phone call.
 
 ## The place everything else points to
 

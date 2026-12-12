@@ -262,6 +262,126 @@
       "source": "/it/progetti/auto-ecole-la-tour-de-mare/",
       "destination": "/it/",
       "permanent": true
+    },
+    {
+      "source": "/realisations/mr-tandoors",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/realisations/mr-tandoors/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/en/work/mr-tandoors",
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/en/work/mr-tandoors/",
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/it/progetti/mr-tandoors",
+      "destination": "/it/",
+      "permanent": false
+    },
+    {
+      "source": "/it/progetti/mr-tandoors/",
+      "destination": "/it/",
+      "permanent": false
+    },
+    {
+      "source": "/realisations/em-concept",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/realisations/em-concept/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/en/work/em-concept",
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/en/work/em-concept/",
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/it/progetti/em-concept",
+      "destination": "/it/",
+      "permanent": false
+    },
+    {
+      "source": "/it/progetti/em-concept/",
+      "destination": "/it/",
+      "permanent": false
+    },
+    {
+      "source": "/realisations/annick-taquet-assoignons",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/realisations/annick-taquet-assoignons/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/en/work/annick-taquet-assoignons",
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/en/work/annick-taquet-assoignons/",
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/it/progetti/annick-taquet-assoignons",
+      "destination": "/it/",
+      "permanent": false
+    },
+    {
+      "source": "/it/progetti/annick-taquet-assoignons/",
+      "destination": "/it/",
+      "permanent": false
+    },
+    {
+      "source": "/realisations/student-mark-tracker",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/realisations/student-mark-tracker/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/en/work/student-mark-tracker",
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/en/work/student-mark-tracker/",
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/it/progetti/student-mark-tracker",
+      "destination": "/it/",
+      "permanent": false
+    },
+    {
+      "source": "/it/progetti/student-mark-tracker/",
+      "destination": "/it/",
+      "permanent": false
     }
   ],
   "headers": [

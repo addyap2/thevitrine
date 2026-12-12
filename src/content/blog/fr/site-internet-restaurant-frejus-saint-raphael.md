@@ -6,9 +6,10 @@ lang: fr
 slug: site-internet-restaurant-frejus-saint-raphael
 key: local-restaurants
 date: 2026-11-06
+updated: 2026-12-12
 status: published
-cover: tandoor-global
-cases: [wall-street, tandoor-global, ristorante-lola]
+cover: wall-street
+cases: [wall-street, ristorante-lola]
 next: [restaurant-website, tourist-season]
 ---
 
@@ -29,11 +30,11 @@ En saison, la recherche ressemble à ceci : « restaurant Fréjus », « burger 
 - **où vous êtes**, et comment venir ;
 - **comment réserver**, ou commander à emporter.
 
-Sur le site de [Mr. Tandoors](/realisations/mr-tandoors/), un indicateur montre en direct si le restaurant est ouvert, et le bouton « Commander à emporter » est visible dès l'arrivée.
+Sur le site du [Wall Street](/realisations/wall-street-frejus/), un indicateur montre si l'établissement est ouvert, et la réservation est accessible dès l'arrivée.
 
 ## Parler aux visiteurs dans leur langue
 
-Une partie de la clientèle estivale ne lit pas le français. Une version anglaise de la carte et des informations pratiques suffit souvent à faire la différence face au restaurant voisin. Le Wall Street et Mr. Tandoors ont tous deux une version anglaise ; nous en parlons plus en détail dans notre article sur [la saison touristique](/blog/site-internet-saison-touristique-cote-d-azur/).
+Une partie de la clientèle estivale ne lit pas le français. Une version anglaise de la carte et des informations pratiques suffit souvent à faire la différence face au restaurant voisin. Le Wall Street a une version anglaise ; nous en parlons plus en détail dans notre article sur [la saison touristique](/blog/site-internet-saison-touristique-cote-d-azur/).
 
 ## La fiche Google et le site, ensemble
 

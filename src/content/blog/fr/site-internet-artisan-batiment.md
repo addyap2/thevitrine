@@ -8,8 +8,8 @@ key: tradespeople-website
 date: 2026-10-28
 updated: 2026-12-12
 status: published
-cover: E-Mconcept
-cases: [E-Mconcept, planb-global-connect, manusecurite]
+cover: planb-global-connect
+cases: [planb-global-connect, manusecurite]
 next: [trades-east-var, local-google]
 ---
 
@@ -19,11 +19,11 @@ next: [trades-east-var, local-google]
 
 En arrivant, le visiteur doit comprendre en trois secondes votre métier et votre zone d'intervention : « Électricien à Fréjus, Saint-Raphaël et dans l'Est varois ». C'est aussi ce qui aide Google à vous montrer aux bonnes personnes.
 
-Si vous faites plusieurs métiers, donnez une page à chacun. Le site d'[EM Concept](/realisations/em-concept/), électricien et intégrateur audiovisuel, présente ses cinq domaines (électricité, vidéo, home cinéma, sonorisation, réseaux et sécurité) chacun avec ses prestations en détail.
+Si vous faites plusieurs métiers, donnez une page à chacun. Un électricien qui pose aussi des alarmes gagne à présenter les deux séparément, chacun avec ses prestations en détail : le visiteur trouve tout de suite ce qu'il cherche, et Google aussi.
 
 ## 2. Vos réalisations, en photos
 
-Pour un artisan, rien ne vaut des photos de chantiers terminés. Une galerie claire, si possible classée par type de travaux, vaut mieux qu'un long discours. EM Concept propose une galerie filtrable par type d'intervention : le visiteur va droit à ce qui le concerne.
+Pour un artisan, rien ne vaut des photos de chantiers terminés. Une galerie claire, si possible classée par type de travaux, vaut mieux qu'un long discours. Le visiteur va ainsi droit à ce qui le concerne.
 
 Prenez l'habitude de photographier vos chantiers, avant et après. En rénovation, c'est la preuve la plus parlante : le même angle, la pièce d'origine, puis le résultat.
 
@@ -38,7 +38,7 @@ Avant de laisser quelqu'un entrer chez soi, on veut être rassuré. Mettez en av
 
 ## 4. Le devis, en un geste
 
-Le visiteur est convaincu : ne le perdez pas. Un bouton d'appel visible sur chaque page, un lien WhatsApp, et un formulaire de demande de devis ou de visite court. Sur le site d'EM Concept, la demande de visite ou de devis gratuit se fait en une seule étape, et l'appel comme WhatsApp sont accessibles depuis toutes les pages.
+Le visiteur est convaincu : ne le perdez pas. Un bouton d'appel visible sur chaque page, un lien WhatsApp, et un formulaire de demande de devis ou de visite court. Sur le site de [Plan B Concept](/realisations/plan-b-concept/), un questionnaire de projet prépare le premier échange, et le contact se fait directement par WhatsApp.
 
 ## 5. Pensé pour le téléphone
 

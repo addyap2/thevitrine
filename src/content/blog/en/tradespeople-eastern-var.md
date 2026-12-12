@@ -6,9 +6,10 @@ lang: en
 slug: tradespeople-eastern-var
 key: trades-east-var
 date: 2026-11-06
+updated: 2026-12-12
 status: published
-cover: E-Mconcept
-cases: [E-Mconcept, planb-global-connect, manusecurite]
+cover: planb-global-connect
+cases: [planb-global-connect, manusecurite]
 next: [tradespeople-website, local-google]
 ---
 
@@ -24,7 +25,7 @@ Beware the opposite excess: a near-identical page for every town looks like fill
 
 Photos of your jobs are your best advertising. Caption them with the type of work and the town: "New fuse board in Fréjus", "Timber decking in Saint-Raphaël". Visitors picture their own project, and Google understands where you work.
 
-[EM Concept](/en/work/em-concept/), an electrician and audio-visual integrator in the Var and Alpes-Maritimes, shows its work in a gallery filterable by type of job.
+Sort them by type of job, so visitors go straight to what concerns them.
 
 ## Your Google listing, with reviews
 
@@ -36,7 +37,7 @@ Between Fréjus and Sainte-Maxime, some homes belong to owners who live abroad. 
 
 ## Be reachable straight away
 
-A customer with a breakdown won't wait. The call button, WhatsApp link and quote request should be visible on every page of your site, and work in one tap on a phone. EM Concept offers a free visit or quote request in a single step.
+A customer with a breakdown won't wait. The call button, WhatsApp link and quote request should be visible on every page of your site, and work in one tap on a phone. The shorter the request, the more likely people are to send it.
 
 ## In short
 

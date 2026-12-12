@@ -1,15 +1,15 @@
 ---
 title: "Pourquoi un site internet, quand on est déjà sur Facebook et Google Maps ?"
 seoTitle: "Pourquoi créer son propre site internet ?"
-updated: 2026-10-22
+updated: 2026-12-12
 description: "Les réseaux sociaux et Google Maps sont utiles, mais ils ne vous appartiennent pas. Ce qu'un site apporte en plus, et ce qu'il doit faire pour être utile."
 lang: fr
 slug: pourquoi-un-site-internet
 key: why-a-website
 date: 2026-10-22
 status: published
-cover: tandoor-global
-cases: [E-Mconcept, tandoor-global]
+cover: wall-street
+cases: [manusecurite, wall-street]
 next: [local-google, website-cost]
 ---
 
@@ -34,7 +34,7 @@ Avant de pousser votre porte ou de vous écrire, un visiteur veut savoir quelque
 - Où êtes-vous, et comment venir ?
 - Comment réserver, commander ou vous contacter ?
 
-Un bon site répond à ces questions en quelques secondes, sur un téléphone. Sur le site d'[EM Concept](/realisations/em-concept/), chaque domaine d'intervention est détaillé avec ses services ; sur celui de [Mr. Tandoors](/realisations/mr-tandoors/), un indicateur montre en direct si le restaurant est ouvert. Ce sont des détails, mais ce sont eux qui transforment une visite en appel.
+Un bon site répond à ces questions en quelques secondes, sur un téléphone. Sur le site du [Cabinet Thorelle](/realisations/cabinet-thorelle/), entreprises et particuliers ont chacun leur parcours, avec leurs prestations ; sur celui du pub [Wall Street](/realisations/wall-street-frejus/), un indicateur montre si l'établissement est ouvert. Ce sont des détails, mais ce sont eux qui transforment une visite en appel.
 
 ## Le point de départ de tout le reste
 

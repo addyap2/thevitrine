@@ -6,9 +6,10 @@ lang: en
 slug: how-much-does-a-website-cost
 key: website-cost
 date: 2026-10-28
+updated: 2026-12-12
 status: published
 cover: planb-global-connect
-cases: [ristorante-lola, E-Mconcept, manusecurite]
+cases: [ristorante-lola, planb-global-connect, manusecurite]
 next: [choosing-var, domain-hosting]
 ---
 
@@ -16,7 +17,7 @@ It's often the first question, and the honest answer is: it depends. Not to dodg
 
 ## 1. The number of pages
 
-Every page has to be designed, written, laid out and checked on a phone. A single well-built page is enough for many businesses; others need a page per service, like [EM Concept](/en/work/em-concept/), which sets out each of its five areas of expertise. More pages means more work, but also more ways in from Google.
+Every page has to be designed, written, laid out and checked on a phone. A single well-built page is enough for many businesses; others need a page per service, or a path for each type of client, like [Cabinet Thorelle](/en/work/cabinet-thorelle/). More pages means more work, but also more ways in from Google.
 
 ## 2. Languages
 
