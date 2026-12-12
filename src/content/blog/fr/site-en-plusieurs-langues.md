@@ -1,8 +1,8 @@
 ---
-title: "Un site en plusieurs langues : à qui ça sert, et comment bien le faire"
-seoTitle: "Réussir son site multilingue"
-updated: 2026-10-22
-description: "Touristes, propriétaires étrangers, apprenants : pour qui un site multilingue fait la différence, et les règles simples pour qu'il fonctionne vraiment."
+title: "Un site vitrine en anglais ou en plusieurs langues : comment bien le faire"
+seoTitle: "Site vitrine en anglais ou multilingue"
+updated: 2026-12-12
+description: "Faut-il un site vitrine en anglais ? Pour qui un site multilingue fait la différence, par quelles pages commencer et les règles pour que Google suive."
 lang: fr
 slug: site-en-plusieurs-langues
 key: multilingual-websites
@@ -13,7 +13,7 @@ cases: [planb-global-connect, ristorante-lola]
 next: [tourist-season, restaurant-website]
 ---
 
-Sur la Côte d'Azur, une partie de vos clients ne parle pas français, ou préfère lire dans sa langue. Un site multilingue n'est pas un luxe réservé aux grandes entreprises : c'est souvent la façon la plus simple de ne pas perdre ces visiteurs à la première page.
+Sur la Côte d'Azur, une partie de vos clients ne parle pas français, ou préfère lire dans sa langue. Un site vitrine en anglais, ou dans plusieurs langues, n'est pas un luxe réservé aux grandes entreprises : c'est souvent la façon la plus simple de ne pas perdre ces visiteurs à la première page.
 
 ## À qui cela sert vraiment
 
@@ -22,6 +22,12 @@ Sur la Côte d'Azur, une partie de vos clients ne parle pas français, ou préf�
 - **Les associations, institutions et organismes de formation** qui accueillent des publics variés. Certaines de nos plateformes d'apprentissage proposent leur interface dans une dizaine de langues.
 
 Si vos clients vous écrivent déjà en anglais, en italien ou en allemand, c'est un bon signe qu'une version dans leur langue leur rendrait service.
+
+## Un site vitrine en anglais : traduire ou réécrire ?
+
+Traduire mot à mot ne suffit pas toujours. Un client anglophone ne connaît pas forcément vos termes : « devis » devient « quote », « plat du jour » devient « dish of the day », et une prestation très française demande parfois une phrase d'explication. Écrivez pour lui, avec les mots qu'il taperait dans Google.
+
+Pensez aussi à ce qui vient après la lecture. Si votre site est en anglais, le formulaire et le message de confirmation doivent l'être aussi, et il est utile de préciser dans quelles langues vous répondez.
 
 ## Les règles pour bien le faire
 
@@ -39,4 +45,4 @@ Si vos clients vous écrivent déjà en anglais, en italien ou en allemand, c'es
 
 Pas besoin de tout traduire d'un coup. Commencez par la langue que vos clients parlent le plus après le français, et par les pages qui comptent : l'accueil, la carte ou les prestations, les horaires et le contact.
 
-Nous créons des sites dans toutes les langues dont vos visiteurs ont besoin. [Voyez nos réalisations](/#work), ou [parlez-nous de votre projet](/#contact).
+Nous créons des [sites vitrines sur mesure](/creation-site-internet/) dans toutes les langues dont vos visiteurs ont besoin. [Voyez nos réalisations](/#work), ou [demandez un devis gratuit](/devis/).

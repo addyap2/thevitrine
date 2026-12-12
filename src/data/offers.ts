@@ -36,10 +36,10 @@ export const offers: Offer[] = [
     kind: "service",
     slug: { fr: "creation-site-internet", en: "website-design", it: "creazione-siti-web" },
     nav: { fr: "Création de site", en: "Website design", it: "Creazione di siti" },
-    title: { fr: "Création de site internet sur mesure", en: "Made-to-measure website design", it: "Creazione di siti web su misura" },
-    seoTitle: { fr: "Création de site internet sur mesure", en: "Made-to-measure website design", it: "Creazione di siti web su misura" },
+    title: { fr: "Création de site vitrine sur mesure", en: "Made-to-measure website design", it: "Creazione di siti web su misura" },
+    seoTitle: { fr: "Création de site vitrine sur mesure", en: "Made-to-measure website design", it: "Creazione di siti web su misura" },
     description: {
-      fr: "Un site rapide et sur mesure, pensé pour vendre : visible sur Google, parfait sur mobile, dans la langue de vos clients. Devis gratuit.",
+      fr: "Un site vitrine rapide et sur mesure, pensé pour vendre : visible sur Google, parfait sur mobile, dans la langue de vos clients. Devis gratuit.",
       en: "A fast, made-to-measure website built to sell: found on Google, flawless on phones, in your customers' language. Free quote.",
       it: "Un sito veloce e su misura, pensato per vendere: visibile su Google, perfetto sul telefono, nella lingua dei tuoi clienti. Preventivo gratuito.",
     },
@@ -54,6 +54,22 @@ export const offers: Offer[] = [
       it: ["Un design su misura, a partire dal tuo mestiere e dai tuoi clienti", "Testi scritti per te, a partire dai nostri scambi", "Un sito pensato prima di tutto per il telefono", "Le basi della SEO su Google fin dalla messa online", "Una o più lingue, secondo i tuoi visitatori", "Menu, prenotazioni, ordini o richieste di preventivo, se servono"],
     },
     sections: [
+      {
+        h: { fr: "Un site vitrine, pour quoi faire ?", en: "What a business website is for", it: "A cosa serve un sito vetrina" },
+        p: {
+          fr: "Un site vitrine est un site internet qui présente votre activité, vos prestations et vos réalisations, puis donne un moyen simple de vous joindre. Quelques pages bien faites suffisent souvent. S'il vous faut plus tard une réservation, une commande ou un espace privé, nous les ajoutons.",
+          en: "It presents your business, your services and your work, then gives people a simple way to reach you. A few well-made pages are often enough. If you later need booking, ordering or a private area, we add it.",
+          it: "Un sito vetrina presenta la tua attività, i tuoi servizi e i tuoi lavori, poi offre un modo semplice per contattarti. Spesso bastano poche pagine fatte bene. Se più avanti servono prenotazioni, ordini o un'area riservata, li aggiungiamo.",
+        },
+      },
+      {
+        h: { fr: "Un site vitrine en anglais, ou en plusieurs langues", en: "A website in several languages", it: "Un sito vetrina in inglese, o in più lingue" },
+        p: {
+          fr: "Si une partie de vos clients ne parle pas français, votre site peut exister en anglais, en italien ou dans une autre langue. Chaque version a sa propre adresse, pour que Google propose la bonne à chaque visiteur.",
+          en: "If some of your customers speak another language, your site can exist in English, French, Italian or others. Each version has its own address, so Google offers each visitor the right one.",
+          it: "Se una parte dei tuoi clienti non parla italiano, il tuo sito può esistere in inglese, in francese o in un'altra lingua. Ogni versione ha il proprio indirizzo, così Google propone quella giusta a ogni visitatore.",
+        },
+      },
       {
         h: { fr: "Pour chaque métier", en: "For every trade", it: "Per ogni mestiere" },
         p: {
@@ -73,7 +89,7 @@ export const offers: Offer[] = [
     ],
     cases: ["wall-street", "tandoor-global", "E-Mconcept"],
     faq: ["price", "time", "mobile"],
-    blog: "our-process",
+    blog: "multilingual-websites",
   },
   {
     key: "redesign",
@@ -195,6 +211,14 @@ export const offers: Offer[] = [
         },
       },
       {
+        h: { fr: "Référencement local dans le Var, et ailleurs", en: "Local SEO in the Var, and elsewhere", it: "SEO locale nel Var, e altrove" },
+        p: {
+          fr: "Nous sommes basés à Fréjus et connaissons bien les recherches faites ici, par les habitants comme par les visiteurs. La méthode est la même partout : des pages claires par métier et par commune, et une fiche Google à jour. Les résultats prennent du temps, et personne ne peut garantir la première place.",
+          en: "We're based in Fréjus and know the searches people make here, residents and visitors alike. The method is the same everywhere: clear pages by trade and by town, and an up-to-date Google listing. Results take time, and nobody can guarantee first place.",
+          it: "Abbiamo sede a Fréjus e conosciamo le ricerche che si fanno qui, dai residenti come dai visitatori. Il metodo è lo stesso ovunque: pagine chiare per mestiere e per comune, e una scheda Google aggiornata. I risultati richiedono tempo, e nessuno può garantire il primo posto.",
+        },
+      },
+      {
         h: { fr: "Bien commencer", en: "A good start", it: "Partire bene" },
         p: {
           fr: "Vérifiez vos horaires, votre catégorie et vos photos sur votre fiche Google, et demandez des avis à vos clients. Le reste, on s'en occupe.",
@@ -310,6 +334,14 @@ export const offers: Offer[] = [
       it: ["Siti bilingui o multilingue per una clientela internazionale", "Una pagina per servizio e per zona servita", "Gallerie dei lavori e richiesta di preventivo in un gesto", "SEO locale sui tuoi comuni"],
     },
     sections: [
+      {
+        h: { fr: "Créer votre site et être trouvé sur Google", en: "A new site, and found on Google", it: "Un nuovo sito, trovato su Google" },
+        p: {
+          fr: "Site vitrine, refonte ou référencement local dans le Var : nous construisons chaque page autour d'un service et des communes que vous desservez, puis nous relions le site à votre fiche Google. Nous travaillons aussi avec le reste de la région PACA.",
+          en: "New website, redesign or local SEO in the Var: we build each page around a service and the towns you cover, then link the site to your Google listing. We also work with the rest of the Provence region.",
+          it: "Sito vetrina, rifacimento o SEO locale nel Var: costruiamo ogni pagina attorno a un servizio e ai comuni che servi, poi colleghiamo il sito alla tua scheda Google. Lavoriamo anche con il resto della Provenza.",
+        },
+      },
       {
         h: { fr: "Des exemples sur la côte", en: "Examples along the coast", it: "Esempi sulla costa" },
         p: {

@@ -1,11 +1,12 @@
 ---
-title: "Choisir son créateur de site internet dans le Var : prix, délais et les bonnes questions"
-seoTitle: "Créateur de site internet dans le Var"
+title: "Créer un site internet dans le Var : choisir son créateur, prix et bonnes questions"
+seoTitle: "Créer un site internet dans le Var"
 description: "Agence, freelance ou site à faire soi-même : comment choisir qui créera votre site dans le Var, ce qui fait le prix, et les questions à poser avant de signer."
 lang: fr
 slug: createur-site-internet-var
 key: choosing-var
 date: 2026-11-06
+updated: 2026-12-12
 status: published
 cover: E-Mconcept
 cases: [manusecurite, E-Mconcept, wall-street]
@@ -49,4 +50,4 @@ Le prix dépend surtout du nombre de pages, des langues, des fonctions (réserva
 
 ## Chez nous
 
-The Vitrine est basée à Fréjus. Antony et Julien ont créé des sites pour des restaurants, des artisans, des praticiens et des clubs, dans le Var, les Alpes-Maritimes et au-delà : [ils sont tous en ligne](/#work). Le premier échange est gratuit et vous recevez un devis clair avant tout engagement. Pour voir où en est votre site actuel, essayez notre [audit express](/audit-express/), ou [décrivez votre projet](/devis/).
+The Vitrine est basée à Fréjus. Antony et Julien ont créé des sites pour des restaurants, des artisans, des praticiens et des clubs, dans le Var, les Alpes-Maritimes et au-delà : [ils sont tous en ligne](/#work). Voyez notre page [création de site internet dans le Var et les Alpes-Maritimes](/creation-site-internet-var-alpes-maritimes/). Le premier échange est gratuit et vous recevez un devis clair avant tout engagement. Pour voir où en est votre site actuel, essayez notre [audit express](/audit-express/), ou [décrivez votre projet](/devis/).

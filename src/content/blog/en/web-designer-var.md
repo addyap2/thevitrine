@@ -6,6 +6,7 @@ lang: en
 slug: web-designer-var
 key: choosing-var
 date: 2026-11-06
+updated: 2026-12-12
 status: published
 cover: E-Mconcept
 cases: [manusecurite, E-Mconcept, wall-street]
@@ -49,4 +50,4 @@ The price depends mostly on the number of pages, the languages, the features (bo
 
 ## How we work
 
-The Vitrine is based in Fréjus. Antony and Julien have built sites for restaurants, tradespeople, practitioners and clubs across the Var, the Alpes-Maritimes and beyond: [they're all live](/en/#work). The first conversation is free and you get a clear quote before committing to anything. To see where your current site stands, try our [quick website check](/en/website-check/), or [describe your project](/en/quote/).
+The Vitrine is based in Fréjus. Antony and Julien have built sites for restaurants, tradespeople, practitioners and clubs across the Var, the Alpes-Maritimes and beyond: [they're all live](/en/#work). See our page on [web design across the Var and Alpes-Maritimes](/en/web-design-var-alpes-maritimes/). The first conversation is free and you get a clear quote before committing to anything. To see where your current site stands, try our [quick website check](/en/website-check/), or [describe your project](/en/quote/).

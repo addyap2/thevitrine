@@ -1,7 +1,7 @@
 ---
-title: "A website in several languages: who it's for, and how to get it right"
-seoTitle: "Getting multilingual websites right"
-updated: 2026-10-22
+title: "A multilingual website: who it's for, and how to get it right"
+seoTitle: "Multilingual website: how to get it right"
+updated: 2026-12-12
 description: "Tourists, overseas owners, learners: who a multilingual website really helps, and the simple rules that make one work."
 lang: en
 slug: multilingual-websites
@@ -23,6 +23,12 @@ On the French Riviera, some of your customers don't speak French, or would rathe
 
 If your customers already write to you in English, Italian or German, that's a good sign a version in their language would help them.
 
+## Translate, or rewrite?
+
+Word-for-word translation isn't always enough. Visitors may not know your local terms, and a service that's obvious at home sometimes needs a sentence of explanation. Write for them, in the words they would type into Google.
+
+Think about what happens after the reading, too. If a page is in English, the form and the confirmation message should be as well, and it helps to say which languages you reply in.
+
 ## The rules for getting it right
 
 **1. A real translation, checked.** An unchecked machine translation shows immediately and costs trust. Tools help you go fast, but every version needs reading through.
@@ -39,4 +45,4 @@ If your customers already write to you in English, Italian or German, that's a g
 
 You don't have to translate everything at once. Start with the language your customers speak most after your main one, and with the pages that matter: the home page, the menu or services, opening hours and contact.
 
-We build sites in whatever languages your visitors need. [See our work](/en/#work), or [tell us about your project](/en/#contact).
+We build [made-to-measure websites](/en/website-design/) in whatever languages your visitors need. [See our work](/en/#work), or [ask for a free quote](/en/quote/).

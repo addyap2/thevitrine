@@ -1,18 +1,19 @@
 ---
-title: "Artisans et entreprises du bâtiment : un site qui fait sonner le téléphone"
-seoTitle: "Site internet pour artisan et bâtiment"
+title: "Site vitrine d'artisan du bâtiment : faire sonner le téléphone"
+seoTitle: "Site vitrine pour artisan du bâtiment"
 description: "Zone d'intervention, réalisations, garanties, devis en un clic : ce qu'un client cherche avant d'appeler un artisan, et comment votre site peut y répondre."
 lang: fr
 slug: site-internet-artisan-batiment
 key: tradespeople-website
 date: 2026-10-28
+updated: 2026-12-12
 status: published
 cover: E-Mconcept
 cases: [E-Mconcept, planb-global-connect, manusecurite]
 next: [trades-east-var, local-google]
 ---
 
-Électricien, plombier, maçon, menuisier, paysagiste : vos clients vous trouvent souvent par le bouche-à-oreille, puis vérifient sur internet avant d'appeler. Votre site a un seul vrai travail : leur donner confiance, et les faire appeler. Voici ce qui compte.
+Électricien, plombier, maçon, menuisier, paysagiste, entreprise de rénovation : vos clients vous trouvent souvent par le bouche-à-oreille, puis vérifient sur internet avant d'appeler. Votre site vitrine a un seul vrai travail : leur donner confiance, et les faire appeler. Voici ce qui compte.
 
 ## 1. Ce que vous faites, et où
 
@@ -24,7 +25,7 @@ Si vous faites plusieurs métiers, donnez une page à chacun. Le site d'[EM Conc
 
 Pour un artisan, rien ne vaut des photos de chantiers terminés. Une galerie claire, si possible classée par type de travaux, vaut mieux qu'un long discours. EM Concept propose une galerie filtrable par type d'intervention : le visiteur va droit à ce qui le concerne.
 
-Prenez l'habitude de photographier vos chantiers, avant et après. C'est la matière première de votre site.
+Prenez l'habitude de photographier vos chantiers, avant et après. En rénovation, c'est la preuve la plus parlante : le même angle, la pièce d'origine, puis le résultat.
 
 ## 3. Les preuves de sérieux
 
@@ -49,4 +50,4 @@ Sur la Côte d'Azur, beaucoup de propriétaires sont étrangers. Le site de [Pla
 
 ## En résumé
 
-Un bon site d'artisan n'a pas besoin d'être grand : votre métier et votre zone, vos réalisations, vos garanties, et un moyen de vous appeler tout de suite. C'est un métier que nous connaissons bien : [voyez nos réalisations](/#work). [Parlez-nous de votre activité](/devis/) : nous partons de la façon dont vos clients vous trouvent aujourd'hui.
+Un bon site d'artisan n'a pas besoin d'être grand : votre métier et votre zone, vos réalisations, vos garanties, et un moyen de vous appeler tout de suite. Découvrez notre offre de [création de site vitrine](/creation-site-internet/) et [nos réalisations](/#work). [Parlez-nous de votre activité](/devis/) : nous partons de la façon dont vos clients vous trouvent aujourd'hui.

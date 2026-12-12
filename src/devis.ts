@@ -22,8 +22,8 @@ export type Step = { id: string; fr: string; en: string; it: string; short: { fr
 
 export const UI = {
   fr: {
-    title: "Votre projet de site — Questionnaire | The Vitrine",
-    description: "Décrivez votre projet de site en quelques minutes : nous vous répondons avec un devis clair. Six étapes, en français ou en anglais.",
+    title: "Devis gratuit pour votre site internet | The Vitrine",
+    description: "Demandez un devis gratuit pour votre site internet : décrivez votre projet en quelques minutes, en six étapes, et nous revenons avec un prix clair.",
     eyebrow: "Questionnaire projet",
     h1: "Votre projet de site",
     lead: "Quelques minutes pour nous décrire votre projet. Remplissez seulement ce qui vous concerne : nous verrons le reste ensemble. Nous vous répondons avec un devis clair.",
@@ -51,8 +51,8 @@ export const UI = {
     privacy: "Vos réponses sont envoyées par e-mail à Antony et Julien, uniquement pour préparer votre devis. Elles ne sont pas enregistrées sur ce site. Un brouillon reste dans votre navigateur pendant 7 jours maximum, ou jusqu'à l'envoi ou sa suppression.",
   },
   en: {
-    title: "Your website project — Questionnaire | The Vitrine",
-    description: "Tell us about your website project in a few minutes, and we'll come back to you with a clear quote. Six short steps, in English or French.",
+    title: "Free website quote | The Vitrine",
+    description: "Ask for a free website quote: tell us about your project in a few minutes, in six short steps, and we'll come back to you with a clear price.",
     eyebrow: "Project questionnaire",
     h1: "Your website project",
     lead: "A few minutes to tell us about your project. Only fill in what applies to you; we'll go through the rest together. We'll come back to you with a clear quote.",
@@ -80,8 +80,8 @@ export const UI = {
     privacy: "Your answers are emailed to Antony and Julien, only to prepare your quote. They aren't stored on this site. A draft stays in your browser for up to 7 days, or until you send or delete it.",
   },
   it: {
-    title: "Il tuo progetto di sito — Questionario | The Vitrine",
-    description: "Descrivi il tuo progetto di sito in pochi minuti: ti rispondiamo con un preventivo chiaro. Sei brevi passaggi, in italiano, francese o inglese.",
+    title: "Preventivo gratuito per il tuo sito | The Vitrine",
+    description: "Richiedi un preventivo gratuito per il tuo sito: descrivi il progetto in pochi minuti, in sei brevi passaggi, e ti rispondiamo con un prezzo chiaro.",
     eyebrow: "Questionario di progetto",
     h1: "Il tuo progetto di sito",
     lead: "Pochi minuti per descriverci il tuo progetto. Compila solo ciò che ti riguarda: il resto lo vedremo insieme. Ti rispondiamo con un preventivo chiaro.",
