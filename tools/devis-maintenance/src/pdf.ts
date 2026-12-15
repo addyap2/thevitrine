@@ -63,20 +63,42 @@ export function buildPdf(q: Quote, opts: { logo?: string } = {}) {
   const margin = { left: 16, right: 16, bottom: 22, top: 20 };
   const columns = { 0: { cellWidth: 144 }, 1: { cellWidth: 34, halign: 'right' as const } };
   autoTable(doc, {
-    startY: y, margin, head: [['Prestations incluses', { content: noVat(q) ? 'Prix / mois' : 'Prix HT / mois', styles: { halign: 'right' } }]], body: [],
+    startY: y, margin, theme: 'plain', head: [['Prestations incluses', { content: noVat(q) ? 'Prix / mois' : 'Prix HT / mois', styles: { halign: 'right' } }]], body: [],
     styles: { font: 'helvetica', fontSize: 9, cellPadding: 3.5 }, headStyles: { fillColor: NAVY, textColor: 255, fontStyle: 'bold' },
     columnStyles: columns,
   });
   y = lastTableY(doc);
+  const textWidth = columns[0].cellWidth - 7; // minus left and right padding
   for (const group of groupedServices(q)) {
     room(26);
+    // Each service name is split into lines in bold here, so we know how many lines it takes;
+    // autotable lays out the cell as usual, then the name lines are redrawn in bold.
+    doc.setFont('helvetica', 'bold'); doc.setFontSize(9);
+    const names = group.items.map(s => doc.splitTextToSize(pdfText(s.name), textWidth) as string[]);
+    doc.setFont('helvetica', 'normal');
+    const bold = new Map<number, string[]>();
     autoTable(doc, {
       startY: y, margin, theme: 'plain', showHead: 'everyPage', rowPageBreak: 'avoid',
       head: [[pdfText(group.name.toUpperCase()), '']],
-      body: group.items.map(s => [pdfText(`${s.name}\n${s.description}`), pdfText(linePrice(q.prices[s.id]))]),
+      body: group.items.map((s, i) => [`${names[i].join('\n')}\n${pdfText(s.description)}`, pdfText(linePrice(q.prices[s.id]))]),
       styles: { font: 'helvetica', fontSize: 9, cellPadding: 3.5, overflow: 'linebreak', textColor: NAVY, lineColor: [232, 226, 216], lineWidth: { bottom: 0.2 } },
       headStyles: { fillColor: PAPER, textColor: ACCENT, fontStyle: 'bold', fontSize: 8.5, lineWidth: 0, cellPadding: { top: 4.5, bottom: 2.5, left: 3.5, right: 3.5 } },
       columnStyles: columns,
+      willDrawCell(data) {
+        if (data.section !== 'body' || data.column.index !== 0) return;
+        const n = names[data.row.index].length;
+        bold.set(data.row.index, data.cell.text.slice(0, n));
+        data.cell.text = [...Array(n).fill(''), ...data.cell.text.slice(n)]; // keep the description where it is
+      },
+      didDrawCell(data) {
+        if (data.section !== 'body' || data.column.index !== 0) return;
+        const lines = bold.get(data.row.index) ?? [];
+        const size = data.cell.styles.fontSize / doc.internal.scaleFactor;
+        const { x, y: top } = data.cell.getTextPos();
+        doc.setFont('helvetica', 'bold'); doc.setTextColor(...NAVY);
+        lines.forEach((line, i) => doc.text(line, x, top + size * (2 - 1.15) + i * size * doc.getLineHeightFactor()));
+        doc.setFont('helvetica', 'normal');
+      },
     });
     y = lastTableY(doc);
   }
