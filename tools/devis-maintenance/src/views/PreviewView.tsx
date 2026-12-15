@@ -1,9 +1,10 @@
 import { Download, FileText, Globe2 } from 'lucide-react';
-import { NO_VAT_MENTION, displayDate, expiryDate, linePrice, noVat, partyLines, selectedServices, summaryRows, termsLine } from '../model';
+import { Fragment } from 'react';
+import { NO_VAT_MENTION, displayDate, expiryDate, groupedServices, linePrice, noVat, partyLines, summaryRows, termsLine } from '../model';
 import type { Quote } from '../model';
 
 export function PreviewView({ quote, exporting, onExport }: { quote: Quote; exporting: boolean; onExport: () => void }) {
-  const chosen = selectedServices(quote);
+  const groups = groupedServices(quote);
   const rows = summaryRows(quote);
   return <>
     <div className="section-heading"><div><h2>Prêt à faire bonne impression.</h2><p>Vérifiez votre proposition avant de la télécharger.</p></div></div>
@@ -20,9 +21,12 @@ export function PreviewView({ quote, exporting, onExport }: { quote: Quote; expo
         {quote.website && <p className="site-line"><Globe2 size={16} />{quote.website}</p>}
         <table className="document-table">
           <thead><tr><th>Prestations incluses</th><th>{noVat(quote) ? 'Prix / mois' : 'HT / mois'}</th></tr></thead>
-          <tbody>{chosen.map(s => <tr key={s.id}><td><strong>{s.name}</strong><small>{s.description}</small></td><td>{linePrice(quote.prices[s.id])}</td></tr>)}</tbody>
+          <tbody>{groups.map(g => <Fragment key={g.name}>
+            <tr className="category-row"><th scope="rowgroup" colSpan={2}>{g.name}</th></tr>
+            {g.items.map(s => <tr key={s.id}><td><strong>{s.name}</strong><small>{s.description}</small></td><td>{linePrice(quote.prices[s.id])}</td></tr>)}
+          </Fragment>)}</tbody>
         </table>
-        {!chosen.length && <p>Aucune prestation sélectionnée.</p>}
+        {!groups.length && <p>Aucune prestation sélectionnée.</p>}
         <div className="document-totals">{rows.map(r => <div key={r.label} className={r.highlight ? 'grand-total' : undefined}><span>{r.label}</span><b>{r.value}</b></div>)}</div>
         {noVat(quote) && <p className="vat-mention">{NO_VAT_MENTION}</p>}
         <div className="document-terms">

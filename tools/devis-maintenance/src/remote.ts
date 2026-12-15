@@ -1,6 +1,6 @@
 // Shared "Mes devis", stored by the site (api/outils-quotes.js) so Antony and
 // Julien see the same list on every device. The draft being edited stays local.
-import { isQuote } from './model';
+import { toSavedItem } from './model';
 import type { Quote, SavedQuote } from './model';
 
 const API = '/api/outils-quotes/';
@@ -18,12 +18,10 @@ async function call(init?: RequestInit, query = ''): Promise<unknown> {
   return body;
 }
 
-const validItem = (x: unknown): x is SavedQuote =>
-  !!x && typeof x === 'object' && isQuote((x as SavedQuote).quote) && typeof (x as SavedQuote).savedAt === 'string';
 
 export async function listRemote(): Promise<SavedQuote[]> {
   const body = await call() as { quotes?: unknown[] };
-  return (body.quotes ?? []).filter(validItem); // skip anything that no longer matches the quote format
+  return (body.quotes ?? []).map(toSavedItem).filter((s): s is SavedQuote => !!s); // skip malformed entries
 }
 
 export async function saveRemote(quote: Quote): Promise<SavedQuote> {

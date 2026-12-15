@@ -1,7 +1,6 @@
 import { jsPDF } from 'jspdf';
 import { autoTable } from 'jspdf-autotable';
-import { categories } from './catalogue';
-import { NO_VAT_MENTION, displayDate, expiryDate, exportErrors, linePrice, noVat, partyLines, selectedServices, summaryRows } from './model';
+import { NO_VAT_MENTION, displayDate, expiryDate, exportErrors, groupedServices, linePrice, noVat, partyLines, summaryRows } from './model';
 import type { Party, Quote } from './model';
 
 type RGB = [number, number, number];
@@ -58,20 +57,29 @@ export function buildPdf(q: Quote, opts: { logo?: string } = {}) {
   section('PRESTATAIRE', partyText(q.provider));
   section('CLIENT', partyText(q.client));
 
-  // Services table, grouped in catalogue order
-  room(28);
-  const chosen = selectedServices(q);
-  const rows = categories.flatMap(category => chosen
-    .filter(s => s.category === category.id)
-    .map(s => [pdfText(`${s.name}\n${s.description}`), pdfText(category.name), pdfText(linePrice(q.prices[s.id]))]));
+  // Services: a column header, then one block per category. Each block keeps its heading
+  // with at least its first service, and repeats the heading if it runs onto a new page.
+  room(40);
+  const margin = { left: 16, right: 16, bottom: 22, top: 20 };
+  const columns = { 0: { cellWidth: 144 }, 1: { cellWidth: 34, halign: 'right' as const } };
   autoTable(doc, {
-    startY: y, margin: { left: 16, right: 16, bottom: 22, top: 20 },
-    head: [['Prestations incluses', 'Catégorie', noVat(q) ? 'Prix / mois' : 'Prix HT / mois']], body: rows,
-    styles: { font: 'helvetica', fontSize: 9, cellPadding: 3.5, overflow: 'linebreak', textColor: NAVY },
-    headStyles: { fillColor: NAVY, textColor: 255 }, alternateRowStyles: { fillColor: PAPER },
-    columnStyles: { 0: { cellWidth: 102 }, 1: { cellWidth: 42 }, 2: { cellWidth: 34, halign: 'right' } },
-    rowPageBreak: 'avoid',
+    startY: y, margin, head: [['Prestations incluses', { content: noVat(q) ? 'Prix / mois' : 'Prix HT / mois', styles: { halign: 'right' } }]], body: [],
+    styles: { font: 'helvetica', fontSize: 9, cellPadding: 3.5 }, headStyles: { fillColor: NAVY, textColor: 255, fontStyle: 'bold' },
+    columnStyles: columns,
   });
+  y = lastTableY(doc);
+  for (const group of groupedServices(q)) {
+    room(26);
+    autoTable(doc, {
+      startY: y, margin, theme: 'plain', showHead: 'everyPage', rowPageBreak: 'avoid',
+      head: [[pdfText(group.name.toUpperCase()), '']],
+      body: group.items.map(s => [pdfText(`${s.name}\n${s.description}`), pdfText(linePrice(q.prices[s.id]))]),
+      styles: { font: 'helvetica', fontSize: 9, cellPadding: 3.5, overflow: 'linebreak', textColor: NAVY, lineColor: [232, 226, 216], lineWidth: { bottom: 0.2 } },
+      headStyles: { fillColor: PAPER, textColor: ACCENT, fontStyle: 'bold', fontSize: 8.5, lineWidth: 0, cellPadding: { top: 4.5, bottom: 2.5, left: 3.5, right: 3.5 } },
+      columnStyles: columns,
+    });
+    y = lastTableY(doc);
+  }
   y = lastTableY(doc) + 12;
 
   // Totals

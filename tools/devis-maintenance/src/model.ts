@@ -1,4 +1,5 @@
-import { services, starterIds } from './catalogue';
+import { categories, services, starterIds } from './catalogue';
+import type { Service } from './catalogue';
 
 export interface Party { name: string; contact: string; email: string; phone: string; address: string; registration: string; vatNumber: string }
 export interface Quote {
@@ -53,19 +54,47 @@ export const displayDate = (s: string) => s ? new Date(`${s}T12:00:00`).toLocale
 const isRecord = (x: unknown): x is Record<string, unknown> => !!x && typeof x === 'object' && !Array.isArray(x);
 const validDate = (x: unknown) => typeof x === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(x) && !Number.isNaN(Date.parse(x));
 const partyKeys = ['name', 'contact', 'email', 'phone', 'address', 'registration', 'vatNumber'];
-export function isQuote(x: unknown): x is Quote {
-  if (!isRecord(x)) return false;
-  if (!['id','reference','title','website','startDate','payment','conditions','notes'].every(k => typeof x[k] === 'string')) return false;
-  if (!validDate(x.date) || (x.startDate !== '' && !validDate(x.startDate))) return false;
-  if (!['monthly','annual'].includes(x.billing as string)) return false;
-  if (!['discount','annualDiscount','vat','setup','validDays','commitment'].every(k => typeof x[k] === 'number' && Number.isFinite(x[k]) && Number(x[k]) >= 0)) return false;
-  if (Number(x.discount) > 100 || Number(x.annualDiscount) > 100 || Number(x.vat) > 100 || Number(x.validDays) > 365 || Number(x.commitment) > 120 || Number(x.setup) > 1_000_000) return false;
-  if (!Array.isArray(x.selected) || new Set(x.selected).size !== x.selected.length || !x.selected.every(id => services.some(s => s.id === id))) return false;
-  if (!isRecord(x.prices) || !services.every(s => typeof (x.prices as Record<string, unknown>)[s.id] === 'number' && Number.isFinite((x.prices as Record<string, number>)[s.id]) && (x.prices as Record<string, number>)[s.id] >= 0 && (x.prices as Record<string, number>)[s.id] <= 1_000_000)) return false;
-  return ['client','provider'].every(k => isRecord(x[k]) && partyKeys.every(p => typeof (x[k] as Record<string, unknown>)[p] === 'string'));
+/**
+ * Reads a stored quote, or returns null when it isn't one. Quotes outlive the catalogue: a
+ * service added since the quote was saved gets its catalogue price (unselected), and a service
+ * removed from the catalogue is dropped. Only malformed data is refused.
+ */
+export function toQuote(x: unknown): Quote | null {
+  if (!isRecord(x)) return null;
+  if (!['id','reference','title','website','startDate','payment','conditions','notes'].every(k => typeof x[k] === 'string')) return null;
+  if (!validDate(x.date) || (x.startDate !== '' && !validDate(x.startDate))) return null;
+  if (!['monthly','annual'].includes(x.billing as string)) return null;
+  if (!['discount','annualDiscount','vat','setup','validDays','commitment'].every(k => typeof x[k] === 'number' && Number.isFinite(x[k]) && Number(x[k]) >= 0)) return null;
+  if (Number(x.discount) > 100 || Number(x.annualDiscount) > 100 || Number(x.vat) > 100 || Number(x.validDays) > 365 || Number(x.commitment) > 120 || Number(x.setup) > 1_000_000) return null;
+  if (!Array.isArray(x.selected) || !x.selected.every(id => typeof id === 'string')) return null;
+  if (!isRecord(x.prices)) return null;
+  const stored = x.prices;
+  const validPrice = (n: unknown) => typeof n === 'number' && Number.isFinite(n) && n >= 0 && n <= 1_000_000;
+  if (!Object.values(stored).every(validPrice)) return null;
+  if (!['client','provider'].every(k => isRecord(x[k]) && partyKeys.every(p => typeof (x[k] as Record<string, unknown>)[p] === 'string'))) return null;
+  const known = new Set(services.map(s => s.id));
+  return {
+    ...(x as unknown as Quote),
+    selected: [...new Set(x.selected as string[])].filter(id => known.has(id)),
+    prices: Object.fromEntries(services.map(s => [s.id, (stored[s.id] as number | undefined) ?? s.price])),
+  };
 }
-export function isSavedList(x: unknown): x is SavedQuote[] {
-  return Array.isArray(x) && x.every(s => isRecord(s) && isQuote(s.quote) && typeof s.savedAt === 'string' && !Number.isNaN(Date.parse(s.savedAt)));
+export const isQuote = (x: unknown) => toQuote(x) !== null;
+/** Reads a stored list of saved quotes, or returns null when any entry is malformed. */
+export function toSavedList(x: unknown): SavedQuote[] | null {
+  if (!Array.isArray(x)) return null;
+  const out: SavedQuote[] = [];
+  for (const s of x) {
+    const item = toSavedItem(s);
+    if (!item) return null;
+    out.push(item);
+  }
+  return out;
+}
+export function toSavedItem(s: unknown): SavedQuote | null {
+  if (!isRecord(s) || typeof s.savedAt !== 'string' || Number.isNaN(Date.parse(s.savedAt))) return null;
+  const quote = toQuote(s.quote);
+  return quote ? { ...(s as unknown as SavedQuote), quote } : null;
 }
 export function exportErrors(q: Quote) {
   const errors: string[] = [];
@@ -84,6 +113,13 @@ export const linePrice = (n: number) => (n === 0 ? 'Inclus' : money(n));
 export const selectedServices = (q: Quote) => {
   const chosen = new Set(q.selected);
   return services.filter(s => chosen.has(s.id));
+};
+/** Selected services under their category, in catalogue order; empty categories are left out. */
+export const groupedServices = (q: Quote): { name: string; items: Service[] }[] => {
+  const chosen = selectedServices(q);
+  return categories
+    .map(c => ({ name: c.name, items: chosen.filter(s => s.category === c.id) }))
+    .filter(g => g.items.length > 0);
 };
 export const partyLines = (party: Party) =>
   [party.contact, party.address, party.email, party.phone,
