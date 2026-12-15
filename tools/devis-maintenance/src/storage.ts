@@ -30,3 +30,18 @@ export function parseBackup(text: string): SavedQuote[] {
   if (list) return list;
   throw new Error('Ce fichier ne contient pas une sauvegarde de devis valide (version 1).');
 }
+
+/** Which saved version the draft started from: savedAt null means "never saved". `snapshot` is
+ *  the quote as it was then, to tell an untouched draft from an edited one. */
+export interface DraftBase { id: string; savedAt: string | null; snapshot: string }
+export const BASE_KEY = 'devis-web:draft-base:v1';
+export function readBase(): DraftBase | null {
+  try {
+    const x: unknown = JSON.parse(localStorage.getItem(BASE_KEY) || 'null');
+    if (!x || typeof x !== 'object') return null;
+    const b = x as Record<string, unknown>;
+    return typeof b.id === 'string' && (b.savedAt === null || typeof b.savedAt === 'string') && typeof b.snapshot === 'string'
+      ? { id: b.id, savedAt: b.savedAt as string | null, snapshot: b.snapshot } : null;
+  } catch { return null; }
+}
+export function writeBase(base: DraftBase) { try { localStorage.setItem(BASE_KEY, JSON.stringify(base)); } catch { /* fallback only */ } }

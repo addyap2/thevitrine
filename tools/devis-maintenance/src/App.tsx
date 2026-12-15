@@ -1,12 +1,13 @@
 import { useEffect, useRef, useState } from 'react';
 import { Check, Download, ChevronRight, CircleHelp, FileText, FolderOpen, LayoutGrid, LogOut, Plus, ShieldCheck, X } from 'lucide-react';
 import { services, starterIds } from './catalogue';
-import { createQuote, exportErrors, money, noVat, totals, upsertSaved } from './model';
+import { createQuote, exportErrors, isPristine, money, noVat, totals, upsertSaved } from './model';
 import { issuerParty } from './issuers';
 import type { IssuerId } from './issuers';
 import type { Quote, SavedQuote } from './model';
-import { parseBackup, readDraft, readSaved, writeDraft, writeSaved } from './storage';
-import { RemoteUnavailable, deleteRemote, listRemote, markMigrated, mergeSaved, needsMigration, saveRemote } from './remote';
+import { parseBackup, readBase, readDraft, readSaved, writeBase, writeDraft, writeSaved } from './storage';
+import type { DraftBase } from './storage';
+import { RemoteUnavailable, SaveConflict, deleteRemote, listRemote, markMigrated, mergeSaved, needsMigration, saveRemote } from './remote';
 import { Modal } from './components';
 import { ServicesView } from './views/ServicesView';
 import { DetailsView } from './views/DetailsView';
@@ -19,10 +20,26 @@ type View = 'services' | 'details' | 'conditions' | 'preview' | 'saved';
 const STEPS = ['services', 'details', 'conditions', 'preview'] as const;
 const viewNames: Record<View, string> = { services: 'Prestations', details: 'Client & prestataire', conditions: 'Tarifs & conditions', preview: 'Aperçu du devis', saved: 'Mes devis' };
 const DRAFT_SAVED = 'Brouillon enregistré sur cet appareil';
+/** 'saved': stored as is. 'copied': someone saved this quote since it was opened, so the draft was
+ *  stored as a new quote instead. false: nothing stored (the reason is already shown). */
+type SaveResult = 'saved' | 'copied' | false;
+const baseOf = (item: SavedQuote): DraftBase => ({ id: item.quote.id, savedAt: item.savedAt, snapshot: JSON.stringify(item.quote) });
+const personName = (user?: string) => (user === 'antony' ? 'Antony' : user === 'julien' ? 'Julien' : user);
 
 export default function App() {
-  const [initial] = useState(() => ({ draft: readDraft(), saved: readSaved() }));
-  const [quote, setQuote] = useState<Quote>(() => initial.draft.data ?? createQuote());
+  const [initial] = useState(() => {
+    const draft = readDraft();
+    const start = draft.data ?? createQuote();
+    const stored = readBase();
+    // A draft from before versions were tracked has no base: it saves the way it always did.
+    const base: DraftBase | null = stored?.id === start.id ? stored : draft.data ? null : { id: start.id, savedAt: null, snapshot: JSON.stringify(start) };
+    return { draft, saved: readSaved(), start, base };
+  });
+  const [quote, setQuote] = useState<Quote>(initial.start);
+  // The saved version the draft started from, so saving never overwrites newer work.
+  const baseRef = useRef<DraftBase | null>(initial.base);
+  const setBase = (base: DraftBase) => { baseRef.current = base; writeBase(base); };
+  useEffect(() => { if (initial.base) writeBase(initial.base); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const [saved, setSaved] = useState<SavedQuote[]>(initial.saved.data);
   const [draftEnabled, setDraftEnabled] = useState(!initial.draft.error);
   const [savedError, setSavedError] = useState(initial.saved.error);
@@ -129,9 +146,50 @@ export default function App() {
     return true;
   }
 
-  const saveCurrent = () => storeQuotes([quote]);
+  function keep(item: SavedQuote) { setSaved(prev => { const next = mergeSaved(prev, [item]); cacheLocally(next); return next; }); }
 
-  async function save() { if (await saveCurrent()) setNotice(`Devis ${quote.reference} enregistré${library === 'shared' ? ' dans Mes devis partagés' : ''}.`); }
+  /** Saves the draft to Mes devis, unless the quote was saved again since the draft was opened
+   *  (by Julien, or on another device): then that version is left alone and the draft is kept
+   *  as a new quote instead. */
+  async function saveDraft(): Promise<SaveResult> {
+    const base = baseRef.current?.id === quote.id ? baseRef.current.savedAt : undefined;
+    if (library === 'shared') {
+      try {
+        const item = await saveRemote(structuredClone(quote), base);
+        keep(item); setBase(baseOf(item));
+        return 'saved';
+      } catch (error) {
+        if (!(error instanceof SaveConflict)) {
+          setNotice('Enregistrement impossible : Mes devis partagés ne répondent pas. Réessayez ou exportez une sauvegarde JSON.');
+          return false;
+        }
+        if (error.current) keep(error.current);
+        return saveAsCopy(error.current);
+      }
+    }
+    if (savedError) { setNotice(savedError); return false; }
+    const current = saved.find(s => s.quote.id === quote.id);
+    if (base !== undefined && current && current.savedAt !== base) return saveAsCopy(current);
+    const item: SavedQuote = { quote: structuredClone(quote), savedAt: new Date().toISOString() };
+    const next = mergeSaved(saved, [item]);
+    try { writeSaved(next); } catch { setNotice('Impossible d’enregistrer : stockage plein ou indisponible. Exportez une sauvegarde JSON.'); return false; }
+    setSaved(next); setBase(baseOf(item));
+    return 'saved';
+  }
+
+  async function saveAsCopy(current: SavedQuote | null): Promise<SaveResult> {
+    const fresh = createQuote();
+    const copy: Quote = { ...structuredClone(quote), id: fresh.id, reference: fresh.reference };
+    if (!(await storeQuotes([copy]))) return false;
+    setQuote(copy); setBase({ id: copy.id, savedAt: null, snapshot: JSON.stringify(copy) });
+    const who = personName(current?.savedBy);
+    setNotice(`${quote.reference} a été modifié${who ? ` par ${who}` : ''} depuis que vous l’avez ouvert. Sa version est conservée ; la vôtre est enregistrée comme nouveau devis ${copy.reference}.`);
+    return 'copied';
+  }
+
+  async function save() {
+    if (await saveDraft() === 'saved') setNotice(`Devis ${quote.reference} enregistré${library === 'shared' ? ' dans Mes devis partagés' : ''}.`);
+  }
 
   async function exportPdf() {
     const errors = exportErrors(quote);
@@ -166,18 +224,27 @@ export default function App() {
     if (fileInput.current) fileInput.current.value = '';
   }
 
-  function newQuote() {
+  function newQuote(announce = true) {
     const next = createQuote();
     next.provider = { ...quote.provider };
-    setQuote(next); setModal(null); go('services');
-    setNotice('Nouveau devis créé. Les coordonnées du prestataire sont conservées.');
+    setQuote(next); setBase({ id: next.id, savedAt: null, snapshot: JSON.stringify(next) }); setModal(null); go('services');
+    if (announce) setNotice('Nouveau devis créé. Les coordonnées du prestataire sont conservées.');
   }
 
   async function openSaved(s: SavedQuote) {
-    // Keep the current draft in "Mes devis" before replacing it, unless it is unchanged.
-    if (JSON.stringify(quote) !== JSON.stringify(s.quote) && !(await saveCurrent())) return;
-    setQuote(structuredClone(s.quote)); go('preview');
-    setNotice('Devis ouvert. Le brouillon précédent a été conservé dans Mes devis.');
+    // Keep the current draft in Mes devis before replacing it, unless there is nothing new in it:
+    // untouched since it was opened or saved, identical to a saved quote, or a blank new quote.
+    const draft = JSON.stringify(quote);
+    const untouched = (baseRef.current?.id === quote.id && baseRef.current.snapshot === draft)
+      || saved.some(x => x.quote.id === quote.id && JSON.stringify(x.quote) === draft)
+      || isPristine(quote);
+    const result: SaveResult | 'skipped' = untouched ? 'skipped' : await saveDraft();
+    if (!result) return;
+    // Opening the quote being edited: what was just saved is the latest version, keep it on screen.
+    if (result === 'saved' && s.quote.id === quote.id) { go('preview'); setNotice('Devis enregistré et ouvert.'); return; }
+    setQuote(structuredClone(s.quote)); setBase(baseOf(s)); go('preview');
+    if (result === 'saved') setNotice('Devis ouvert. Le brouillon précédent a été enregistré dans Mes devis.');
+    else if (result === 'skipped') setNotice('Devis ouvert.');
   }
 
   async function duplicateSaved(s: SavedQuote) {
@@ -267,8 +334,8 @@ export default function App() {
       <p>Votre brouillon sera remplacé. Vous pouvez d’abord l’enregistrer dans Mes devis. Les coordonnées du prestataire seront conservées.</p>
       <div className="modal-actions">
         <button className="button secondary" onClick={() => setModal(null)}>Annuler</button>
-        <button className="button secondary" onClick={async () => { if (await saveCurrent()) newQuote(); }}>Enregistrer puis créer</button>
-        <button className="button primary" onClick={newQuote}>Créer sans enregistrer</button>
+        <button className="button secondary" onClick={async () => { const result = await saveDraft(); if (result) newQuote(result === 'saved'); }}>Enregistrer puis créer</button>
+        <button className="button primary" onClick={() => newQuote()}>Créer sans enregistrer</button>
       </div>
     </Modal>}
 

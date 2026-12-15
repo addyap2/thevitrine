@@ -145,3 +145,65 @@ describe('Shared Mes devis', () => {
     expect(again).toHaveLength(2);
   });
 });
+
+describe('Quotes outlive catalogue changes', () => {
+  it('fills prices for new services and drops services no longer offered', async () => {
+    const { toQuote, isQuote } = await import('../src/model');
+    const q = createQuote() as unknown as Record<string, unknown>;
+    const prices = { ...(q.prices as Record<string, number>) }; delete prices.cms; prices['old-service'] = 12;
+    const stored = { ...q, prices, selected: ['plugins', 'old-service', 'plugins'] };
+    const read = toQuote(JSON.parse(JSON.stringify(stored)))!;
+    expect(read).not.toBeNull();
+    expect(read.prices.cms).toBe(services.find(s => s.id === 'cms')!.price);
+    expect('old-service' in read.prices).toBe(false);
+    expect(read.selected).toEqual(['plugins']);
+    expect(isQuote({ ...stored, prices: { ...prices, plugins: -5 } })).toBe(false);
+  });
+  it('still lists a saved quote that mentions a removed service', async () => {
+    const { listRemote } = await import('../src/remote');
+    const q = { ...createQuote(), selected: ['cms', 'gone'] };
+    vi.stubGlobal('fetch', async () => new Response(JSON.stringify({ ok: true, quotes: [{ quote: q, savedAt: new Date().toISOString() }] })));
+    const list = await listRemote();
+    expect(list).toHaveLength(1); expect(list[0].quote.selected).toEqual(['cms']);
+    vi.unstubAllGlobals();
+  });
+});
+
+describe('Saving never overwrites newer work', () => {
+  it('sends the version the draft started from and reports a conflict with the newer copy', async () => {
+    const { saveRemote, SaveConflict } = await import('../src/remote');
+    const q = createQuote();
+    const newer = { quote: { ...q, reference: 'DEV-JULIEN' }, savedAt: '2026-12-15T09:00:00.000Z', savedBy: 'julien' };
+    let sent: Record<string, unknown> = {};
+    vi.stubGlobal('fetch', async (_url: string, init: RequestInit) => {
+      sent = JSON.parse(String(init.body));
+      return new Response(JSON.stringify({ ok: false, error: 'conflict', item: newer }), { status: 409 });
+    });
+    const error = await saveRemote(q, '2026-12-14T09:00:00.000Z').catch(e => e);
+    expect(sent.base).toBe('2026-12-14T09:00:00.000Z');
+    expect(error).toBeInstanceOf(SaveConflict);
+    expect(error.current.quote.reference).toBe('DEV-JULIEN');
+    vi.stubGlobal('fetch', async (_url: string, init: RequestInit) => {
+      sent = JSON.parse(String(init.body));
+      return new Response(JSON.stringify({ ok: true, item: { quote: q, savedAt: new Date().toISOString() } }));
+    });
+    await saveRemote(q); expect('base' in sent).toBe(false); // imports and copies replace without a check
+    vi.unstubAllGlobals();
+  });
+  it('treats a blank new quote as nothing to keep, whoever issues it', async () => {
+    const { isPristine } = await import('../src/model');
+    const q = createQuote(); q.provider.name = 'Antony Addy EI · The Vitrine';
+    expect(isPristine(q)).toBe(true);
+    q.client.name = 'Un client'; expect(isPristine(q)).toBe(false);
+  });
+  it('remembers which saved version the draft came from', () => {
+    const data = new Map<string, string>();
+    vi.stubGlobal('localStorage', { getItem: (k: string) => data.get(k) ?? null, setItem: (k: string, v: string) => data.set(k, v) });
+    return import('../src/storage').then(({ readBase, writeBase, BASE_KEY }) => {
+      expect(readBase()).toBeNull();
+      writeBase({ id: 'a', savedAt: null, snapshot: '{}' }); expect(readBase()).toEqual({ id: 'a', savedAt: null, snapshot: '{}' });
+      data.set(BASE_KEY, '{"id":3}'); expect(readBase()).toBeNull();
+      vi.unstubAllGlobals();
+    });
+  });
+});

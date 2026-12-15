@@ -5,6 +5,9 @@
 //
 //   GET                 → { ok, quotes: [{ quote, savedAt, savedBy }] }
 //   POST { quote }      → saves or replaces that quote (by quote.id)
+//   POST { quote, base } → the same, but only if the stored version is still the one
+//                          saved at `base` (null: none stored). Otherwise 409 with the
+//                          stored item, so an old draft never overwrites newer work.
 //   DELETE ?id=<uuid>   → removes it
 import { isJson, redis, redisConfigured } from "./_guard.js";
 import { originOk, readJson } from "./_email.js";
@@ -52,6 +55,13 @@ export default async function handler(req, res) {
       const item = { quote: body.quote, savedAt: new Date().toISOString(), savedBy: user };
       const json = JSON.stringify(item);
       if (Buffer.byteLength(json) > MAX_QUOTE_BYTES) return res.status(413).json({ ok: false, error: "size" });
+      if ("base" in body) {
+        if (body.base !== null && typeof body.base !== "string") return res.status(400).json({ ok: false });
+        const stored = await redis(["HGET", quotesKey(), body.quote.id]);
+        let current = null;
+        try { current = stored ? JSON.parse(stored) : null; } catch { /* unreadable: treat as absent */ }
+        if (current && current.savedAt !== body.base) return res.status(409).json({ ok: false, error: "conflict", item: current });
+      }
       const exists = await redis(["HEXISTS", quotesKey(), body.quote.id]);
       if (!exists && (await redis(["HLEN", quotesKey()])) >= MAX_QUOTES) return res.status(507).json({ ok: false, error: "full" });
       await redis(["HSET", quotesKey(), body.quote.id, json]);

@@ -160,6 +160,11 @@ export function summaryRows(q: Quote, t = totals(q)): SummaryRow[] {
     { label: budgetLabel(t), value: money(t.budgetNet) },
   ];
 }
+/** True when a quote is still a blank new quote (nothing worth keeping), whoever issues it. */
+export function isPristine(q: Quote) {
+  const { id, reference, date, provider } = q;
+  return JSON.stringify(q) === JSON.stringify({ ...createQuote(), id, reference, date, provider });
+}
 /** Puts a quote at the top of the saved list, replacing any older version of it. */
 export const upsertSaved = (list: SavedQuote[], quote: Quote): SavedQuote[] =>
   [{ quote: structuredClone(quote), savedAt: new Date().toISOString() }, ...list.filter(s => s.quote.id !== quote.id)];

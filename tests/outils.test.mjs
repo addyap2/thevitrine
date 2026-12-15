@@ -84,7 +84,7 @@ test('shared quotes: signed-in only, saved with who saved them, listed, deleted,
     const [cmd, key, ...args] = JSON.parse(init.body);
     const h = store.get(key) || new Map(); store.set(key, h);
     const result = { HGETALL: () => [...h].flat(), HSET: () => (h.set(args[0], args[1]), 1), HDEL: () => (h.delete(args[0]) ? 1 : 0),
-      HEXISTS: () => (h.has(args[0]) ? 1 : 0), HLEN: () => h.size }[cmd]();
+      HEXISTS: () => (h.has(args[0]) ? 1 : 0), HGET: () => h.get(args[0]) ?? null, HLEN: () => h.size }[cmd]();
     return new Response(JSON.stringify({ result }), { status: 200 });
   };
   Object.assign(process.env, { OUTILS_SECRET: SECRET, KV_REST_API_URL: 'https://kv.test', KV_REST_API_TOKEN: 't', VERCEL_ENV: 'preview' });
@@ -102,6 +102,15 @@ test('shared quotes: signed-in only, saved with who saved them, listed, deleted,
     const list = await call('GET');
     assert.deepEqual(list.body.quotes.map(q => q.quote.reference), ['DEV-1']);
     assert.equal((await call('POST', { body: { quote: { ...quote, id: 'not-a-uuid' } } })).status, 400);
+    // Saving from the version you opened works; saving an older draft over newer work is refused.
+    const first = saved.body.item.savedAt;
+    await new Promise(r => setTimeout(r, 5));
+    const update = await call('POST', { body: { quote: { ...quote, reference: 'DEV-1b' }, base: first } });
+    assert.equal(update.status, 200);
+    const stale = await call('POST', { body: { quote: { ...quote, reference: 'DEV-old' }, base: first } });
+    assert.deepEqual([stale.status, stale.body.error, stale.body.item.quote.reference], [409, 'conflict', 'DEV-1b']);
+    assert.equal((await call('POST', { body: { quote, base: null } })).status, 409, 'a "new" quote must not replace a stored one');
+    assert.equal((await call('POST', { body: { quote: { ...quote, reference: 'DEV-1' }, base: update.body.item.savedAt } })).status, 200);
     assert.equal(quotesKey(), 'vitrine:outils:quotes:preview');
     process.env.VERCEL_ENV = 'production';
     assert.equal((await call('GET')).body.quotes.length, 0, 'production must not see preview quotes');
