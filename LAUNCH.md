@@ -38,7 +38,7 @@ checks that require a person or an external account.
 
 - `npm test`: eight regression tests covering body limits, origins, tokens,
   duplicate-send headers, deadlines, email failure paths and shared protection.
-- `npm run build`: 71 pages, including the noindex 404; 70 sitemap URLs.
+- `npm run build`: 126 pages, including the noindex 404; 122 sitemap URLs.
 - Chromium and WebKit: menu at 844 × 390, widths 320/390/768/1100/1440,
   filter recovery, partial-email success state and JavaScript-disabled fallback.
 - Axe WCAG 2.1 AA: nine page types in each engine, no automated violations.
