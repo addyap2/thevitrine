@@ -45,6 +45,7 @@ export function BillingToggle({ quote, onChange, compact = false }: { quote: Quo
     <button aria-pressed={quote.billing === billing} className={quote.billing === billing ? 'selected' : ''} onClick={() => onChange(billing)}>{label}</button>;
   return <div className={compact ? 'billing-toggle compact' : 'billing-toggle'}>
     {option('monthly', compact ? 'Mensuel' : 'Mensuelle')}
+    {option('quarterly', compact ? 'Trimestriel' : 'Trimestrielle')}
     {option('annual', <>{compact ? 'Annuel' : 'Annuelle'} <span>−{quote.annualDiscount} %</span></>)}
   </div>;
 }

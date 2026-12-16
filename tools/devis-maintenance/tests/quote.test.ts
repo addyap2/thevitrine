@@ -75,10 +75,10 @@ describe('French PDF export', () => {
 });
 
 describe('Shared preview / PDF helpers', () => {
-  it('shows a zero price as included and keeps the starter plan at 100 € HT', async () => {
+  it('shows a zero price as included and keeps the starter plan at 70 €, within freelance rates', async () => {
     const { linePrice, totals: tot, createQuote: create } = await import('../src/model');
     expect(linePrice(0)).toBe('Inclus'); expect(linePrice(55)).toContain('55');
-    expect(tot(create()).monthlyBase).toBe(100);
+    expect(tot(create()).monthlyBase).toBe(70);
   });
   it('builds summary rows that match the totals and highlight only the first payment', async () => {
     const { summaryRows, createQuote: create, totals: tot, money } = await import('../src/model');
@@ -205,5 +205,17 @@ describe('Saving never overwrites newer work', () => {
       data.set(BASE_KEY, '{"id":3}'); expect(readBase()).toBeNull();
       vi.unstubAllGlobals();
     });
+  });
+});
+
+describe('Quarterly billing', () => {
+  it('bills three months at a time, with no annual discount, over a 12-month budget', async () => {
+    const { summaryRows, termsLine } = await import('../src/model');
+    const q = createQuote(); q.selected = ['cms']; q.prices.cms = 120; q.billing = 'quarterly'; q.annualDiscount = 10;
+    const t = totals(q);
+    expect([t.periodNet, t.annualSaving, t.firstPaymentNet, t.budgetNet]).toEqual([360, 0, 360, 1440]);
+    expect(summaryRows(q).map(r => r.label)).toContain('Abonnement / trimestre');
+    expect(termsLine(q)).toContain('trimestrielle');
+    expect(isQuote(q)).toBe(true);
   });
 });

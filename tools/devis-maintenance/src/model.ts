@@ -2,10 +2,11 @@ import { categories, services, starterIds } from './catalogue';
 import type { Service } from './catalogue';
 
 export interface Party { name: string; contact: string; email: string; phone: string; address: string; registration: string; vatNumber: string }
+export type Billing = 'monthly' | 'quarterly' | 'annual';
 export interface Quote {
   id: string; reference: string; title: string; date: string; validDays: number;
   client: Party; provider: Party; website: string;
-  selected: string[]; prices: Record<string, number>; billing: 'monthly' | 'annual';
+  selected: string[]; prices: Record<string, number>; billing: Billing;
   discount: number; annualDiscount: number; vat: number; setup: number;
   commitment: number; startDate: string; payment: string; conditions: string; notes: string;
 }
@@ -35,7 +36,7 @@ export function totals(q: Quote) {
   const yearlyBeforeDiscount = round(monthlyAfterDiscount * 12);
   const annualSaving = q.billing === 'annual' ? round(yearlyBeforeDiscount * numeric(q.annualDiscount, 100) / 100) : 0;
   const yearlyNet = round(yearlyBeforeDiscount - annualSaving);
-  const periodNet = q.billing === 'annual' ? yearlyNet : monthlyAfterDiscount;
+  const periodNet = q.billing === 'annual' ? yearlyNet : q.billing === 'quarterly' ? round(monthlyAfterDiscount * 3) : monthlyAfterDiscount;
   const tax = round(periodNet * numeric(q.vat, 100) / 100);
   const periodGross = round(periodNet + tax);
   const setup = round(numeric(q.setup));
@@ -63,7 +64,7 @@ export function toQuote(x: unknown): Quote | null {
   if (!isRecord(x)) return null;
   if (!['id','reference','title','website','startDate','payment','conditions','notes'].every(k => typeof x[k] === 'string')) return null;
   if (!validDate(x.date) || (x.startDate !== '' && !validDate(x.startDate))) return null;
-  if (!['monthly','annual'].includes(x.billing as string)) return null;
+  if (!['monthly','quarterly','annual'].includes(x.billing as string)) return null;
   if (!['discount','annualDiscount','vat','setup','validDays','commitment'].every(k => typeof x[k] === 'number' && Number.isFinite(x[k]) && Number(x[k]) >= 0)) return null;
   if (Number(x.discount) > 100 || Number(x.annualDiscount) > 100 || Number(x.vat) > 100 || Number(x.validDays) > 365 || Number(x.commitment) > 120 || Number(x.setup) > 1_000_000) return null;
   if (!Array.isArray(x.selected) || !x.selected.every(id => typeof id === 'string')) return null;
@@ -107,7 +108,9 @@ export function exportErrors(q: Quote) {
 }
 
 // ── Shared helpers used by the on-screen preview and the PDF ──────────────
-export const periodLabel = (q: Quote) => (q.billing === 'annual' ? 'an' : 'mois');
+export const periodLabel = (q: Quote) => (q.billing === 'annual' ? 'an' : q.billing === 'quarterly' ? 'trimestre' : 'mois');
+/** "mensuelle", "trimestrielle" or "annuelle", as in "Facturation …". */
+export const billingName = (q: Quote) => ({ monthly: 'mensuelle', quarterly: 'trimestrielle', annual: 'annuelle' })[q.billing];
 /** A price of 0 is shown as included rather than as "0,00 €". */
 export const linePrice = (n: number) => (n === 0 ? 'Inclus' : money(n));
 export const selectedServices = (q: Quote) => {
@@ -169,4 +172,4 @@ export function isPristine(q: Quote) {
 export const upsertSaved = (list: SavedQuote[], quote: Quote): SavedQuote[] =>
   [{ quote: structuredClone(quote), savedAt: new Date().toISOString() }, ...list.filter(s => s.quote.id !== quote.id)];
 export const termsLine = (q: Quote) =>
-  `Facturation ${q.billing === 'annual' ? 'annuelle' : 'mensuelle'} · ${q.commitment ? `Engagement de ${q.commitment} mois` : 'Sans engagement'}`;
+  `Facturation ${billingName(q)} · ${q.commitment ? `Engagement de ${q.commitment} mois` : 'Sans engagement'}`;
