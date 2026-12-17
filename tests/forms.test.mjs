@@ -30,3 +30,30 @@ for(const [name,handler] of [['contact',contact],['quote',devis]]){
   assert.equal(calls,0);
  }finally{globalThis.fetch=original;}});
 }
+import { spamSignals } from '../api/_blocklist.js';
+test('cold pitches are filtered by their wording; real enquiries are not',()=>{
+ const spam=[
+  "Payez-vous trop cher votre électricité/gaz ? Renégociez vos contrats par un courtier, gratuitement et sans engagement. Si vous ne souhaitez plus être contacté, répondez simplement « STOP » à ce message.",
+  "Je suis Clovis de WebFix Studio. Paiement unique, hors TVA. Appelle-moi pour une démo de vingt minutes. Pas intéressé ? Dis-le-moi simplement, et je ne t'écrirai plus.",
+  "Ce message est une publicité. Je te l'envoie une seule fois via le formulaire de contact de ton site, sur la base de l'intérêt légitime.",
+  "We get you to page 1 of Google with quality backlinks, no obligation. Reply STOP to unsubscribe.",
+  "Здравствуйте, предлагаем продвижение сайта",
+ ];
+ const real=[
+  "Bonjour, je souhaiterais un devis sans engagement pour un site vitrine pour mon restaurant. Pouvez-vous me rappeler ?",
+  "Hello, we run a small B&B and need a new website with online booking. Our current site is https://bit.ly/abc.",
+  "Je voudrais apparaître en première page de Google, c'est possible avec vous ? Devis sans engagement svp.",
+  "Buongiorno, vorrei un preventivo senza impegno per il sito del mio studio.",
+  "Bonjour, mon électricien m'a recommandé votre agence. Je reçois beaucoup de spams sur mon site actuel, pouvez-vous m'aider ?",
+ ];
+ for(const m of spam) assert.ok(spamSignals(m).score>=3,m);
+ for(const m of real) assert.ok(spamSignals(m).score<3,m);
+});
+for(const [name,handler] of [['contact',contact],['quote',devis]]){
+ test(`${name}: cold pitches get a silent success and no email`,async()=>{const original=globalThis.fetch;let calls=0;globalThis.fetch=async()=>{calls++;return new Response('{"id":"x"}',{status:200});};try{
+  for(const tweak of [{email:'communication.prestalgo@gmail.com'},{email:'info@webfixstudio.be'},{phone:'07 56 86 31 11'},{message:'Si vous ne souhaitez plus être contacté, répondez « STOP ».',sections:[{title:'Projet',items:[{label:'Notes',value:'Si vous ne souhaitez plus être contacté, répondez « STOP ».'}]}]}]){
+   const req=request(`${name}-pitch@example.com`);Object.assign(req.body,tweak,{submissionId:Math.random().toString(36)});const res=response();await handler(req,res);assert.equal(res.code,200);assert.equal(res.body.ok,true);
+  }
+  assert.equal(calls,0);
+ }finally{globalThis.fetch=original;}});
+}
