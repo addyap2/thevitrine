@@ -91,7 +91,7 @@
     "featured": false,
     "inProgress": false,
     "order": 1,
-    "updated": "2026-12-13T16:49:06Z",
+    "updated": "2026-12-19T07:13:32Z",
     "image": "/shots/filton-athletic-fc.jpg"
   },
   {
@@ -188,25 +188,6 @@
     "order": 4,
     "updated": "2026-12-12T14:06:38Z",
     "image": "/shots/english-grammar-hub.jpg"
-  },
-  {
-    "slug": "adventure-books",
-    "title": "English Reading Adventures",
-    "description": {
-      "fr": "Une bibliothèque d'histoires interactives où les choix du lecteur font avancer le récit. La lecture s'adapte au niveau d'anglais, avec des traductions en huit langues pour accompagner la découverte du texte sans interrompre l'aventure.",
-      "en": "A library of interactive stories where the reader's choices shape what happens next. Texts suit different English levels, with translations in eight languages to support understanding as the adventure unfolds.",
-      "it": "Una biblioteca di storie interattive in cui le scelte del lettore fanno progredire il racconto. I testi sono adatti a diversi livelli d'inglese, con traduzioni in otto lingue per accompagnare la lettura durante l'avventura."
-    },
-    "url": "https://www.antonyaddy.com/books",
-    "repo": "https://github.com/addyap2/adventure-books",
-    "maker": "Antony",
-    "category": "languages",
-    "tags": [],
-    "featured": false,
-    "inProgress": false,
-    "order": 5,
-    "updated": "2026-12-12T14:06:44Z",
-    "image": "/shots/adventure-books.jpg"
   },
   {
     "repo": null,
