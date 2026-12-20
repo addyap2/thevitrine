@@ -1,0 +1,44 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "astro-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "4321"
+      ],
+      "port": 4321
+    },
+    {
+      "name": "anglais-a-distance-dev",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd '/Users/antonyaddy/Documents/GitHub/anglais-a-distance-learn' && bun run dev --port 8080"
+      ],
+      "port": 8080
+    },
+    {
+      "name": "fluentory-listenup-promo",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd '/Users/antonyaddy/Documents/GitHub/fluentory-listenup-promo' && npx hyperframes preview --port 3002 --foreground"
+      ],
+      "port": 3002
+    },
+    {
+      "name": "devis-tool",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd '/Users/antonyaddy/Documents/GitHub/thevitrine/tools/devis-maintenance' && npm run dev -- --port 5180"
+      ],
+      "port": 5180
+    }
+  ]
+}
