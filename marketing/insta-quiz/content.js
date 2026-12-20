@@ -1,6 +1,6 @@
 // "Le test Vitrine", édition fêtes: 10 Instagram carousel posts, 3 yes/no questions each.
 // Text only lives here; index.html lays it out, render.mjs exports the PNGs.
-// In titles, *word* becomes the amber italic accent used across the brand.
+// In titles, *word* becomes the amber accent (colour only, no italics: charte « Affiche »).
 // French spacing: use a narrow no-break space (\u202f) before ? ! : and inside « ».
 window.POSTS = [
   {
@@ -71,7 +71,7 @@ window.POSTS = [
   {
     slug: "06-fiche-google",
     fete: "Horaires des fêtes\u202f: votre fiche Google est-elle à l'heure\u202f?",
-    title: "Votre fiche Google *travaille-t-elle* pour vous\u202f?",
+    title: "Votre fiche Google *travaille-t-elle* pour\u00a0vous\u202f?",
     questions: [
       ["Votre fiche d'établissement Google est-elle revendiquée, à votre nom\u202f?",
        "Sinon, n'importe qui peut proposer des modifications."],
@@ -109,7 +109,7 @@ window.POSTS = [
   },
   {
     slug: "09-reseaux-et-site",
-    fete: "Une belle vitrine de Noël, c'est la même déco dehors et dedans.",
+    fete: "À Noël, la déco est la même dehors et dedans. Et en ligne\u202f?",
     title: "Vos réseaux et votre site *vont-ils ensemble*\u202f?",
     questions: [
       ["Logo, couleurs et ton sont-ils les mêmes sur votre site et vos réseaux\u202f?",
@@ -128,7 +128,7 @@ window.POSTS = [
       ["Savez-vous qui détient votre nom de domaine, et quand il expire\u202f?",
        "S'il expire, votre site et vos e-mails disparaissent avec."],
       ["Pouvez-vous changer un prix ou un horaire sans attendre personne\u202f?",
-       "Votre vitrine doit suivre votre activité, pas l'inverse."],
+       "Votre site doit suivre votre activité, pas l'inverse."],
       ["Votre site est-il sauvegardé, et sauriez-vous le restaurer\u202f?",
        "On y pense rarement… jusqu'au jour où il disparaît."],
     ],
@@ -138,7 +138,7 @@ window.POSTS = [
 window.SCORE = {
   title: "Combien de *oui*\u202f?",
   rows: [
-    ["3", "Bravo, votre vitrine brille comme un sapin."],
+    ["3", "Bravo, votre site est prêt."],
     ["2", "Bonne base. Un détail vous coûte sans doute des clients."],
     ["0–1", "C'est exactement ce qu'on répare."],
   ],

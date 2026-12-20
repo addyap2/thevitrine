@@ -89,7 +89,7 @@ Enregistrez ce post pour le refaire après vos prochaines mises à jour. 📌
 
 Souvent, c'est elle qu'on voit avant votre site. 🔎
 
-Trois questions sur votre fiche d'établissement Google, la vitrine la plus regardée et la plus oubliée.
+Trois questions sur votre fiche d'établissement Google : souvent plus vue que votre site, et souvent oubliée.
 
 Combien de « oui » ? Dites-le-nous 👇
 
@@ -127,7 +127,7 @@ Petit défi avant le réveillon : remplissez votre propre formulaire aujourd'hui
 
 ## 9. Vos réseaux et votre site vont-ils ensemble ?
 
-🌟 Le test Vitrine, édition fêtes (9/10). Une belle vitrine de Noël, c'est la même déco dehors et dedans.
+🌟 Le test Vitrine, édition fêtes (9/10). À Noël, la déco est la même dehors et dedans. Et en ligne ?
 
 Un abonné qui clique sur votre lien en bio doit avoir l'impression d'entrer chez vous. ✨
 
