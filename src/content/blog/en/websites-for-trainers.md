@@ -10,7 +10,7 @@ updated: 2026-12-12
 status: published
 cover: toeic-success-hub
 cases: [toeic-success-hub, speakup-ai-english-trainer, cloe-prep-path]
-next: [ai-built-websites, website-cost]
+next: [wellbeing-website, ai-built-websites]
 ---
 
 A trainer often speaks to two audiences at once: the person who'll take the course, and the person who approves or pays for it, an HR manager, a business owner, sometimes a funding body. Your website has to speak to both. We know this line of work from the inside: Antony has been a certified trainer since 2017, and we build his platforms with that in mind.

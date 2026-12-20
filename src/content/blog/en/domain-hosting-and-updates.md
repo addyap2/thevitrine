@@ -9,7 +9,7 @@ date: 2026-10-28
 status: published
 cover: anglais-a-distance-learn
 cases: [anglais-a-distance-learn, wall-street]
-next: [website-cost, our-process]
+next: [redesign-signs, website-cost]
 ---
 
 Domain name, hosting, DNS, updates: these words come up as soon as you talk about a website, and people don't always like to ask what they mean. Here's the essentials, without the jargon.

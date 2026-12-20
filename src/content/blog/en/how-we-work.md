@@ -10,7 +10,7 @@ updated: 2026-12-12
 status: published
 cover: planb-global-connect
 cases: [manusecurite, planb-global-connect, wall-street]
-next: [website-cost, domain-hosting]
+next: [jan-stenborg-kungablod, website-cost]
 ---
 
 Having a website made can feel vague: how many meetings, who writes the words, when do you get to see something? Here's how it works with us, step by step. From start to finish, you talk directly to the people building your site, Antony and Julien, with no one in between.

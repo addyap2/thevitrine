@@ -9,7 +9,7 @@ date: 2026-10-28
 status: published
 cover: anglais-a-distance-learn
 cases: [anglais-a-distance-learn, wall-street]
-next: [website-cost, our-process]
+next: [redesign-signs, website-cost]
 ---
 
 Nom de domaine, hébergement, DNS, mises à jour : ces mots reviennent dès qu'on parle de site, et on n'ose pas toujours demander ce qu'ils veulent dire. Voici l'essentiel, sans jargon.

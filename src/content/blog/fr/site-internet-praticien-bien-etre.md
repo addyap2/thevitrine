@@ -10,7 +10,7 @@ updated: 2026-12-12
 status: published
 cover: manusecurite
 cases: [manusecurite, jan-stenborg]
-next: [local-google, our-process]
+next: [training-website, local-google]
 ---
 
 Prendre un premier rendez-vous avec un praticien, c'est un pas. On ne sait pas toujours comment se passe une séance, combien elle coûte, ni si l'approche nous conviendra. Votre site peut lever ces doutes avant même le premier appel.

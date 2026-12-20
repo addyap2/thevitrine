@@ -11,7 +11,7 @@ status: published
 cover: jan-stenborg
 sharePhoto: /moments/jan-stenborg-kungablod-1200.webp
 cases: [jan-stenborg]
-next: [multilingual-websites, why-a-website]
+next: [multilingual-websites, club-website]
 ---
 
 Swedish novelist Jan Stenborg is just back from a book signing in Stockholm on Saturday 21 November, for *Kungablod*, the novel that completes his Viking-age trilogy. We caught up with him on his return, with a copy of the book.

@@ -10,7 +10,7 @@ updated: 2026-12-12
 status: published
 cover: manusecurite
 cases: [manusecurite, jan-stenborg]
-next: [local-google, our-process]
+next: [training-website, local-google]
 ---
 
 Booking a first appointment with a practitioner is a step. People don't always know what a session is like, what it costs, or whether the approach will suit them. Your website can clear up those doubts before the first call.

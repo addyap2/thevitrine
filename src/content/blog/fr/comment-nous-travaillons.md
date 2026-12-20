@@ -10,7 +10,7 @@ updated: 2026-12-12
 status: published
 cover: planb-global-connect
 cases: [manusecurite, planb-global-connect, wall-street]
-next: [website-cost, domain-hosting]
+next: [jan-stenborg-kungablod, website-cost]
 ---
 
 Faire créer un site peut sembler flou : combien d'échanges, qui écrit les textes, quand voit-on quelque chose ? Voici comment cela se passe avec nous, étape par étape. Du début à la fin, vous parlez directement avec ceux qui construisent votre site, Antony et Julien, sans intermédiaire.

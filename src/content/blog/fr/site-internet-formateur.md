@@ -10,7 +10,7 @@ updated: 2026-12-12
 status: published
 cover: toeic-success-hub
 cases: [toeic-success-hub, speakup-ai-english-trainer, cloe-prep-path]
-next: [ai-built-websites, website-cost]
+next: [wellbeing-website, ai-built-websites]
 ---
 
 Un formateur s'adresse souvent à deux publics à la fois : la personne qui va suivre la formation, et celle qui la valide ou la finance, un responsable RH, un dirigeant, parfois un financeur. Votre site doit parler aux deux. Nous connaissons ce métier de l'intérieur : Antony est formateur certifié depuis 2017, et nous construisons ses plateformes avec cette idée en tête.

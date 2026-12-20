@@ -11,7 +11,7 @@ status: published
 cover: jan-stenborg
 sharePhoto: /moments/jan-stenborg-kungablod-1200.webp
 cases: [jan-stenborg]
-next: [multilingual-websites, why-a-website]
+next: [multilingual-websites, club-website]
 ---
 
 Le romancier suédois Jan Stenborg rentre tout juste d'une séance de dédicaces à Stockholm, le samedi 21 novembre, pour *Kungablod*, le roman qui conclut sa trilogie viking. Nous l'avons retrouvé à son retour, livre en main.

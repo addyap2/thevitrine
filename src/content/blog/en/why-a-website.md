@@ -10,7 +10,7 @@ date: 2026-10-22
 status: published
 cover: wall-street
 cases: [manusecurite, wall-street]
-next: [local-google, website-cost]
+next: [redesign-signs, website-cost]
 ---
 
 It's the question we hear most. You've got a Facebook page, an Instagram account and a Google Maps listing with reviews: why add a website?
