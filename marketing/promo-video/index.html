@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>The Vitrine – Reel</title>
+<style>
+@font-face{font-family:F;font-weight:500;font-style:normal;src:url(fonts/fraunces-latin-500-normal.woff2)}
+@font-face{font-family:F;font-weight:500;font-style:italic;src:url(fonts/fraunces-latin-500-italic.woff2)}
+@font-face{font-family:F;font-weight:700;font-style:normal;src:url(fonts/fraunces-latin-700-normal.woff2)}
+@font-face{font-family:F;font-weight:700;font-style:italic;src:url(fonts/fraunces-latin-700-italic.woff2)}
+@font-face{font-family:I;font-weight:600;src:url(fonts/inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(fonts/inter-latin-800-normal.woff2)}
+:root{--navy:#081227;--amber:#FFC27D;--cream:#F6F2EA}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--navy);color:var(--cream);font-family:I}
+.abs{position:absolute}
+.halo{left:-300px;top:-200px;width:1680px;height:1680px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,194,125,.16) 0%,rgba(255,194,125,.05) 35%,rgba(8,18,39,0) 62%)}
+.grain{inset:0;background:linear-gradient(180deg,rgba(8,18,39,0) 60%,rgba(3,8,20,.55) 100%)}
+em{font-style:italic;color:var(--amber)}
+.cap{left:0;right:0;top:330px;text-align:center;font-family:F;font-weight:700;font-size:128px;line-height:1.02;letter-spacing:-.03em}
+.door{left:495px;top:215px;width:90px;height:90px}
+/* search */
+.search{left:110px;top:760px;width:860px;height:120px;border-radius:60px;background:var(--cream);color:var(--navy);
+  display:flex;align-items:center;padding:0 46px;font-size:46px;font-weight:600;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.search svg{width:48px;height:48px;margin-right:26px;flex:none}
+.caret{display:inline-block;width:4px;height:52px;background:var(--navy);margin-left:4px;vertical-align:middle}
+.result{left:110px;width:860px;height:110px;border-radius:26px;background:rgba(246,242,234,.06);border:1.5px solid rgba(246,242,234,.12);
+  display:flex;align-items:center;gap:28px;padding:0 22px}
+.result img{width:150px;height:76px;object-fit:cover;object-position:top;border-radius:10px}
+.result .l1{width:380px;height:18px;border-radius:9px;background:rgba(246,242,234,.35)}
+.result .l2{width:260px;height:14px;border-radius:7px;background:rgba(246,242,234,.15);margin-top:16px}
+.result.hit{background:rgba(255,194,125,.12);border-color:var(--amber)}
+.result.hit .l1{background:var(--amber)}
+/* phones wall */
+.wall{left:0;top:640px;width:1080px;height:660px;overflow:hidden;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%)}
+.col{position:absolute;top:0;width:290px}
+.phone{width:290px;height:628px;border-radius:40px;border:6px solid #1c2740;background:#000;overflow:hidden;margin-bottom:34px;
+  box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top}
+/* browser */
+.browser{left:90px;top:660px;width:900px;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 40px 100px rgba(0,0,0,.55)}
+.chrome{height:36px;background:#e9e4da;display:flex;align-items:center;gap:9px;padding-left:18px}
+.chrome i{width:12px;height:12px;border-radius:50%;background:#c9c2b5;display:block}
+.viewport{position:relative;width:900px;height:562px;overflow:hidden;background:#000}
+.viewport img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.mphone{left:800px;top:900px;width:200px;height:433px;border-radius:30px;border:5px solid #1c2740;overflow:hidden;background:#000;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.mphone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.tag{left:120px;top:1150px;background:rgba(8,18,39,.88);border:1.5px solid rgba(255,194,125,.6);border-radius:18px;padding:16px 26px}
+.tag .k{font-family:I;font-weight:800;font-size:22px;letter-spacing:.14em;color:var(--amber)}
+.tag .n{font-family:F;font-weight:500;font-size:46px;margin-top:4px;white-space:nowrap}
+/* bar */
+.bar{left:90px;top:1330px;width:900px;height:116px;border-radius:58px;background:var(--navy);border:3px solid var(--amber);
+  display:flex;align-items:center;justify-content:center;gap:26px;font-weight:800;font-size:42px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.bar .sep{width:2px;height:50px;background:rgba(255,194,125,.5)}
+.ico{display:inline-flex;gap:12px}
+.ico svg{width:46px;height:46px}
+/* brand line */
+.bl{left:80px;right:80px;top:540px;text-align:center;font-family:F;font-weight:500;font-size:92px;line-height:1.08;letter-spacing:-.025em}
+.bl2{left:0;right:0;top:880px;text-align:center;font-family:F;font-weight:500;font-style:italic;color:var(--amber);font-size:92px}
+.bllogo{left:190px;top:1030px;width:700px}
+/* end card */
+.end{inset:0}
+.endlogo{left:290px;top:330px;width:500px}
+.follow{left:0;right:0;top:560px;text-align:center;font-family:F;font-weight:700;font-size:160px;letter-spacing:-.035em}
+.handle{left:0;right:0;top:800px;display:flex;justify-content:center;align-items:center;gap:24px;font-weight:800;font-size:66px}
+.handle svg{width:84px;height:84px}
+.cta{left:155px;top:1010px;width:770px;height:160px;border-radius:80px;background:var(--amber);color:var(--navy);
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:74px;letter-spacing:-.01em}
+.glow{left:105px;top:960px;width:870px;height:260px;border-radius:130px;background:rgba(255,194,125,.35);filter:blur(50px)}
+.loc{left:0;right:0;top:1250px;text-align:center;font-weight:600;font-size:34px;letter-spacing:.16em;color:rgba(246,242,234,.6)}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="abs halo" id="halo"></div>
+
+  <!-- shared caption chrome -->
+  <img class="abs door" id="door" src="../../public/brand/mark-light.svg">
+  <div class="abs cap" id="cap1" style="font-size:116px">On vous cherche<br><em>en ligne.</em></div>
+  <div class="abs cap" id="cap2" style="top:380px">Soyez <em>vu.</em></div>
+  <div class="abs cap" id="cap3" style="top:380px">Soyez <em>choisi.</em></div>
+
+  <!-- S1: search -->
+  <div id="s1">
+    <div class="abs search" id="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#081227" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <span id="typed"></span><span class="caret" id="caret"></span>
+    </div>
+    <div class="abs result" id="r1" style="top:920px"><img src="../../public/shots/wall-street.jpg"><div><div class="l1"></div><div class="l2"></div></div></div>
+    <div class="abs result" id="r2" style="top:1050px"><img src="../../public/shots/ristorante-lola.jpg"><div><div class="l1"></div><div class="l2"></div></div></div>
+    <div class="abs result" id="r3" style="top:1180px"><img src="../../public/shots/filton-social-club.jpg"><div><div class="l1"></div><div class="l2"></div></div></div>
+  </div>
+
+  <!-- S2: wall of phones -->
+  <div class="abs wall" id="s2">
+    <div class="col" id="c1" style="left:45px"></div>
+    <div class="col" id="c2" style="left:395px"></div>
+    <div class="col" id="c3" style="left:745px"></div>
+  </div>
+
+  <!-- S3: browser + phone -->
+  <div id="s3">
+    <div class="abs browser" id="browser">
+      <div class="chrome"><i></i><i></i><i></i></div>
+      <div class="viewport" id="vp"></div>
+    </div>
+    <div class="abs mphone" id="mp"></div>
+    <div class="abs tag" id="tag"><div class="k" id="tagk"></div><div class="n" id="tagn"></div></div>
+  </div>
+
+  <!-- persistent bar -->
+  <div class="abs bar" id="bar">
+    <span>thevitrine.fr</span><span class="sep"></span>
+    <span class="ico" id="icos1"></span>
+    <span>@thevitrine.fr</span>
+  </div>
+
+  <!-- S4: brand line -->
+  <div id="s4">
+    <div class="abs bl" id="bl">Votre activité mérite mieux qu’un site.</div>
+    <div class="abs bl2" id="bl2">Elle mérite</div>
+    <img class="abs bllogo" id="bllogo" src="../../public/brand/logo-light.svg">
+  </div>
+
+  <!-- S5: end card -->
+  <div class="abs end" id="s5">
+    <img class="abs endlogo" id="endlogo" src="../../public/brand/logo-light.svg">
+    <div class="abs follow" id="follow">Suivez-<em>nous</em></div>
+    <div class="abs handle" id="handle"><span class="ico" id="icos2"></span><span>@thevitrine.fr</span></div>
+    <div class="abs glow" id="glow"></div>
+    <div class="abs cta" id="cta">thevitrine.fr →</div>
+  </div>
+
+  <div class="abs grain"></div>
+</div>
+
+<script>
+const IG='<svg viewBox="0 0 24 24" fill="none" stroke="#FFC27D" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="#FFC27D" stroke="none"/></svg>';
+const FB='<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#FFC27D"/><path d="M13.2 21v-6.6h2.2l.35-2.6H13.2v-1.6c0-.75.22-1.25 1.3-1.25h1.35V6.6c-.24-.03-1.04-.1-1.96-.1-1.95 0-3.28 1.19-3.28 3.37v1.93H8.4v2.6h2.2V21z" fill="#081227"/></svg>';
+icos1.innerHTML=IG+FB; icos2.innerHTML=IG+FB;
+
+const SH='../../public/shots/';
+const mobiles=['wall-street','planb-global-connect','jan-stenborg','cloe-prep-path','ristorante-lola','filton-athletic-fc','speakup-ai-english-trainer','manusecurite','adventure-books','filton-social-club','anglais-a-distance-learn','listening-english-antonyaddy'];
+[c1,c2,c3].forEach((c,ci)=>{
+  for(let k=0;k<2;k++) for(let i=0;i<4;i++){
+    const m=mobiles[(ci*4+i)%mobiles.length];
+    c.insertAdjacentHTML('beforeend',`<div class="phone"><img src="${SH}mobile/${m}.webp"></div>`);
+  }
+});
+const projects=[
+  {s:'wall-street',k:'PUB-RESTAURANT',n:'Wall Street'},
+  {s:'ristorante-lola',k:'PIZZERIA',n:'Ristorante da Lola'},
+  {s:'planb-global-connect',k:'BÂTIMENT',n:'Plan B Concept'},
+  {s:'manusecurite',k:'SÛRETÉ',n:'Cabinet Thorelle'},
+];
+projects.forEach((p,i)=>{
+  vp.insertAdjacentHTML('beforeend',`<img id="pd${i}" src="${SH}${p.s}.jpg">`);
+  mp.insertAdjacentHTML('beforeend',`<img id="pm${i}" src="${SH}mobile/${p.s}.webp">`);
+});
+window.PROJECTS=projects;
+
+// ---------- timing helpers ----------
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ease=x=>1-Math.pow(1-clamp(x),4);            // out-quart, like the site's cubic-bezier(.16,1,.3,1)
+const inout=x=>{x=clamp(x);return x<.5?8*x*x*x*x:1-Math.pow(-2*x+2,4)/2};
+const ramp=(t,a,b)=>clamp((t-a)/(b-a));
+// visible window with fade in/out
+const win=(t,a,b,f=.45)=>Math.min(ease(ramp(t,a,a+f)),1-ramp(t,b-f,b));
+function set(el,o,y=0,s=1,extra=''){el.style.opacity=o;el.style.transform=`translateY(${y}px) scale(${s}) ${extra}`;}
+
+const T={s1:[0,3.4],s2:[3.4,8.4],s3:[8.4,13.6],s4:[13.6,17.6],s5:[17.6,22]};
+window.DURATION=22;
+
+window.seek=function(t){
+  // halo drift
+  halo.style.transform=`translate(${Math.sin(t*.35)*60}px,${Math.cos(t*.27)*80 + (t>17.6?300:0)}px)`;
+
+  // door icon: on through s1–s3
+  const dOn=Math.min(1,1-ramp(t,13.2,13.6));
+  set(door,dOn,0,1+.04*Math.sin(t*2));
+
+  // captions (cap1 visible at frame 0)
+  const k1=1-ramp(t,3.1,3.5);
+  set(cap1,k1,-30*ramp(t,3.1,3.5));
+  const k2=win(t,3.4,8.4,.4); set(cap2,k2,40*(1-ease(ramp(t,3.4,3.9))));
+  const k3=win(t,8.4,13.6,.4); set(cap3,k3,40*(1-ease(ramp(t,8.4,8.9))));
+
+  // S1 search typing
+  const q='restaurant près de moi';
+  const n=Math.floor(clamp((t-.35)/1.1)*q.length);
+  typed.textContent=q.slice(0,n);
+  caret.style.opacity=(n<q.length||Math.floor(t*2.4)%2===0)?1:0;
+  const s1o=1-ramp(t,3.1,3.5);
+  set(search,s1o,0);
+  [r1,r2,r3].forEach((r,i)=>{const a=1.55+i*.12; set(r,Math.min(ease(ramp(t,a,a+.5)),s1o),30*(1-ease(ramp(t,a,a+.5))));});
+  r1.classList.toggle('hit',t>2.3);
+  r1.style.transform+=` scale(${1+.03*ease(ramp(t,2.3,2.7))})`;
+
+  // S2 phone wall
+  const s2o=win(t,3.4,8.45,.45);
+  s2.style.opacity=s2o;
+  const p=t-3.4, H=662*4;
+  c1.style.transform=`translateY(${-((p*130)%H) - 200}px)`;
+  c2.style.transform=`translateY(${((p*130)%H) - H + 80 - 0}px)`;
+  c3.style.transform=`translateY(${-((p*130+300)%H) - 200}px)`;
+
+  // S3 browser carousel
+  const s3o=win(t,8.4,13.55,.45);
+  set(browser,s3o,60*(1-ease(ramp(t,8.4,9.1))));
+  set(mp,s3o,120*(1-ease(ramp(t,8.6,9.4))));
+  const per=1.3, start=8.7;
+  let cur=0;
+  PROJECTS.forEach((pr,i)=>{
+    const a=start+i*per;
+    const inA=i===0?1:ease(ramp(t,a-.1,a+.35));
+    const d=document.getElementById('pd'+i), m=document.getElementById('pm'+i);
+    d.style.opacity=inA; m.style.opacity=inA;
+    d.style.transform=`scale(${1.06-.06*ease(ramp(t,a-.1,a+per))})`;
+    m.style.transform=`translateY(${-60*ramp(t,a,a+per+.4)}px)`;
+    if(t>=a-.1) cur=i;
+  });
+  const pr=PROJECTS[cur];
+  tagk.textContent=pr.k; tagn.textContent=pr.n||'';
+  tagn.style.display=pr.n?'block':'none';
+  const tagIn=ease(ramp(t,start+cur*per-.05,start+cur*per+.35));
+  set(tag,Math.min(s3o,tagIn),16*(1-tagIn));
+
+  // bar: from frame 0 until brand line end
+  set(bar,1-ramp(t,17.2,17.6),0);
+
+  // S4 brand line
+  const s4o=win(t,13.6,17.8,.5);
+  set(bl,s4o,30*(1-ease(ramp(t,13.6,14.2))));
+  const b2=Math.min(s4o,ease(ramp(t,14.7,15.2)));
+  set(bl2,b2,24*(1-b2));
+  const lg=Math.min(s4o,ease(ramp(t,15.3,15.9)));
+  set(bllogo,lg,0,.92+.08*lg);
+
+  // S5 end card
+  const e=ramp(t,17.6,18.1);
+  s5.style.opacity=ease(e);
+  set(endlogo,ease(ramp(t,17.7,18.2)),20*(1-ease(ramp(t,17.7,18.2))));
+  set(follow,ease(ramp(t,17.85,18.4)),40*(1-ease(ramp(t,17.85,18.4))));
+  set(handle,ease(ramp(t,18.1,18.6)),30*(1-ease(ramp(t,18.1,18.6))));
+  const ci=ease(ramp(t,18.35,18.85));
+  const pulse=1+.025*Math.sin(Math.max(0,t-19)*4.2);
+  set(cta,ci,30*(1-ci),pulse);
+  glow.style.opacity=ci*(.7+.3*Math.sin(Math.max(0,t-19)*4.2));
+  // fade out last 0.3s? keep the final frame solid for the cover/loop
+};
+seek(0);
+</script>
+</body>
+</html>

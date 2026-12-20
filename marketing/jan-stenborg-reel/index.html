@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!-- The Vitrine × Jan Stenborg Reel. seek(t) draws the frame at time t; render.mjs captures it.
+     PART=a renders the story (0–15.3 s), PART=b the "Suivez-nous" card (2.2 s). -->
+<style>
+@font-face { font-family: Fraunces; font-weight: 500; src: url(fonts/fraunces-latin-500-normal.woff2); }
+@font-face { font-family: Fraunces; font-weight: 500; font-style: italic; src: url(fonts/fraunces-latin-500-italic.woff2); }
+@font-face { font-family: Fraunces; font-weight: 700; src: url(fonts/fraunces-latin-700-normal.woff2); }
+@font-face { font-family: Fraunces; font-weight: 700; font-style: italic; src: url(fonts/fraunces-latin-700-italic.woff2); }
+@font-face { font-family: Inter; font-weight: 600; src: url(fonts/inter-latin-600-normal.woff2); }
+@font-face { font-family: Inter; font-weight: 800; src: url(fonts/inter-latin-800-normal.woff2); }
+:root { --navy: #081227; --amber: #FFC27D; --cream: #F6F2EA; }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--navy); }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; color: var(--cream); font-family: Fraunces, serif;
+  background: radial-gradient(60% 40% at 50% 38%, rgb(255 194 125 / 0.13), transparent 70%), radial-gradient(80% 50% at 50% 0%, #10234d, transparent 70%), linear-gradient(180deg, #0a1630, var(--navy)); }
+#stars { position: absolute; inset: 0; }
+#stars i { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: var(--cream); }
+
+.brand { position: absolute; top: 250px; left: 0; right: 0; display: flex; justify-content: center; }
+.brand img { height: 92px; }
+.head { position: absolute; top: 372px; left: 60px; right: 60px; text-align: center; font-weight: 700; font-size: 92px; line-height: 1.08; letter-spacing: -0.015em; }
+.head .line { position: absolute; left: 0; right: 0; }
+.head em { font-style: italic; color: var(--amber); text-decoration: underline; text-decoration-thickness: 5px; text-underline-offset: 12px; }
+
+.pile { position: absolute; left: 50%; top: 1075px; width: 0; height: 0; }
+.card { position: absolute; left: 0; top: 0; background: var(--cream); padding: 26px 26px 104px; border-radius: 6px;
+  box-shadow: 0 40px 80px -24px rgb(0 0 0 / 0.75), 0 0 0 1px rgb(0 0 0 / 0.08); transform-origin: 50% 50%; }
+.card .ph { position: relative; overflow: hidden; border: 3px solid #0d1a36; background: #0d1a36; }
+.card .ph img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.card .label { position: absolute; left: 34px; bottom: 30px; font-style: italic; font-weight: 500; font-size: 46px; color: #1b2440; }
+.card .mark { position: absolute; right: 30px; bottom: 30px; width: 54px; height: 54px; background: #0d1a36; border-radius: 4px; padding: 7px; }
+.card .mark img { width: 100%; height: 100%; }
+.portrait .ph { width: 500px; height: 620px; }
+.landscape .ph { width: 760px; height: 475px; }
+.book .ph { width: 400px; height: 598px; }
+.book .ph img { object-fit: contain; }
+.landscape .ph img { object-position: top; }
+
+.foot { position: absolute; top: 1475px; left: 0; right: 0; text-align: center; }
+.foot .small { font-family: Inter; font-weight: 600; font-size: 26px; letter-spacing: 0.32em; color: rgb(246 242 234 / 0.75); display: flex; justify-content: center; align-items: center; gap: 14px; }
+.foot .small svg { width: 28px; height: 28px; }
+.foot .handle { margin-top: 10px; display: flex; align-items: center; justify-content: center; gap: 30px; font-style: italic; font-weight: 700; font-size: 84px; color: var(--amber); }
+.foot .rule { width: 130px; height: 2px; background: linear-gradient(90deg, transparent, rgb(255 194 125 / 0.7)); }
+.foot .rule.r { transform: scaleX(-1); }
+
+/* Part B: follow card */
+#follow { position: absolute; inset: 0; display: none; flex-direction: column; align-items: center; justify-content: center; padding-bottom: 120px;
+  background: radial-gradient(55% 35% at 50% 52%, rgb(255 194 125 / 0.2), transparent 70%), var(--navy); }
+#follow .logo { width: 760px; }
+#follow h2 { margin-top: 70px; font-weight: 700; font-size: 150px; letter-spacing: -0.02em; }
+#follow h2 em { color: var(--amber); }
+#follow .row { margin-top: 30px; display: flex; align-items: center; gap: 22px; font-family: Inter; font-weight: 800; font-size: 64px; }
+#follow .row svg { width: 64px; height: 64px; }
+#follow .btn { margin-top: 64px; padding: 30px 64px; border-radius: 99px; font-family: Inter; font-weight: 800; font-size: 72px; color: #1a0f04;
+  background: linear-gradient(180deg, #ffd7a3, var(--amber)); box-shadow: 0 0 80px rgb(255 194 125 / 0.55), inset 0 2px 0 rgb(255 255 255 / 0.6); }
+</style></head>
+<body>
+<div id="stage">
+  <div id="stars"></div>
+  <div id="story">
+    <div class="brand"><img src="assets/logo-light.svg" alt=""></div>
+    <div class="head" id="head"></div>
+    <div class="pile" id="pile"></div>
+    <div class="foot">
+      <div class="small"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>SUIVEZ-NOUS<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-1.6 19.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 12 2z"/></svg></div>
+      <div class="handle"><span class="rule"></span>@thevitrine.fr<span class="rule r"></span></div>
+    </div>
+  </div>
+  <div id="follow">
+    <img class="logo" src="assets/logo-light.svg" alt="">
+    <h2>Suivez-<em>nous</em></h2>
+    <div class="row">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-1.6 19.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 12 2z"/></svg>
+      @thevitrine.fr
+    </div>
+    <div class="btn">thevitrine.fr →</div>
+  </div>
+</div>
+<script>
+const PART = new URLSearchParams(location.search).get('part') || 'a';
+const DURATION = PART === 'b' ? 2.2 : 15.3;
+window.DURATION = DURATION;
+
+// Stars, seeded so every frame matches.
+let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+const stars = document.getElementById('stars');
+const starData = [...Array(70)].map(() => ({ x: rnd() * 1080, y: rnd() * 1920, p: rnd() * 6.28, o: 0.15 + rnd() * 0.5 }));
+starData.forEach(d => { const i = document.createElement('i'); i.style.left = d.x + 'px'; i.style.top = d.y + 'px'; stars.appendChild(i); d.el = i; });
+
+// Scenes: headline (two lines, key word in amber), card, label, start time.
+const SCENES = [
+  { t: 0.0,  l1: 'Un nouveau', l2: '<em>roman</em>,',        img: 'assets/kungablod.jpg',          label: 'Kungablod',         kind: 'book', rot: -5 },
+  { t: 3.6,  l1: 'une séance de', l2: '<em>dédicaces</em>,', img: 'assets/signering-signerar.jpg', label: 'le 21 novembre',    kind: 'portrait', rot: 4 },
+  { t: 7.2,  l1: 'et un site', l2: 'à sa <em>hauteur</em>.', img: 'walk/w001.jpg',                label: 'janstenborg.com',   kind: 'landscape', rot: -3, walk: true },
+  { t: 11.2, l1: 'Bon retour,', l2: '<em>Jan</em>&nbsp;!',        img: 'assets/trio.jpg',               label: 'Julien, Jan & Antony', kind: 'portrait', rot: 2, pos: '50% 30%' },
+];
+const head = document.getElementById('head');
+const pile = document.getElementById('pile');
+SCENES.forEach((sc, k) => {
+  const h = document.createElement('div');
+  h.innerHTML = `<div class="line" style="top:0">${sc.l1}</div><div class="line" style="top:100px">${sc.l2}</div>`;
+  h.style.position = 'absolute'; h.style.inset = '0'; head.appendChild(h); sc.head = h;
+  const c = document.createElement('div');
+  c.className = 'card ' + sc.kind; c.style.zIndex = k + 1;
+  c.innerHTML = `<div class="ph"><img src="${sc.img}" style="object-position:${sc.pos || 'center'}"></div><div class="label">${sc.label.replace('&', '&amp;')}</div><div class="mark"><img src="assets/mark-light.svg"></div>`;
+  pile.appendChild(c); sc.card = c; sc.imgEl = c.querySelector('.ph img');
+});
+const walkFrames = [...Array(126)].map((_, i) => `walk/w${String(i + 1).padStart(3, '0')}.jpg`);
+// Preload walkthrough frames.
+window.__pre = walkFrames.map(f => { const im = new Image(); im.src = f; return im; });
+
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const easeOut = x => 1 - Math.pow(1 - x, 3);
+const easeOutBack = x => { const c1 = 1.4, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+
+function seek(t) {
+  starData.forEach(d => d.el.style.opacity = d.o * (0.6 + 0.4 * Math.sin(t * 1.6 + d.p)));
+  if (PART === 'b') {
+    document.getElementById('story').style.display = 'none';
+    const f = document.getElementById('follow'); f.style.display = 'flex';
+    const k = easeOut(clamp(t / 0.6));
+    f.style.opacity = 1;
+    f.querySelector('h2').style.transform = `translateY(${(1 - k) * 40}px)`;
+    const pulse = 1 + 0.03 * Math.sin(Math.max(0, t - 0.6) * 5);
+    f.querySelector('.btn').style.transform = `scale(${k * pulse})`;
+    return;
+  }
+  SCENES.forEach((sc, k) => {
+    const next = SCENES[k + 1];
+    // Headline: rises in, fades out as the next arrives (the first is on screen from frame 0).
+    const inK = k === 0 ? 1 : easeOut(clamp((t - sc.t) / 0.45));
+    const outK = next ? easeOut(clamp((t - next.t + 0.1) / 0.3)) : 0;
+    sc.head.style.opacity = t < sc.t ? 0 : inK * (1 - outK);
+    sc.head.style.transform = `translateY(${(1 - inK) * 36 - outK * 24}px)`;
+    // Card: drops onto the pile with a slight overshoot; older cards settle back and tilt.
+    const w = sc.card.offsetWidth, h = sc.card.offsetHeight;
+    const dropK = k === 0 ? 1 : clamp((t - sc.t) / 0.55);
+    const age = SCENES.filter((o, j) => j > k && t >= o.t).length;
+    const ageK = SCENES.slice(k + 1).reduce((acc, o) => acc + easeOut(clamp((t - o.t) / 0.5)), 0);
+    const scale = (k === 0 ? 1 : 1.25 - 0.25 * easeOutBack(dropK)) * (1 - 0.06 * ageK);
+    const rot = sc.rot * (k === 0 ? 1 : easeOut(dropK)) + (k === 0 ? 0 : (1 - easeOut(dropK)) * sc.rot * 2) + ageK * (k % 2 ? 3 : -3);
+    const drift = (t - sc.t) * 4 * (age === 0 ? 1 : 0); // slow push-in on the top card
+    sc.card.style.opacity = t < sc.t ? 0 : (k === 0 ? 1 : clamp(dropK * 3)) * (age >= 2 ? 0 : 1);
+    sc.card.style.transform = `translate(${-w / 2 + ageK * (k % 2 ? 26 : -26)}px, ${-h / 2 - ageK * 20}px) rotate(${rot}deg) scale(${scale + drift * 0.002})`;
+    if (sc.walk && t >= sc.t) {
+      const i = Math.min(walkFrames.length - 1, Math.floor((t - sc.t) * 30));
+      if (!sc.imgEl.src.endsWith(walkFrames[i])) sc.imgEl.src = walkFrames[i];
+    }
+  });
+}
+window.seek = seek;
+seek(0);
+</script>
+</body></html>

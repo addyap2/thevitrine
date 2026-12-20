@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>The Vitrine – Reel « La nuit »</title>
+<style>
+@font-face{font-family:F;font-weight:500;font-style:normal;src:url(fonts/fraunces-latin-500-normal.woff2)}
+@font-face{font-family:F;font-weight:500;font-style:italic;src:url(fonts/fraunces-latin-500-italic.woff2)}
+@font-face{font-family:F;font-weight:700;font-style:normal;src:url(fonts/fraunces-latin-700-normal.woff2)}
+@font-face{font-family:F;font-weight:700;font-style:italic;src:url(fonts/fraunces-latin-700-italic.woff2)}
+@font-face{font-family:I;font-weight:600;src:url(fonts/inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(fonts/inter-latin-800-normal.woff2)}
+:root{--navy:#081227;--amber:#FFC27D;--cream:#F6F2EA}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--navy);color:var(--cream);font-family:I}
+.abs{position:absolute}
+em{font-style:italic;color:var(--amber)}
+.layer{position:absolute;inset:0}
+
+/* A: clock hook */
+.clock{left:0;right:0;top:470px;text-align:center;font-weight:800;font-size:300px;letter-spacing:-.04em;font-variant-numeric:tabular-nums;line-height:1}
+.clock .c{display:inline-block;width:.32em}
+.sub{left:60px;right:60px;top:860px;text-align:center;font-family:F;font-weight:700;font-size:110px;line-height:1.04;letter-spacing:-.03em}
+.moon{left:470px;top:300px;width:140px;height:140px;border-radius:50%;box-shadow:-34px 18px 0 0 var(--amber);transform-origin:center}
+
+/* B: door */
+#doorsvg{position:absolute;inset:0;width:1080px;height:1920px}
+.cap{left:0;right:0;top:300px;text-align:center;font-family:F;font-weight:700;font-size:120px;letter-spacing:-.03em;line-height:1.02}
+
+/* C: montage */
+.shot{position:absolute;inset:0;overflow:hidden}
+.shot img{position:absolute;left:0;top:0;width:1080px;height:auto;transform-origin:50% 0}
+.shade{inset:0;background:linear-gradient(180deg,rgba(8,18,39,.6) 0%,rgba(8,18,39,0) 20%,rgba(8,18,39,0) 38%,rgba(8,18,39,.88) 54%,rgba(8,18,39,.97) 66%,#081227 100%)}
+.label{left:70px;top:1080px;padding:6px 30px 14px;background:var(--amber);color:var(--navy);font-weight:800;font-size:132px;letter-spacing:-.04em;line-height:1;transform-origin:left bottom;white-space:nowrap}
+.pname{left:76px;top:1240px;font-family:F;font-weight:500;font-size:46px;color:var(--cream)}
+.tclock{left:70px;top:250px;padding:12px 26px;border-radius:40px;background:rgba(8,18,39,.85);border:2px solid var(--amber);font-weight:800;font-size:52px;font-variant-numeric:tabular-nums;color:var(--cream)}
+.flash{inset:0;background:var(--cream)}
+
+/* D: OUVERT */
+.ouvert{left:0;right:0;top:640px;text-align:center;font-weight:800;font-size:252px;letter-spacing:-.055em;line-height:1;
+  color:transparent;-webkit-text-stroke:5px #F6F2EA;-webkit-background-clip:text;background-clip:text;background-repeat:no-repeat}
+.jour{left:0;right:0;top:920px;text-align:center;font-family:F;font-weight:500;font-style:italic;font-size:104px;color:var(--amber)}
+.seven{left:0;right:0;top:450px;text-align:center;font-weight:800;font-size:64px;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+
+/* E: brand line */
+.bl{left:80px;right:80px;top:560px;text-align:center;font-family:F;font-weight:500;font-size:92px;line-height:1.08;letter-spacing:-.025em}
+.bl2{left:0;right:0;top:900px;text-align:center;font-family:F;font-weight:500;font-style:italic;color:var(--amber);font-size:92px}
+.bllogo{left:190px;top:1040px;width:700px}
+
+/* bar */
+.bar{left:110px;top:1340px;width:860px;height:104px;border-radius:52px;background:rgba(8,18,39,.92);border:3px solid var(--amber);
+  display:flex;align-items:center;justify-content:center;gap:24px;font-weight:800;font-size:40px;color:var(--cream)}
+.bar .sep{width:2px;height:46px;background:rgba(255,194,125,.5)}
+.ico{display:inline-flex;gap:12px}
+.ico svg{width:42px;height:42px}
+
+/* F: end card (cream, inverted) */
+#end{background:var(--cream);color:var(--navy)}
+.endlogo{left:270px;top:300px;width:540px}
+.follow{left:0;right:0;top:540px;text-align:center;font-family:F;font-weight:700;font-size:168px;letter-spacing:-.04em}
+.follow i{font-style:italic;font-weight:700;position:relative}
+.uline{left:600px;top:730px;width:330px;height:22px;background:var(--amber);border-radius:11px;transform-origin:left center}
+.handle{left:0;right:0;top:820px;display:flex;justify-content:center;align-items:center;gap:24px;font-weight:800;font-size:68px}
+.handle svg{width:86px;height:86px}
+.cta{left:140px;top:1020px;width:800px;height:168px;border-radius:84px;background:var(--navy);color:var(--amber);
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:78px;letter-spacing:-.01em;box-shadow:0 30px 60px rgba(8,18,39,.28)}
+.loc{left:0;right:0;top:1250px;text-align:center;font-weight:600;font-size:34px;letter-spacing:.16em;color:rgba(8,18,39,.55)}
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- A: hook -->
+  <div class="layer" id="A">
+    <div class="abs moon" id="moon"></div>
+    <div class="abs clock" id="clock"></div>
+    <div class="abs sub" id="subA1">Vous êtes <em>fermé.</em></div>
+    <div class="abs sub" id="subA2">Vos clients, <em>eux,</em><br>cherchent.</div>
+  </div>
+
+  <!-- C: montage (under the door so the doorway reveals it) -->
+  <div class="layer" id="C" style="isolation:isolate"></div>
+  <div class="abs shade" id="shade"></div>
+  <div class="abs label" id="label"></div>
+  <div class="abs pname" id="pname"></div>
+  <div class="abs tclock" id="tclock"></div>
+
+  <!-- B: door (navy surround with the doorway cut out) -->
+  <svg id="doorsvg" viewBox="0 0 1080 1920">
+    <g id="doorg">
+      <path fill="#081227" fill-rule="evenodd" d="M-3000 -3000H3000V3000H-3000Z M7 7 57 7 57 56 32 51 7 56Z"/>
+      <path fill="#F6F2EA" fill-rule="evenodd" d="M4 4H60V60L32 55 4 60ZM7 7V56L32 51 57 56V7Z"/>
+      <path id="dL" fill="#F6F2EA" fill-rule="evenodd"/>
+      <path id="dR" fill="#F6F2EA" fill-rule="evenodd"/>
+      <path id="pAmber" fill="#FFC27D"/>
+    </g>
+  </svg>
+  <div class="abs cap" id="capB">Laissez-les <em>entrer.</em></div>
+
+  <!-- D: OUVERT -->
+  <div class="layer" id="D" style="background:var(--navy)">
+    <div class="abs seven" id="seven">07:00</div>
+    <div class="abs ouvert" id="ouvert">OUVERT</div>
+    <div class="abs jour" id="jour">jour et nuit.</div>
+  </div>
+
+  <!-- E: brand line -->
+  <div class="layer" id="E" style="background:var(--navy)">
+    <div class="abs bl" id="bl">Votre activité mérite mieux qu’un site.</div>
+    <div class="abs bl2" id="bl2">Elle mérite</div>
+    <img class="abs bllogo" id="bllogo" src="../../public/brand/logo-light.svg">
+  </div>
+
+  <div class="abs flash" id="flash"></div>
+
+  <div class="abs bar" id="bar">
+    <span>thevitrine.fr</span><span class="sep"></span>
+    <span class="ico" id="icos1"></span>
+    <span>@thevitrine.fr</span>
+  </div>
+
+  <!-- F: end card -->
+  <div class="layer" id="end">
+    <img class="abs endlogo" id="endlogo" src="../../public/brand/logo-dark.svg">
+    <div class="abs follow" id="follow">Suivez-<i>nous</i></div>
+    <div class="abs uline" id="uline"></div>
+    <div class="abs handle" id="handle"><span class="ico" id="icos2"></span><span>@thevitrine.fr</span></div>
+    <div class="abs cta" id="cta">thevitrine.fr →</div>
+  </div>
+</div>
+
+<script>
+const icons=(c,b)=>`<svg viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="${c}" stroke="none"/></svg><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="${c}"/><path d="M13.2 21v-6.6h2.2l.35-2.6H13.2v-1.6c0-.75.22-1.25 1.3-1.25h1.35V6.6c-.24-.03-1.04-.1-1.96-.1-1.95 0-3.28 1.19-3.28 3.37v1.93H8.4v2.6h2.2V21z" fill="${b}"/></svg>`;
+icos1.innerHTML=icons('#FFC27D','#081227'); icos2.innerHTML=icons('#081227','#F6F2EA');
+
+// ---------- montage: real client sites, sector labels ----------
+const SH='../../public/shots/';
+// y0/y1: scroll range in CSS px of each phone capture (assets/sites, 390 px wide at 3x)
+const CUTS=[
+  {s:'ristorante-lola',k:'PIZZERIA',n:'Ristorante da Lola',y0:0,y1:230},
+  {s:'planb-global-connect',k:'BÂTIMENT',n:'Plan B Concept',y0:0,y1:230},
+  {s:'wall-street',k:'PUB',n:'Wall Street',y0:600,y1:800},
+  {s:'filton-athletic-fc',k:'CLUB',n:'Filton Athletic FC',y0:0,y1:230},
+  {s:'manusecurite',k:'SÛRETÉ',n:'Cabinet Thorelle',y0:0,y1:230},
+  {s:'jan-stenborg',k:'AUTEUR',n:'Jan Stenborg',y0:0,y1:260},
+  {s:'anglais-a-distance-learn',k:'ANGLAIS',n:'Anglais à Distance',y0:0,y1:230},
+  {s:'adventure-books',k:'LECTURE',n:'English Reading Adventures',y0:0,y1:260},
+];
+const PX=1080/390; // stage px per CSS px of the capture
+// slow, even rhythm with long crossfades
+const M0=5.3, DUR=.95, XF=.5, M1=M0+CUTS.length*DUR, SHIFT=M1-10.2;
+const starts=CUTS.map((c,i)=>M0+i*DUR);
+CUTS.forEach((c,i)=>C.insertAdjacentHTML('beforeend',`<div class="shot" id="sh${i}"><img src="assets/sites/${c.s}.jpg"></div>`));
+window.CUTSTART=starts;
+
+// ---------- door morph (brand mark: closed -> open) ----------
+const L_OPEN={door:[[9,9],[25,20],[32,55],[9,59]],p1:[[12,16],[21,22],[21,34],[12,31]],p2:[[12,35],[21,38],[21,49],[12,52]]};
+const L_SHUT={door:[[9,9],[31.6,9],[31.6,55.1],[9,59]],p1:[[13,14],[28,14],[28,31],[13,31]],p2:[[13,35],[28,35],[28,51],[13,52]]};
+const mir=q=>q.map(([x,y])=>[64-x,y]);
+const lerp=(a,b,k)=>a.map((p,i)=>[p[0]+(b[i][0]-p[0])*k,p[1]+(b[i][1]-p[1])*k]);
+const poly=q=>'M'+q.map(p=>p[0].toFixed(3)+' '+p[1].toFixed(3)).join(' ')+'Z';
+function door(k){
+  const d=lerp(L_SHUT.door,L_OPEN.door,k), a=lerp(L_SHUT.p1,L_OPEN.p1,k), b=lerp(L_SHUT.p2,L_OPEN.p2,k);
+  dL.setAttribute('d',poly(d)+poly(a)+poly(b));
+  dR.setAttribute('d',poly(mir(d))+poly(mir(a))+poly(mir(b)));
+  pAmber.setAttribute('d',poly(mir(a)));
+}
+
+// ---------- helpers ----------
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ease=x=>1-Math.pow(1-clamp(x),4);
+const easeIn=x=>Math.pow(clamp(x),3);
+const inout=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const ramp=(t,a,b)=>clamp((t-a)/(b-a));
+function set(el,o,y=0,s=1,r=0){el.style.opacity=o;el.style.transform=`translateY(${y}px) scale(${s}) rotate(${r}deg)`;}
+const fmt=m=>{m=((Math.round(m)%1440)+1440)%1440;return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');};
+
+window.DURATION=21.5+SHIFT;
+window.seek=function(t){
+  // ===== A: 0–3.0 clock hook =====
+  const aOut=ramp(t,2.75,3.15);
+  A.style.opacity=1-aOut;
+  const sec=Math.floor(t); // seconds tick 23:47:00, :01, :02
+  const blink=(t%1)<.5;
+  clock.innerHTML='23<span class="c" style="opacity:'+(blink?1:.25)+'">:</span>47';
+  set(clock,1,-120*easeIn(aOut),1+.012*Math.sin(t*3));
+  set(moon,1,-80*easeIn(aOut),1,-8+6*Math.sin(t*1.2));
+  const s1=1-ramp(t,1.35,1.6); set(subA1,s1,-20*ramp(t,1.35,1.6));
+  const s2=ease(ramp(t,1.55,1.95)); set(subA2,s2,30*(1-s2));
+
+  // ===== B: 3.0–5.3 door =====
+  const bIn=ease(ramp(t,2.9,3.4));
+  const open=inout(ramp(t,3.45,4.45));
+  door(open);
+  const zoom=easeIn(ramp(t,4.45,5.3));
+  const base=13, sc=base*Math.pow(45,zoom);
+  const cy=900 + (1-bIn)*160;
+  // zoom target: doorway point (32,30)
+  doorg.setAttribute('transform',`translate(540 ${cy}) scale(${sc}) translate(-32 ${-30 + (1-zoom)*(-1.5)})`);
+  doorsvg.style.opacity = t<2.9?0 : (t<5.3?Math.min(Math.min(1,bIn*1.2),1-ramp(t,5.0,5.3)):0);
+  const cb=Math.min(ease(ramp(t,3.2,3.6)),1-ramp(t,4.4,4.75)); set(capB,cb,30*(1-ease(ramp(t,3.2,3.6))));
+
+  // ===== C: montage (also seen through the doorway from 3.4) =====
+  C.style.opacity = t<3.3?0 : (t<M1?1:1-ramp(t,M1,M1+.3));
+  let cur=0; starts.forEach((a,i)=>{ if(t>=a) cur=i; });
+  CUTS.forEach((c,i)=>{
+    const el=document.getElementById('sh'+i);
+    const a=starts[i];
+    const visible = t<M0 ? i===0 : (i===cur || i===cur-1);
+    el.style.display=visible?'block':'none';
+    el.style.zIndex=i;
+    el.style.opacity = (i===cur && i>0) ? inout(ramp(t,a,a+XF)) : 1;
+    if(visible){
+      // gentle scroll down the real page, as if someone is browsing it
+      const k=inout(ramp(t,i===0?M0:a,a+DUR+XF));
+      const y=-(c.y0+(c.y1-c.y0)*k)*PX;
+      const punch=(i===0&&t<M0)? 1.18-0.18*ease(ramp(t,4.6,5.3)) : 1.03-0.03*ramp(t,a,a+DUR+XF);
+      el.firstChild.style.transform=`translateY(${y}px) scale(${punch})`;
+    }
+  });
+  const inM=t>=M0 && t<M1;
+  const fromCut=t-starts[cur];
+  const lab=CUTS[cur];
+  label.textContent=lab.k; pname.textContent=lab.n;
+  const lk=ease(clamp((fromCut-.15)/.4));
+  const lo=cur===CUTS.length-1?1:1-ramp(fromCut,DUR-.22,DUR);
+  const mOn=Math.min(ease(ramp(t,M0,M0+.3)),1-ramp(t,M1-.25,M1));
+  label.style.opacity=inM?Math.min(mOn,lk,lo):0;
+  label.style.transform=`translateX(${-30*(1-lk)}px) rotate(-3deg)`;
+  pname.style.opacity=inM?Math.min(mOn,ease(clamp((fromCut-.3)/.4)),lo):0;
+  shade.style.opacity=t<M0?ease(ramp(t,4.8,5.3)):(t<M1?1:1-ramp(t,M1,M1+.3));
+  // time-lapse clock 23:51 -> 07:00 across the montage
+  const mins=23*60+51 + (7*60+1440 - (23*60+51))*inout(ramp(t,M0,M1-.2));
+  tclock.textContent=fmt(mins);
+  tclock.style.opacity=inM?mOn:0;
+
+  // everything after the montage keeps its original timing, offset by SHIFT
+  const tt = t<M0 ? t : (t<M1 ? Math.min(t,10.1) : t-SHIFT);
+  flash.style.opacity = (tt>=10.12&&tt<10.45)? .55*(1-ramp(tt,10.2,10.45))*ramp(tt,10.12,10.2):0;
+
+  // ===== D: OUVERT 10.2–12.8 =====
+  const dOn=Math.min(ramp(tt,10.15,10.25),1-ramp(tt,12.6,12.9));
+  D.style.opacity=dOn;
+  const ov=ease(ramp(tt,10.2,10.7));
+  ouvert.style.transform=`scale(${1.35-.35*ov})`; ouvert.style.opacity=ov;
+  // site screenshots slide through the letters
+  const pan=(tt-10.2)*260;
+  ouvert.style.backgroundImage='url(assets/strip.jpg)';
+  ouvert.style.backgroundSize='1080px 3375px';
+  ouvert.style.backgroundRepeat='repeat-y';
+  ouvert.style.backgroundPosition=`0px ${-300 - pan*1.6}px`;
+  const j=ease(ramp(tt,10.75,11.2)); set(jour,j,30*(1-j));
+  const sv=ease(ramp(tt,10.4,10.8)); set(seven,sv,20*(1-sv));
+
+  // ===== E: brand line 12.8–16.6 =====
+  const eOn=Math.min(ramp(tt,12.7,13.0),1-ramp(tt,16.4,16.7));
+  E.style.opacity=eOn;
+  const b1=ease(ramp(tt,12.85,13.4)); set(bl,b1,30*(1-b1));
+  const b2=ease(ramp(tt,13.9,14.35)); set(bl2,b2,24*(1-b2));
+  const lg=ease(ramp(tt,14.5,15.1)); set(bllogo,lg,0,.92+.08*lg);
+
+  // bar until the end card
+  bar.style.opacity=Math.min(Math.max(1-ramp(tt,2.9,3.1),ramp(tt,5.1,5.4)),1-ramp(tt,16.3,16.6));
+
+  // ===== F: cream end card 16.6–21.5 (wipe up from the bottom) =====
+  const w=inout(ramp(tt,16.45,17.0));
+  end.style.clipPath=`inset(${(1-w)*100}% 0 0 0)`;
+  end.style.opacity=tt<16.45?0:1;
+  const f=k=>ease(ramp(tt,k,k+.45));
+  set(endlogo,f(16.9),20*(1-f(16.9)));
+  set(follow,f(17.05),40*(1-f(17.05)));
+  uline.style.transform=`scaleX(${ease(ramp(tt,17.45,17.9))})`;
+  set(handle,f(17.35),30*(1-f(17.35)));
+  const ci=f(17.6), pulse=1+.022*Math.sin(Math.max(0,tt-18.2)*4.2);
+  set(cta,ci,30*(1-ci),pulse);
+};
+seek(0);
+</script>
+</body>
+</html>
