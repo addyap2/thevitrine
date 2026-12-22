@@ -382,6 +382,36 @@
       "source": "/it/progetti/student-mark-tracker/",
       "destination": "/it/",
       "permanent": false
+    },
+    {
+      "source": "/realisations/florian-bozzetti",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/realisations/florian-bozzetti/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/work/florian-bozzetti",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/en/work/florian-bozzetti/",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/it/progetti/florian-bozzetti",
+      "destination": "/it/",
+      "permanent": true
+    },
+    {
+      "source": "/it/progetti/florian-bozzetti/",
+      "destination": "/it/",
+      "permanent": true
     }
   ],
   "headers": [
