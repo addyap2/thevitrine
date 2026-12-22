@@ -12,7 +12,7 @@ import projects from "../data/projects.json";
 import { categories } from "../data/overrides.json";
 import { cases, caseSlug } from "../data/cases";
 import { offers, offerPath } from "../data/offers";
-import { strings, homePath, legalPath, casePath, questionnairePath, langs, langNames, type Lang } from "../i18n";
+import { strings, homePath, legalPath, casePath, questionnairePath, contactPath, langs, langNames, type Lang } from "../i18n";
 import { srcset, src800 } from "../img";
 import { existsSync } from "node:fs";
 
@@ -138,11 +138,16 @@ const ld = {
           <h1>{p.title}</h1>
           <p class="lede">{description}</p>
           <p class="maker"><i class="dot" aria-hidden="true"></i>{t.caseMadeBy} The Vitrine</p>
-          {p.url && (
-            <a class="cta" href={p.url} target="_blank" rel="noopener">
-              {t.caseVisit} <span aria-hidden="true">↗</span>
+          <div class="hero-actions">
+            {p.url && (
+              <a class="cta" href={p.url} target="_blank" rel="noopener">
+                {t.caseVisit} <span aria-hidden="true">↗</span>
+              </a>
+            )}
+            <a class="talk" href={contactPath[lang]}>
+              {L("Un site comme celui-ci ? Parlons-en", "Want a site like this? Let's talk", "Un sito come questo? Parliamone")} <span aria-hidden="true">→</span>
             </a>
-          )}
+          </div>
         </div>
 
         {p.image && (
@@ -291,6 +296,7 @@ const ld = {
         <h2 id="case-services">{L("Un projet de site ?", "Planning a website?", "Un progetto di sito?")}</h2>
         <ul>
           {offers.filter((o) => o.kind === "service").map((o) => <li><a href={offerPath(lang, o)}>{o.title[lang]}</a></li>)}
+          <li><a class="write" href={contactPath[lang]}>{L("Nous écrire", "Write to us", "Scrivici")} <span aria-hidden="true">→</span></a></li>
         </ul>
       </nav>
 
@@ -387,6 +393,13 @@ const ld = {
     transition: transform var(--dur-short) var(--ease-hover), box-shadow var(--dur-short) var(--ease-hover);
   }
   @media (hover: hover) { .cta:hover { transform: translateY(-2px); } }
+  .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.5rem; }
+  .talk {
+    display: inline-flex; align-items: center; gap: 0.4rem; min-height: 48px; margin-top: 1.75rem;
+    font-weight: 600; color: var(--text-hi);
+    text-decoration: underline; text-decoration-color: rgb(255 178 102 / 0.5); text-underline-offset: 5px;
+  }
+  .talk:hover { color: var(--lamp); text-decoration-color: var(--lamp); }
 
   .stage { perspective: 1600px; }
   .pane {
@@ -469,6 +482,7 @@ const ld = {
     border: 1px solid var(--line); border-radius: 99px; color: inherit; text-decoration: none; font-size: 0.95rem;
   }
   .case-services a:hover { border-color: var(--accent); }
+  .case-services a.write { gap: 0.4rem; border-color: var(--accent); color: var(--accent); font-weight: 600; }
   .pager { display: grid; gap: 1rem; margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--line); }
   @media (min-width: 640px) { .pager { grid-template-columns: 1fr 1fr; } }
   .pager a {
