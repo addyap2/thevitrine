@@ -49,7 +49,9 @@ const fitDescription = () => {
   const sep = lang === "fr" ? "\u00a0: " : ": ";
   // The place helps local searches; "online", "internal tool" and the like don't.
   const place = c.place[lang];
-  const placed = /online|en ligne|in linea|outil|internal|interno|studio|psycholog|psicolog|on site|in sede|sur site/i.test(place) ? null : `${p.title}, ${place}${sep}${lead}`;
+  // Skip the place when the name already carries it ("Wall Street Fréjus, Fréjus, Var").
+  const named = p.title.toLowerCase().includes(place.split(",")[0].trim().toLowerCase());
+  const placed = named || /online|en ligne|in linea|outil|internal|interno|studio|psycholog|psicolog|on site|in sede|sur site/i.test(place) ? null : `${p.title}, ${place}${sep}${lead}`;
   for (const candidate of [placed, `${p.title}${sep}${lead}`, first].filter((x): x is string => !!x)) {
     if (candidate.length <= 160) return candidate;
   }

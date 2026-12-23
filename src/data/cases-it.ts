@@ -13,6 +13,7 @@ export interface CaseIt {
 export const casesIt: Record<string, CaseIt> = {
   "ristorante-lola": {
     place: "Fermignano, Marche",
+    seoDescription: "Il sito del Ristorante da Lola a Fermignano, realizzato da The Vitrine: la cucina e l'atmosfera di una pizzeria di famiglia, in quattro lingue.",
     client: "Il Ristorante da Lola è una pizzeria di famiglia a Fermignano, nelle Marche. Propone la cucina del territorio in un ambiente semplice e accogliente: pasta fatta in casa, carne alla brace e una lunga lista di pizze cotte nel forno a legna. Le famiglie sono le benvenute, con un campo da bocce accanto e un'area giochi all'aperto.",
     built: [
       "Un sito in quattro lingue (italiano, inglese, francese, tedesco) per chi abita in zona e per chi è di passaggio.",
@@ -25,6 +26,7 @@ export const casesIt: Record<string, CaseIt> = {
   },
   "wall-street": {
     place: "Fréjus, Var",
+    seoDescription: "Il sito del Wall Street, pub di Fréjus, realizzato da The Vitrine: menu, piatti della settimana, concerti e partite. Il sito del pub: wallstreetfrejus.fr.",
     client: "Il Wall Street è un bar-brasserie a Fréjus: un pub all'inglese con un tocco mediterraneo. Tavoli a botte, Paulaner e Delirium alla spina, cocktail, musica dal vivo e DJ set tutta la settimana, e tutte le grandi partite sul maxischermo. In cucina è tutto fatto in casa con prodotti freschi.",
     built: [
       "Il menu della settimana, piatto del giorno dopo piatto del giorno, che scorre in cima alla pagina.",
@@ -49,6 +51,7 @@ export const casesIt: Record<string, CaseIt> = {
   },
   "planb-global-connect": {
     place: "Var e Alpi Marittime",
+    seoDescription: "Il sito di Plan B Concept, realizzato da The Vitrine: un sito bilingue e rassicurante per l'accompagnamento di progetti immobiliari in Costa Azzurra.",
     client: "Plan B Concept è l'attività di Anthony Gratton, che rappresenta i proprietari nei cantieri della Costa Azzurra, forte di oltre trent'anni nell'edilizia. Segue proprietari, spesso stranieri, nei loro progetti di ristrutturazione e di costruzione, in inglese e in francese, da Saint-Tropez a Monaco.",
     built: [
       "Un sito bilingue inglese–francese per una clientela internazionale.",
@@ -98,6 +101,7 @@ export const casesIt: Record<string, CaseIt> = {
   },
   "filton-athletic-fc": {
     place: "Filton, Bristol (Regno Unito)",
+    seoDescription: "Il sito del Filton Athletic FC, club di calcio di Bristol, realizzato da The Vitrine: la vita del club e le informazioni utili ai tifosi.",
     client: "Il Filton Athletic FC è un club di calcio dilettantistico del nord di Bristol, fondato negli anni Sessanta a Filton, la città natale del Concorde. La prima squadra, le riserve, la squadra A e il settore giovanile giocano al BBS Park North nella Marcliff Gloucestershire County Football League.",
     built: [
       "La prossima partita in primo piano, con data, orario del calcio d'inizio e avversario.",
@@ -110,6 +114,7 @@ export const casesIt: Record<string, CaseIt> = {
   },
   "filton-social-club": {
     place: "Filton, Bristol (Regno Unito)",
+    seoDescription: "Il sito del Filton & District Social Club a Bristol, realizzato da The Vitrine: un sito accessibile, centrato sugli eventi e la vita del club.",
     client: "Il Filton & District Social Club è un circolo accogliente a Filton, Bristol: sport in diretta su Sky Sports e TNT Sports, serate di intrattenimento il sabato, tombola, squadre di skittles, sale in affitto e un bar dove i cani sono i benvenuti. Anche gli ospiti sono ben accetti.",
     built: [
       "Il programma degli spettacoli mese per mese, con una scheda per ogni serata.",

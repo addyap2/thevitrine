@@ -31,6 +31,7 @@ export const cases: Record<string, CaseStudy> = {
   "ristorante-lola": {
     status: "published",
     place: { fr: "Fermignano, Marches (Italie)", en: "Fermignano, Marche (Italy)" },
+    seoDescription: { fr: "Le site internet du Ristorante da Lola, à Fermignano (Italie), réalisé par The Vitrine : la cuisine et l'atmosphère d'une pizzeria familiale, en quatre langues.", en: "The website of Ristorante da Lola in Fermignano, Italy, built by The Vitrine: the food and atmosphere of a family pizzeria, in four languages." },
     client: {
       fr: "Le Ristorante da Lola est une pizzeria familiale de Fermignano, dans les Marches. On y sert la cuisine de la région dans une atmosphère simple : pâtes faites maison, viandes à la braise et une large carte de pizzas cuites au feu de bois. Le restaurant accueille aussi les familles, avec un boulodrome attenant et une aire de jeux.",
       en: "Ristorante da Lola is a family pizzeria in Fermignano, in Italy's Marche region. It serves the region's cooking in a simple, friendly setting: homemade pasta, meat from the grill and a long list of wood-fired pizzas. Families are welcome too, with a bocce court next door and a playground outside.",
@@ -60,6 +61,7 @@ export const cases: Record<string, CaseStudy> = {
   "wall-street": {
     status: "published",
     place: { fr: "Fréjus, Var", en: "Fréjus, Var" },
+    seoDescription: { fr: "Le site internet du Wall Street, pub de Fréjus, réalisé par The Vitrine : carte, menu de la semaine, concerts et matchs. Le site du pub : wallstreetfrejus.fr.", en: "The website of Wall Street, a pub in Fréjus, built by The Vitrine: menu, weekly specials, live music and matches. The pub's own site: wallstreetfrejus.fr." },
     client: {
       fr: "Wall Street est un bar-brasserie de Fréjus, un pub à l'anglaise version méditerranéenne : tables en tonneaux, bières Paulaner et Delirium, cocktails, concerts et DJ sets toute la semaine, et tous les grands matchs sur écran géant. En cuisine, tout est fait maison avec des produits frais.",
       en: "Wall Street is a bar and brasserie in Fréjus: an English-style pub with a Mediterranean twist. Think barrel tables, Paulaner and Delirium on tap, cocktails, live music and DJ sets all week, and every big match on the big screen. Everything in the kitchen is homemade from fresh produce.",
@@ -118,6 +120,7 @@ export const cases: Record<string, CaseStudy> = {
   "planb-global-connect": {
     status: "published",
     place: { fr: "Var et Alpes-Maritimes", en: "Var and Alpes-Maritimes" },
+    seoDescription: { fr: "Le site internet de Plan B Concept, réalisé par The Vitrine : un site bilingue et rassurant pour l'accompagnement de projets immobiliers sur la Côte d'Azur.", en: "Plan B Concept's website, built by The Vitrine: a calm, reassuring bilingual site for property project support on the French Riviera." },
     client: {
       fr: "Plan B Concept est l'activité d'Anthony Gratton, assistant à maîtrise d'ouvrage sur la Côte d'Azur après plus de trente ans dans le bâtiment. Il représente des propriétaires, souvent étrangers, pendant leurs projets de rénovation ou de construction, en anglais comme en français, de Saint-Tropez à Monaco.",
       en: "Plan B Concept is Anthony Gratton's business: an owner's representative on the French Riviera with more than thirty years in construction. He represents property owners, many of them from abroad, through renovation and building projects, in English and in French, from Saint-Tropez to Monaco.",
@@ -235,6 +238,7 @@ export const cases: Record<string, CaseStudy> = {
   "filton-athletic-fc": {
     status: "published",
     place: { fr: "Filton, Bristol (Royaume-Uni)", en: "Filton, Bristol (UK)" },
+    seoDescription: { fr: "Le site internet du Filton Athletic FC, club de football de Bristol, réalisé par The Vitrine : la vie du club et les infos utiles aux supporters.", en: "The Filton Athletic FC website, a Bristol football club, built by The Vitrine: club life and the details supporters need." },
     client: {
       fr: "Filton Athletic FC est un club de football amateur du nord de Bristol, fondé dans les années 1960 à Filton, berceau du Concorde. L'équipe première, la réserve, l'équipe A et une section jeunes jouent à BBS Park North, en Marcliff Gloucestershire County Football League.",
       en: "Filton Athletic FC is a grassroots football club in north Bristol, founded in the 1960s in Filton, the birthplace of Concorde. The first team, reserves, A's and a youth section play at BBS Park North in the Marcliff Gloucestershire County Football League.",
@@ -264,6 +268,7 @@ export const cases: Record<string, CaseStudy> = {
   "filton-social-club": {
     status: "published",
     place: { fr: "Filton, Bristol (Royaume-Uni)", en: "Filton, Bristol (UK)" },
+    seoDescription: { fr: "Le site internet du Filton & District Social Club, à Bristol, réalisé par The Vitrine : un site accessible, centré sur les événements et la vie du club.", en: "The Filton & District Social Club website in Bristol, built by The Vitrine: an accessible site built around events and club life." },
     client: {
       fr: "Le Filton & District Social Club est un club de membres convivial de Filton, à Bristol : sport en direct sur Sky Sports et TNT Sports, soirées musicales le samedi, bingo, équipes de skittles, location de salles et un bar où les chiens sont les bienvenus. Les visiteurs sont aussi accueillis.",
       en: "Filton & District Social Club is a friendly members' club in Filton, Bristol: live sport on Sky Sports and TNT Sports, Saturday-night entertainment, bingo, skittles teams, room hire and a dog-friendly bar. Guests are welcome too.",
