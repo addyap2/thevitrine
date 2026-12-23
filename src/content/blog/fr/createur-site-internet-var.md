@@ -6,7 +6,7 @@ lang: fr
 slug: createur-site-internet-var
 key: choosing-var
 date: 2026-11-06
-updated: 2026-12-12
+updated: 2026-12-23
 status: published
 cover: manusecurite
 cases: [manusecurite, planb-global-connect, wall-street]
@@ -25,7 +25,7 @@ Il n'y a pas de bon choix universel : tout dépend de votre temps, de votre budg
 
 ## Pourquoi un créateur local peut faire la différence
 
-Un créateur qui travaille dans le Var connaît votre clientèle : les habitués de l'année, les visiteurs de l'été, les propriétaires étrangers, les communes que vous desservez. Il sait qu'à Fréjus, un restaurant a besoin d'une version anglaise et qu'un artisan doit afficher sa zone d'intervention. Le site de [Plan B Concept](/realisations/plan-b-concept/), par exemple, affiche clairement sa zone d'intervention, de Saint-Tropez à Monaco.
+Un créateur qui travaille dans le Var connaît votre clientèle : les habitués de l'année, les visiteurs de l'été, les propriétaires étrangers, les communes que vous desservez. Il sait qu'à Fréjus, un restaurant a besoin d'une version anglaise et qu'un artisan doit afficher sa zone d'intervention. Le site de [Plan B Concept](/realisations/plan-b-concept/), par exemple, affiche clairement sa zone d'intervention, de Saint-Tropez à Monaco. C'est ainsi que nous travaillons pour la [création de site internet dans le Var et les Alpes-Maritimes](/creation-site-internet-var-alpes-maritimes/).
 
 ## Ce qui fait le prix
 

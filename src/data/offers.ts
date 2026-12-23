@@ -359,7 +359,7 @@ export const offers: Offer[] = [
     title: { fr: "Création de site internet dans le Var et les Alpes-Maritimes", en: "Web design across the Var and Alpes-Maritimes", it: "Siti web nel Var e nelle Alpi Marittime" },
     seoTitle: { fr: "Création de site internet Var & Alpes-Maritimes", en: "Web design in the Var & Alpes-Maritimes", it: "Siti web nel Var e nelle Alpi Marittime" },
     description: {
-      fr: "De Saint-Tropez à Monaco, des sites sur mesure pour les entreprises de la Côte d'Azur : rapides, visibles sur Google et en plusieurs langues.",
+      fr: "Création de site internet dans le Var et les Alpes-Maritimes : sites vitrines sur mesure, rapides, visibles sur Google et multilingues, de Toulon à Nice.",
       en: "From Saint-Tropez to Monaco, made-to-measure websites for French Riviera businesses: fast, visible on Google and multilingual.",
       it: "Da Saint-Tropez a Monaco, siti su misura per le aziende della Costa Azzurra: veloci, visibili su Google e in più lingue.",
     },
@@ -390,9 +390,33 @@ export const offers: Offer[] = [
           it: "Plan B Concept segue i proprietari da Saint-Tropez a Monaco, in inglese e in francese; il pub Wall Street, a Fréjus, mette in primo piano il menu e le serate della settimana.",
         },
       },
+      {
+        h: { fr: "Ce qu'un site doit faire, du Var à la Côte d'Azur", en: "What a site needs to do, from the Var to the Riviera", it: "Cosa deve fare un sito, dal Var alla Costa Azzurra" },
+        p: {
+          fr: "Ici, la clientèle change avec les saisons : habitants à l'année, vacanciers, propriétaires de résidences secondaires, souvent étrangers. Un artisan de Draguignan, un restaurant de Saint-Tropez ou une agence de Cannes n'attendent pas la même chose de leur site, mais tous ont besoin de trois choses : être compris en quelques secondes sur téléphone, dire clairement où ils interviennent, et parler la langue de leurs clients.",
+          en: "Here, customers change with the seasons: year-round residents, holidaymakers, second-home owners, often from abroad. A tradesperson in Draguignan, a restaurant in Saint-Tropez and an agency in Cannes don't want the same site, but they all need three things: to be understood in seconds on a phone, to say clearly where they work, and to speak their customers' language.",
+          it: "Qui la clientela cambia con le stagioni: residenti tutto l'anno, villeggianti, proprietari di seconde case, spesso stranieri. Un artigiano di Draguignan, un ristorante di Saint-Tropez o un'agenzia di Cannes non chiedono la stessa cosa al loro sito, ma tutti hanno bisogno di tre cose: essere capiti in pochi secondi sul telefono, dire chiaramente dove lavorano e parlare la lingua dei loro clienti.",
+        },
+      },
+      {
+        h: { fr: "Les communes où nous créons des sites", en: "The towns where we build sites", it: "I comuni in cui creiamo siti" },
+        p: {
+          fr: "Dans le Var : Fréjus, Saint-Raphaël, Draguignan, Sainte-Maxime, Saint-Tropez, Toulon et leurs environs. Dans les Alpes-Maritimes : Cannes, Grasse, Antibes et Nice. Nous sommes basés à Fréjus, entre les deux départements, et tout peut aussi se faire à distance. Pour être trouvé dans votre commune, chaque page de votre site dit où vous êtes et quelles villes vous servez.",
+          en: "In the Var: Fréjus, Saint-Raphaël, Draguignan, Sainte-Maxime, Saint-Tropez, Toulon and the surrounding area. In the Alpes-Maritimes: Cannes, Grasse, Antibes and Nice. We're based in Fréjus, between the two departments, and everything can also be done remotely. To be found in your town, each page of your site says where you are and which towns you serve.",
+          it: "Nel Var: Fréjus, Saint-Raphaël, Draguignan, Sainte-Maxime, Saint-Tropez, Tolone e dintorni. Nelle Alpi Marittime: Cannes, Grasse, Antibes e Nizza. Abbiamo sede a Fréjus, tra i due dipartimenti, e tutto si può fare anche a distanza. Per farti trovare nel tuo comune, ogni pagina del sito dice dove sei e quali città servi.",
+        },
+      },
+      {
+        h: { fr: "De la première prise de contact à la mise en ligne", en: "From first contact to launch", it: "Dal primo contatto alla messa online" },
+        p: {
+          fr: "Vous nous décrivez votre activité, nous vous envoyons un devis clair. Nous ajustons ensemble une maquette avant d'écrire la moindre ligne de code, puis nous développons et mettons le site en ligne, avec un suivi pour la suite. Vous échangez directement avec Antony et Julien, sans intermédiaire.",
+          en: "You tell us about your business and we send you a clear quote. We agree a design together before any code is written, then build the site and put it live, with follow-up afterwards. You deal directly with Antony and Julien, with no middleman.",
+          it: "Ci descrivi la tua attività e ti inviamo un preventivo chiaro. Definiamo insieme un prototipo prima di scrivere il codice, poi sviluppiamo e mettiamo online il sito, con un seguito anche dopo. Parli direttamente con Antony e Julien, senza intermediari.",
+        },
+      },
     ],
     cases: ["planb-global-connect", "wall-street", "manusecurite"],
-    faq: ["where", "google"],
+    faq: ["where", "google", "price", "languages"],
     blog: "trades-east-var",
   },
   {
