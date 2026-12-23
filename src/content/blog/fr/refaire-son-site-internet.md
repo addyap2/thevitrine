@@ -43,7 +43,7 @@ Pas de bouton d'appel visible, un formulaire caché en bas d'une page, un numér
 
 ## 8. Il ne parle pas la langue de vos clients
 
-Si une partie de votre clientèle est étrangère, un site uniquement en français lui ferme la porte. Voir [notre article sur les sites multilingues](/blog/site-en-plusieurs-langues/).
+Si une partie de votre clientèle est étrangère, un site uniquement en français lui ferme la porte. Voir [notre article sur le site vitrine en anglais ou multilingue](/blog/site-en-plusieurs-langues/).
 
 ## Refaire son site sans rien perdre
 

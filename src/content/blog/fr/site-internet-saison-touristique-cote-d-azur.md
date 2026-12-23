@@ -34,7 +34,7 @@ Une partie de vos clients d'été lit l'anglais, l'italien ou l'allemand bien mi
 - Le [Ristorante da Lola](/realisations/ristorante-da-lola/), dans une région touristique d'Italie, existe en italien, anglais, français et allemand.
 - [Plan B Concept](/realisations/plan-b-concept/), qui accompagne des propriétaires étrangers de Saint-Tropez à Monaco, parle anglais et français.
 
-Évitez les boutons de traduction automatique : les traductions sont approximatives, et Google ne les voit pas. Une vraie version par langue, avec sa propre adresse, est comprise par les visiteurs **et** par les moteurs de recherche. Nous expliquons comment faire dans [notre article sur les sites multilingues](/blog/site-en-plusieurs-langues/).
+Évitez les boutons de traduction automatique : les traductions sont approximatives, et Google ne les voit pas. Une vraie version par langue, avec sa propre adresse, est comprise par les visiteurs **et** par les moteurs de recherche. Nous expliquons comment faire dans [notre article sur le site vitrine en anglais ou multilingue](/blog/site-en-plusieurs-langues/).
 
 ## Ce qui se passe cette semaine, en premier
 
