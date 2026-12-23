@@ -49,4 +49,4 @@ Tout cela ne sert à rien si la page met longtemps à s'afficher en terrasse ave
 
 ## En résumé
 
-Un bon site de restaurant n'a pas besoin d'être grand : il doit répondre aux bonnes questions, vite, et donner envie de s'attabler. Découvrez [nos sites de restaurants](/#work), ou [parlez-nous du vôtre](/#contact).
+Un bon site de restaurant n'a pas besoin d'être grand : il doit répondre aux bonnes questions, vite, et donner envie de s'attabler. Votre restaurant est sur la côte varoise ? Lisez aussi [notre article sur le site internet d'un restaurant à Fréjus et Saint-Raphaël](/blog/site-internet-restaurant-frejus-saint-raphael/). Découvrez [nos sites de restaurants](/#work), ou [parlez-nous du vôtre](/#contact).
