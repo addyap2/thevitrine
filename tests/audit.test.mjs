@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import dns from 'node:dns';
 import handler, { normaliseUrl, analyse } from '../api/audit.js';
 
 const call = async (url) => {
@@ -15,10 +16,15 @@ test('rejects local, private and odd addresses before any request', () => {
   assert.equal(normaliseUrl('example.com').href, 'https://example.com/');
 });
 
-test('refuses a public name that resolves to a private address', async () => {
-  const res = await call('localtest.me');
+test('refuses a public name that resolves to a private address', async (t) => {
+  // Fake the DNS answer: real resolvers often drop such names (DNS rebinding
+  // protection), which would turn this into a slow, network-dependent timeout.
+  const real = dns.lookup;
+  dns.lookup = (host, opts, cb) => (host === 'rebind.example.com' ? cb(null, [{ address: '127.0.0.1', family: 4 }]) : real(host, opts, cb));
+  t.after(() => { dns.lookup = real; });
+  const res = await call('rebind.example.com');
   assert.equal(res.body.ok, false);
-  assert.ok(['url', 'unreachable'].includes(res.body.error));
+  assert.equal(res.body.error, 'url');
 });
 
 test('analyses a page', () => {
