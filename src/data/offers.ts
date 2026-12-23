@@ -184,12 +184,12 @@ export const offers: Offer[] = [
     kind: "service",
     slug: { fr: "referencement-local", en: "local-seo", it: "seo-locale" },
     nav: { fr: "Référencement local", en: "Local SEO", it: "SEO locale" },
-    title: { fr: "Référencement local sur Google", en: "Local SEO on Google", it: "SEO locale su Google" },
-    seoTitle: { fr: "Référencement local sur Google", en: "Local SEO on Google", it: "SEO locale su Google" },
+    title: { fr: "Référencement local à Fréjus et dans le Var", en: "Local SEO in Fréjus and the Var", it: "SEO locale a Fréjus e nel Var" },
+    seoTitle: { fr: "Référencement local à Fréjus et dans le Var", en: "Local SEO in Fréjus and the Var", it: "SEO locale a Fréjus e nel Var" },
     description: {
-      fr: "Apparaître quand on cherche votre métier près de chez vous : un site bien construit, une fiche Google soignée, et les deux qui travaillent ensemble.",
-      en: "Show up when people search for your trade nearby: a well-built site, a well-kept Google listing, and the two working together.",
-      it: "Comparire quando si cerca il tuo mestiere in zona: un sito ben costruito, una scheda Google curata, e i due che lavorano insieme.",
+      fr: "Référencement local à Fréjus, Saint-Raphaël et dans le Var : un site construit pour Google, une fiche Google soignée, et les deux qui travaillent ensemble.",
+      en: "Local SEO in Fréjus, Saint-Raphaël and the Var: a site built for Google, a well-kept Google listing, and the two working together.",
+      it: "SEO locale a Fréjus, Saint-Raphaël e nel Var: un sito costruito per Google, una scheda Google curata, e i due che lavorano insieme.",
     },
     intro: {
       fr: "« Restaurant Fréjus », « électricien Var » : vos clients cherchent déjà. Ils doivent tomber sur vous.",
@@ -211,11 +211,27 @@ export const offers: Offer[] = [
         },
       },
       {
-        h: { fr: "Référencement local dans le Var, et ailleurs", en: "Local SEO in the Var, and elsewhere", it: "SEO locale nel Var, e altrove" },
+        h: { fr: "Ce que Google regarde pour une recherche locale", en: "What Google looks at for a local search", it: "Cosa guarda Google per una ricerca locale" },
         p: {
-          fr: "Nous sommes basés à Fréjus et connaissons bien les recherches faites ici, par les habitants comme par les visiteurs. La méthode est la même partout : des pages claires par métier et par commune, et une fiche Google à jour. Les résultats prennent du temps, et personne ne peut garantir la première place.",
-          en: "We're based in Fréjus and know the searches people make here, residents and visitors alike. The method is the same everywhere: clear pages by trade and by town, and an up-to-date Google listing. Results take time, and nobody can guarantee first place.",
-          it: "Abbiamo sede a Fréjus e conosciamo le ricerche che si fanno qui, dai residenti come dai visitatori. Il metodo è lo stesso ovunque: pagine chiare per mestiere e per comune, e una scheda Google aggiornata. I risultati richiedono tempo, e nessuno può garantire il primo posto.",
+          fr: "Quand quelqu'un tape « plombier Fréjus » ou « restaurant Saint-Raphaël », Google retient trois choses : la pertinence (votre métier est-il clairement écrit, sur la fiche et sur le site ?), la distance (où êtes-vous, quelles communes servez-vous ?) et la notoriété (avis, photos, sites qui parlent de vous). Le site travaille sur les deux premières, vos clients sur la troisième.",
+          en: "When someone types \"plumber Fréjus\" or \"restaurant Saint-Raphaël\", Google weighs three things: relevance (is your trade clearly written, on your listing and your site?), distance (where are you, and which towns do you serve?) and prominence (reviews, photos, other sites that mention you). Your site works on the first two; your customers on the third.",
+          it: "Quando qualcuno cerca «idraulico Fréjus» o «ristorante Saint-Raphaël», Google valuta tre cose: la pertinenza (il tuo mestiere è scritto chiaramente, sulla scheda e sul sito?), la distanza (dove sei, quali comuni servi?) e la notorietà (recensioni, foto, siti che parlano di te). Il sito lavora sulle prime due, i tuoi clienti sulla terza.",
+        },
+      },
+      {
+        h: { fr: "Référencement local à Fréjus, Saint-Raphaël et dans tout le Var", en: "Local SEO in Fréjus, Saint-Raphaël and across the Var", it: "SEO locale a Fréjus, Saint-Raphaël e in tutto il Var" },
+        p: {
+          fr: "Nous sommes basés à Fréjus et connaissons bien les recherches faites ici, par les habitants comme par les visiteurs : Fréjus et Saint-Raphaël, Puget-sur-Argens, Roquebrune-sur-Argens, et jusqu'aux Alpes-Maritimes. La méthode est la même partout : des pages claires par métier et par commune, et une fiche Google à jour.",
+          en: "We're based in Fréjus and know the searches people make here, residents and visitors alike: Fréjus and Saint-Raphaël, Puget-sur-Argens, Roquebrune-sur-Argens, and on into the Alpes-Maritimes. The method is the same everywhere: clear pages by trade and by town, and an up-to-date Google listing.",
+          it: "Abbiamo sede a Fréjus e conosciamo le ricerche che si fanno qui, dai residenti come dai visitatori: Fréjus e Saint-Raphaël, Puget-sur-Argens, Roquebrune-sur-Argens, fino alle Alpi Marittime. Il metodo è lo stesso ovunque: pagine chiare per mestiere e per comune, e una scheda Google aggiornata.",
+        },
+      },
+      {
+        h: { fr: "Combien de temps avant de voir des résultats ?", en: "How long before you see results?", it: "Quanto tempo prima di vedere risultati?" },
+        p: {
+          fr: "Une nouvelle page met souvent quelques semaines à être prise en compte par Google, et progresser sur une recherche disputée prend plusieurs mois. Personne ne peut garantir la première place : méfiez-vous de qui la promet. Ce que nous pouvons garantir, ce sont des bases solides, et votre site inscrit dans Google Search Console pour voir ce qui avance.",
+          en: "A new page often takes a few weeks for Google to pick up, and climbing on a competitive search takes several months. Nobody can guarantee first place: be wary of anyone who promises it. What we can promise is solid foundations, and your site registered with Google Search Console so you can see what's moving.",
+          it: "Una nuova pagina impiega spesso qualche settimana per essere presa in considerazione da Google, e salire su una ricerca contesa richiede diversi mesi. Nessuno può garantire il primo posto: diffida di chi lo promette. Quello che possiamo garantire sono basi solide, e il tuo sito registrato su Google Search Console per vedere cosa migliora.",
         },
       },
       {
@@ -228,7 +244,7 @@ export const offers: Offer[] = [
       },
     ],
     cases: ["wall-street", "planb-global-connect", "manusecurite"],
-    faq: ["google", "mobile"],
+    faq: ["google", "where", "mobile"],
     blog: "local-google",
   },
   {
