@@ -289,9 +289,9 @@ export const offers: Offer[] = [
     slug: { fr: "creation-site-internet-frejus-saint-raphael", en: "web-design-frejus-saint-raphael", it: "siti-web-frejus-saint-raphael" },
     nav: { fr: "Fréjus & Saint-Raphaël", en: "Fréjus & Saint-Raphaël", it: "Fréjus e Saint-Raphaël" },
     title: { fr: "Création de site internet à Fréjus et Saint-Raphaël", en: "Web design in Fréjus and Saint-Raphaël", it: "Siti web a Fréjus e Saint-Raphaël" },
-    seoTitle: { fr: "Création de site internet à Fréjus et Saint-Raphaël", en: "Web design in Fréjus and Saint-Raphaël", it: "Siti web a Fréjus e Saint-Raphaël" },
+    seoTitle: { fr: "Création site internet Fréjus, Saint-Raphaël", en: "Web design in Fréjus and Saint-Raphaël", it: "Siti web a Fréjus e Saint-Raphaël" },
     description: {
-      fr: "Sites sur mesure pour les entreprises, commerces et associations de Fréjus, Saint-Raphaël et alentours. Une équipe basée à Fréjus, un devis gratuit.",
+      fr: "Création de site internet à Fréjus et Saint-Raphaël : sites vitrines sur mesure pour restaurants, commerces et artisans. Équipe basée à Fréjus, devis gratuit.",
       en: "Made-to-measure websites for businesses, shops and associations in Fréjus, Saint-Raphaël and nearby. A Fréjus-based team, a free quote.",
       it: "Siti su misura per aziende, negozi e associazioni di Fréjus, Saint-Raphaël e dintorni. Un team con sede a Fréjus, preventivo gratuito.",
     },
@@ -322,9 +322,33 @@ export const offers: Offer[] = [
           it: "Tra chi ci vive tutto l'anno e i visitatori dell'estate, un sito locale deve parlare a tutti, spesso in più lingue.",
         },
       },
+      {
+        h: { fr: "Pour qui nous créons des sites à Fréjus et Saint-Raphaël", en: "Who we build sites for in Fréjus and Saint-Raphaël", it: "Per chi creiamo siti a Fréjus e Saint-Raphaël" },
+        p: {
+          fr: "Restaurants et bars du front de mer, commerces du centre historique, artisans et entreprises du bâtiment, praticiens, hébergements de vacances, associations : chaque activité a ses questions. Un restaurant doit montrer sa carte et ses horaires, un artisan ses chantiers et sa zone d'intervention, un praticien ses prestations et la prise de rendez-vous. Nous construisons le site autour de ce que vos clients cherchent.",
+          en: "Seafront restaurants and bars, shops in the old town, tradespeople and builders, practitioners, holiday lets, associations: every business has its own questions. A restaurant needs its menu and opening hours, a tradesperson their projects and the area they cover, a practitioner their services and booking. We build the site around what your customers are looking for.",
+          it: "Ristoranti e bar sul lungomare, negozi del centro storico, artigiani e imprese edili, professionisti, alloggi per le vacanze, associazioni: ogni attività ha le sue domande. Un ristorante deve mostrare menu e orari, un artigiano i suoi lavori e la zona in cui opera, un professionista le sue prestazioni e la prenotazione. Costruiamo il sito attorno a ciò che cercano i tuoi clienti.",
+        },
+      },
+      {
+        h: { fr: "Comment se passe la création de votre site", en: "How we build your site", it: "Come nasce il tuo sito" },
+        p: {
+          fr: "Quatre étapes, sans surprise : un premier échange sur votre activité et vos objectifs, suivi d'un devis clair ; une maquette ajustée ensemble avant la moindre ligne de code ; le développement ; puis la mise en ligne, avec un suivi pour la suite. Vous parlez directement à Antony et Julien, du premier message à la mise en ligne.",
+          en: "Four steps, no surprises: a first conversation about your business and your goals, followed by a clear quote; a design agreed together before any code is written; development; then launch, with follow-up afterwards. You deal directly with Antony and Julien, from the first message to launch.",
+          it: "Quattro tappe, senza sorprese: un primo scambio sulla tua attività e i tuoi obiettivi, seguito da un preventivo chiaro; un prototipo definito insieme prima di scrivere il codice; lo sviluppo; poi la messa online, con un seguito anche dopo. Parli direttamente con Antony e Julien, dal primo messaggio alla messa online.",
+        },
+      },
+      {
+        h: { fr: "Fréjus, Saint-Raphaël et les communes voisines", en: "Fréjus, Saint-Raphaël and nearby towns", it: "Fréjus, Saint-Raphaël e i comuni vicini" },
+        p: {
+          fr: "Nous travaillons avec des entreprises de Fréjus et Saint-Raphaël, d'Agay et Boulouris jusqu'à Puget-sur-Argens, Roquebrune-sur-Argens et Saint-Aygulf. Pour être trouvé par vos voisins, votre site doit dire clairement où vous êtes et quelles communes vous servez : nous l'écrivons pour vous, page par page.",
+          en: "We work with businesses in Fréjus and Saint-Raphaël, from Agay and Boulouris to Puget-sur-Argens, Roquebrune-sur-Argens and Saint-Aygulf. To be found by people nearby, your site has to say clearly where you are and which towns you serve: we write that in for you, page by page.",
+          it: "Lavoriamo con aziende di Fréjus e Saint-Raphaël, da Agay e Boulouris fino a Puget-sur-Argens, Roquebrune-sur-Argens e Saint-Aygulf. Per farti trovare da chi è vicino, il sito deve dire chiaramente dove sei e quali comuni servi: lo scriviamo noi, pagina per pagina.",
+        },
+      },
     ],
     cases: ["wall-street", "planb-global-connect", "manusecurite"],
-    faq: ["where", "languages"],
+    faq: ["price", "who", "where", "languages", "edits"],
     blog: "local-restaurants",
   },
   {
